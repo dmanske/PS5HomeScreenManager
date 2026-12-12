@@ -4,7 +4,7 @@
 
 # PS5 Home Screen Manager
 
-# 🇩🇪 [Deutsch](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_DE.md) · 🇬🇧 **English** · 🇪🇸 [Español](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_ES.md) ·  🇫🇷 [Français](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_FR.md) · 🇮🇹 [Italiano](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_IT.md) · 🇧🇷 [Português](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_PT.md)
+🇩🇪 [Deutsch](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_DE.md) · 🇬🇧 **English** · 🇪🇸 [Español](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_ES.md) ·  🇫🇷 [Français](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_FR.md) · 🇮🇹 [Italiano](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_IT.md) · 🇧🇷 [Português](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_PT.md)
 
 **It only does everything on your PS5 home screen.**<br>
 Create Folders; Change your Music, Avatars, Tile Icons, Wallpapers;<br>Rearrange, Hide & Rename any Tile and so much more...
