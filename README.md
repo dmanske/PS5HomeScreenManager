@@ -4,7 +4,7 @@
 
 # PS5 Home Screen Manager
 
----------------------------
+---
 
 **It only does everything on your PS5 home screen.**<br>
 Create Folders; Change your Music, Avatars, Tile Icons, Wallpapers;<br>Rearrange, Hide & Rename any Tile and so much more...
