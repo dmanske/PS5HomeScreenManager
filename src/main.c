@@ -4494,7 +4494,7 @@ int main(void) {
   /* safety copies of the home screen database */
   char err[256] = "";
   if (!file_exists(g_backup_orig) && hh_copy_db(g_app_db, g_backup_orig, err, sizeof(err)))
-    plat_notify("Home Screen Manager: backup failed (%s)", err);
+    plat_notify("Home Screen Manager: falha na copia de seguranca (%s)", err);
   hh_copy_db(g_app_db, g_backup_launch, err, sizeof(err));
 
   {
@@ -4523,7 +4523,7 @@ int main(void) {
   int srv = open_server();
   if (srv < 0) {
     hh_log("startup: port %d is busy, stopping", HH_PORT);
-    plat_notify("Home Screen Manager: port %d is busy.\nRestart the PS5 and try again.", HH_PORT);
+    plat_notify("Home Screen Manager: a porta %d esta ocupada.\nReinicie o PS5 e tente de novo.", HH_PORT);
     return 1;
   }
 
@@ -4536,10 +4536,10 @@ int main(void) {
     hh_log("startup: no notification (switched off in Start-Up Options)");
     plat_get_ip(ip, sizeof(ip));
   } else if (plat_get_ip(ip, sizeof(ip)) == 0)
-    plat_notify("Home Screen Manager %s running\nMenu: http://%s:%d%s", HH_VERSION, ip, HH_PORT,
-                g_reapplied ? "\n(re-hid tiles the system restored)" : "");
+    plat_notify("Home Screen Manager %s em execucao\nMenu: http://%s:%d%s", HH_VERSION, ip, HH_PORT,
+                g_reapplied ? "\n(icones que o sistema restaurou foram ocultados de novo)" : "");
   else
-    plat_notify("Home Screen Manager %s running on port %d", HH_VERSION, HH_PORT);
+    plat_notify("Home Screen Manager %s em execucao na porta %d", HH_VERSION, HH_PORT);
 
   if (g_cfg.auto_check && g_cfg.repo[0]) upd_start_check(1);
 
@@ -4548,8 +4548,8 @@ int main(void) {
   hh_log("startup: menu mode %d, already running %d, first start since boot %d -> %s",
          g_cfg.open_browser, was_running, first_boot_start, open_menu ? "open menu" : "quiet");
   if (open_menu && plat_launch_browser(url))
-    plat_notify("Home Screen Manager: couldn't open the browser.\nUse http://%s:%d from a phone/PC.",
-                ip[0] ? ip : "<PS5-IP>", HH_PORT);
+    plat_notify("Home Screen Manager: nao foi possivel abrir o navegador.\nUse http://%s:%d em um celular ou PC.",
+                ip[0] ? ip : "<IP-do-PS5>", HH_PORT);
 
   /* keep the home screen de-cluttered after games are played */
   {
@@ -4630,6 +4630,6 @@ int main(void) {
   }
   if (srv >= 0) close(srv);
   unlink(g_alive_path); /* a clean stop */
-  plat_notify("Home Screen Manager closed");
+  plat_notify("Home Screen Manager encerrado");
   return 0;
 }

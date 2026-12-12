@@ -207,7 +207,7 @@ static void *worker(void *arg) {
   if (gh) {
     set_phase("available", "Home Screen Manager v%s is available.", gv);
     if (j.notify)
-      plat_notify("Home Screen Manager v%s is available on GitHub and the ProsperoStore", gv);
+      plat_notify("Home Screen Manager v%s esta disponivel no GitHub e na ProsperoStore", gv);
   } else {
     set_phase("idle", "You have the latest version (v%s).", HH_VERSION);
   }

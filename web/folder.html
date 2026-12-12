@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Folder</title>
+<title>Pasta</title>
 <link rel="icon" id="favicon" href="data:,">
 <style>
 :root{--bg:#07080c;--text:#f2f4f8;--muted:#9aa3b5;--focus:#ffffff;--accent:#2f6df5}
@@ -110,38 +110,38 @@ body.noedit .foot{display:none}
 <div class="wrap">
   <header id="head">
     <div class="ficon"><img id="ficon" alt=""></div>
-    <h1 id="title">Folder</h1>
+    <h1 id="title">Pasta</h1>
   </header>
   <div class="bar" id="bar">
     <span id="count"></span>
     <span class="ctl">
-      <button class="sort" id="sortBtn" onclick="toggleSort()">Sort by: <b id="sortLbl">Most Recent</b></button>
+      <button class="sort" id="sortBtn" onclick="toggleSort()">Ordenar por: <b id="sortLbl">Mais recentes</b></button>
       <span class="vwrap">
-        <button class="sort" id="viewBtn" aria-haspopup="true" onclick="toggleView()">View: <b id="viewLbl">Icon</b><i class="arr"></i></button>
+        <button class="sort" id="viewBtn" aria-haspopup="true" onclick="toggleView()">Exibição: <b id="viewLbl">Ícones</b><i class="arr"></i></button>
         <div class="vmenu" id="vmenu">
-          <button class="vopt" data-v="grid" onclick="setView('grid')">Icon</button>
-          <button class="vopt" data-v="compact" onclick="setView('compact')">Compact</button>
-          <button class="vopt" data-v="list" onclick="setView('list')">List</button>
+          <button class="vopt" data-v="grid" onclick="setView('grid')">Ícones</button>
+          <button class="vopt" data-v="compact" onclick="setView('compact')">Compacta</button>
+          <button class="vopt" data-v="list" onclick="setView('list')">Lista</button>
         </div>
       </span>
       <span class="vwrap">
-        <button class="sort" id="optBtn" aria-haspopup="true" onclick="toggleOpt()"><span id="optName">Tiles per row</span>: <b id="optLbl">6</b><i class="arr"></i></button>
+        <button class="sort" id="optBtn" aria-haspopup="true" onclick="toggleOpt()"><span id="optName">Ícones por linha</span>: <b id="optLbl">6</b><i class="arr"></i></button>
         <div class="vmenu" id="omenu"></div>
       </span>
     </span>
   </div>
   <div id="grid" class="grid"></div>
   <div id="msg" class="msg" style="display:none"></div>
-  <div class="foot"><a id="edit" href="/">Edit this folder in Home Screen Manager</a></div>
+  <div class="foot"><a id="edit" href="/">Editar esta pasta no Home Screen Manager</a></div>
 </div>
 <div class="toast" id="toast"></div>
 <div class="ask" id="ask"><div class="box"><div class="t" id="askT"></div><div class="s" id="askS"></div>
-  <button id="askYes">Close it and start</button><button class="ghost" id="askNo" onclick="hideAsk()">Cancel</button></div></div>
+  <button id="askYes">Fechar e iniciar</button><button class="ghost" id="askNo" onclick="hideAsk()">Cancelar</button></div></div>
 
 <script>
 var folder = null, sortMode = 'recent', cols = 5, viewMode = 'grid';
 var perRow = 6, listCols = { compact: 1, list: 1 }; /* tiles per row in the icon view (5 to 10), columns in compact and in list (1 to 3, each its own) */
-var VIEWS = { grid: 'Icon', compact: 'Compact', list: 'List' }; /* grid: icons; compact: picture + title; list: titles only */
+var VIEWS = { grid: 'Ícones', compact: 'Compacta', list: 'Lista' }; /* grid: icons; compact: picture + title; list: titles only */
 var id = (location.pathname.match(/\/folder\/([A-Z0-9]{9})/) || [])[1] || '';
 try { if (localStorage.getItem('hh_sort') === 'name') sortMode = 'name'; } catch (e) {}
 try { var sv = localStorage.getItem('hh_view'); if (sv && VIEWS[sv]) viewMode = sv; } catch (e) {}
@@ -165,7 +165,7 @@ function req(method, url, cb) {
   x.timeout = 20000;
   x.onload = function () { var j; try { j = JSON.parse(x.responseText); } catch (e) { j = { ok: false, error: 'HTTP ' + x.status }; } cb(j); };
   x.onerror = x.ontimeout = function () {
-    cb({ ok: false, network: true, error: 'Home Screen Manager is not running. Start it from Payload Manager, then open this folder again.' });
+    cb({ ok: false, network: true, error: 'O Home Screen Manager não está em execução. Inicie-o pelo Payload Manager e abra esta pasta de novo.' });
   };
   x.send(method === 'POST' ? '' : null);
 }
@@ -185,7 +185,7 @@ function toast(t) {
 }
 
 function load() {
-  if (!id) { showMsg('Folder not found.'); return; }
+  if (!id) { showMsg('Pasta não encontrada.'); return; }
   document.getElementById('edit').href = '/#folder=' + id;
   document.getElementById('favicon').href = '/api/folder_icon?id=' + id;
   req('GET', '/api/folder?id=' + id, function (j) {
@@ -214,15 +214,15 @@ function sorted() {
 
 function render() {
   var items = sorted();
-  document.getElementById('sortLbl').textContent = sortMode === 'name' ? 'Name' : 'Most Recent';
-  document.getElementById('count').textContent = 'All: ' + items.length;
+  document.getElementById('sortLbl').textContent = sortMode === 'name' ? 'Nome' : 'Mais recentes';
+  document.getElementById('count').textContent = 'Todos: ' + items.length;
   document.getElementById('viewLbl').textContent = VIEWS[viewMode];
   var opts = document.querySelectorAll('.vopt');
   for (var o = 0; o < opts.length; o++) opts[o].className = 'vopt' + (opts[o].getAttribute('data-v') === viewMode ? ' on' : '');
   document.getElementById('grid').className = 'grid' + (viewMode === 'grid' ? '' : ' ' + viewMode);
   document.getElementById('grid').style.gridTemplateColumns = 'repeat(' + (viewMode === 'grid' ? perRow : listCols[viewMode]) + ',minmax(0,1fr))';
   document.getElementById('grid').style.fontSize = viewMode === 'grid' && perRow > 7 ? (perRow > 9 ? '.7em' : '.8em') : '';
-  document.getElementById('optName').textContent = viewMode === 'grid' ? 'Tiles per row' : 'Columns';
+  document.getElementById('optName').textContent = viewMode === 'grid' ? 'Ícones por linha' : 'Colunas';
   document.getElementById('optLbl').textContent = viewMode === 'grid' ? perRow : listCols[viewMode];
   var oc = document.querySelectorAll('#omenu .vopt'), ov = viewMode === 'grid' ? perRow : listCols[viewMode];
   for (var q = 0; q < oc.length; q++) oc[q].className = 'vopt' + (parseInt(oc[q].getAttribute('data-n'), 10) === ov ? ' on' : '');
@@ -234,7 +234,7 @@ function render() {
       '<span class="name"><span class="nt">' + esc(t.name) + '</span></span></button>';
   }
   document.getElementById('grid').innerHTML = html;
-  if (!items.length) showMsg('This folder is empty. Add games to it in Home Screen Manager.');
+  if (!items.length) showMsg('Esta pasta está vazia. Adicione jogos a ela no Home Screen Manager.');
   var tiles = document.querySelectorAll('.tile');
   if (viewMode !== 'list') for (var k = 0; k < tiles.length; k++) art(tiles[k]);
   if (tiles.length) { tiles[0].focus(); lastPad = Date.now(); } /* the first game starts highlighted, and X starts it */
@@ -331,7 +331,7 @@ function startLaunch(id, name, closeRunning) {
   if (launching) return;
   launching = true;
   hideAsk();
-  toast('Starting ' + name + '…');
+  toast('Iniciando ' + name + '…');
   req('POST', '/api/launch?local=' + (LOCAL ? 1 : 0) + (closeRunning ? '&close_running=1' : '') +
       '&id=' + id, function (j) {
     if (!j.ok) { launching = false; if (!j.network) toast(j.error); return; }
@@ -388,8 +388,8 @@ function selfClose() {
 
 var askFrom = null;
 function ask(other, id, name) {
-  document.getElementById('askT').innerHTML = '<b>' + esc(other) + '</b> is running. Close it and start <b>' + esc(name) + '</b>?';
-  document.getElementById('askS').textContent = 'Anything you haven\'t saved in ' + other + ' will be lost.';
+  document.getElementById('askT').innerHTML = '<b>' + esc(other) + '</b> está em execução. Fechá-lo e iniciar <b>' + esc(name) + '</b>?';
+  document.getElementById('askS').textContent = 'Tudo o que você não salvou em ' + other + ' será perdido.';
   document.getElementById('askYes').onclick = function () { startLaunch(id, name, true); };
   askFrom = document.activeElement;
   document.getElementById('ask').className = 'ask show';

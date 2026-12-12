@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -296,9 +296,9 @@ summary .n{margin-left:10px;color:var(--muted);font-weight:500;font-size:.85em}
   <header>
     <div class="logo"><svg viewBox="0 0 512 512"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6378"/><stop offset="1" stop-color="#161922"/></linearGradient><linearGradient id="ld" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c414f"/><stop offset="1" stop-color="#333743"/></linearGradient><linearGradient id="ly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd36e"/><stop offset="1" stop-color="#fabd3c"/></linearGradient></defs><rect width="512" height="512" rx="96" fill="url(#lg)"/><rect x="36" y="36" width="208" height="208" rx="22" fill="url(#ld)" stroke="#969eb2" stroke-opacity=".6" stroke-width="3"/><rect x="268" y="36" width="208" height="208" rx="22" fill="url(#ld)" stroke="#969eb2" stroke-opacity=".6" stroke-width="3"/><rect x="36" y="268" width="208" height="208" rx="22" fill="url(#ld)" stroke="#969eb2" stroke-opacity=".6" stroke-width="3"/><rect x="268" y="268" width="208" height="208" rx="22" fill="url(#ly)"/></svg></div>
     <h1>Home Screen Manager<span class="ver" id="ver"></span></h1>
-    <button class="ghost small themebtn" id="themeBtn" onclick="toggleTheme()">Light mode</button>
+    <button class="ghost small themebtn" id="themeBtn" onclick="toggleTheme()">Modo claro</button>
   </header>
-  <p class="sub">It only does everything you want with your PS5 home screen.</p>
+  <p class="sub">Faz tudo o que você quiser com a tela inicial do seu PS5.</p>
   <p class="welcome" id="welcome"></p>
 
   <div class="banner" id="banner"><div class="msg" id="bannerMsg"></div><span id="bannerAct"></span></div>
@@ -307,112 +307,112 @@ summary .n{margin-left:10px;color:var(--muted);font-weight:500;font-size:.85em}
 
   <div id="mainView">
   <div class="row" id="holdRow" style="margin-top:20px">
-    <div class="txt">Make several changes before manually refreshing the home screen<div class="hint">If you choose this option the home screen will not refresh automatically after every single change you make like usual. You will be able to make as many changes as you like but you will have to <b>manually refresh the home screen at the bottom of this screen</b> for all of the changes to take effect simultaneously.</div></div>
-    <button class="switch" id="sw_hold" aria-label="Make several changes before manually refreshing the home screen" onclick="toggleSetting('hold_refresh')"></button>
+    <div class="txt">Fazer várias alterações antes de atualizar a tela inicial manualmente<div class="hint">Com esta opção, a tela inicial não é atualizada sozinha a cada alteração, como de costume. Você pode fazer quantas alterações quiser, mas precisará <b>atualizar a tela inicial manualmente no fim desta página</b> para que todas tenham efeito ao mesmo tempo.</div></div>
+    <button class="switch" id="sw_hold" aria-label="Fazer várias alterações antes de atualizar a tela inicial manualmente" onclick="toggleSetting('hold_refresh')"></button>
   </div>
   <details class="section" id="mainSec">
-    <summary><span class="sumh">Folders and Tiles</span></summary>
-  <p class="hint" style="margin:4px 0 10px">Your games, apps and folders, grouped by the tab they sit on. Press <b>Edit</b> on any one
-    to rename it, change its picture or background, or move it to the other tab. <b>Create a New Folder</b> groups games under one tile.</p>
-    <div class="actions" style="margin:4px 0 8px;justify-content:flex-end"><button class="gold small" onclick="editFolder(null)">Create a New Folder</button></div>
+    <summary><span class="sumh">Pastas e ícones</span></summary>
+  <p class="hint" style="margin:4px 0 10px">Seus jogos, aplicativos e pastas, agrupados pela aba em que ficam. Toque em <b>Editar</b> em qualquer um
+    para renomear, trocar a imagem ou o plano de fundo, ou mover para a outra aba. <b>Criar nova pasta</b> reúne jogos em um único ícone.</p>
+    <div class="actions" style="margin:4px 0 8px;justify-content:flex-end"><button class="gold small" onclick="editFolder(null)">Criar nova pasta</button></div>
 
   <div class="toolbar">
-    <input class="search" id="q" type="search" placeholder="Search by name or title ID" oninput="renderList()" autocomplete="off">
+    <input class="search" id="q" type="search" placeholder="Buscar por nome ou ID do título" oninput="renderList()" autocomplete="off">
     <div class="chips" id="chips"></div>
-    <button class="ghost small" id="refreshTop" style="margin-left:auto" onclick="reloadShell(this)">Refresh home screen</button>
+    <button class="ghost small" id="refreshTop" style="margin-left:auto" onclick="reloadShell(this)">Atualizar tela inicial</button>
   </div>
-  <div id="list"><div class="empty"><span class="spin"></span>&nbsp; Loading your games and apps…</div></div>
+  <div id="list"><div class="empty"><span class="spin"></span>&nbsp; Carregando seus jogos e aplicativos…</div></div>
 
   </details>
 
   <details class="section" id="hideOpts">
-    <summary><span class="sumh">Folder and Tile Options</span></summary>
+    <summary><span class="sumh">Opções de pastas e ícones</span></summary>
   <div class="row">
-    <div class="txt">Keep folders first<div class="hint">Your folders stay in the first spots of their tab, ahead of every game and app, even after you play something else. The folder you open still moves to the front of the folders. Turn off to let the PS5 order everything by recent play.</div></div>
-    <button class="switch" id="sw_ff" aria-label="Keep folders first" onclick="toggleSetting('folders_first')"></button>
+    <div class="txt">Manter as pastas primeiro<div class="hint">Suas pastas ficam nas primeiras posições da aba, antes de todos os jogos e aplicativos, mesmo depois de você jogar outra coisa. A pasta que você abre ainda vai para a frente das pastas. Desative para o PS5 ordenar tudo pelo uso mais recente.</div></div>
+    <button class="switch" id="sw_ff" aria-label="Manter as pastas primeiro" onclick="toggleSetting('folders_first')"></button>
   </div>
     <div class="row">
-      <div class="txt">Folder page: show the name and picture<div class="hint">Shows the folder's picture and name at the top of its page.</div></div>
-      <button class="switch" id="sw_fh" aria-label="Folder page: show the name and picture" onclick="toggleSetting('folder_header')"></button>
+      <div class="txt">Página da pasta: mostrar o nome e a imagem<div class="hint">Mostra a imagem e o nome da pasta no topo da página dela.</div></div>
+      <button class="switch" id="sw_fh" aria-label="Página da pasta: mostrar o nome e a imagem" onclick="toggleSetting('folder_header')"></button>
     </div>
     <div class="row">
-      <div class="txt">Folder page: show the count and sort row<div class="hint">The line above the games with how many there are and the Sort by button. Turn off to show just the games; the sort order you chose last stays in use.</div></div>
-      <button class="switch" id="sw_fb" aria-label="Folder page: show the count and sort row" onclick="toggleSetting('folder_bar')"></button>
+      <div class="txt">Página da pasta: mostrar a contagem e a ordenação<div class="hint">A linha acima dos jogos com a quantidade deles e o botão Ordenar por. Desative para mostrar só os jogos; a última ordenação escolhida continua valendo.</div></div>
+      <button class="switch" id="sw_fb" aria-label="Página da pasta: mostrar a contagem e a ordenação" onclick="toggleSetting('folder_bar')"></button>
     </div>
     <div class="row">
-      <div class="txt">Folder page: show the edit link<div class="hint">The small "Edit this folder in Home Screen Manager" text under the games on the folder page. Turn off to hide it; you can still edit a folder from the Home screen list.</div></div>
-      <button class="switch" id="sw_fe" aria-label="Folder page: show the edit link" onclick="toggleSetting('folder_edit')"></button>
+      <div class="txt">Página da pasta: mostrar o link de edição<div class="hint">O texto pequeno "Editar esta pasta no Home Screen Manager" abaixo dos jogos, na página da pasta. Desative para ocultá-lo; você ainda pode editar a pasta pela lista da tela inicial.</div></div>
+      <button class="switch" id="sw_fe" aria-label="Página da pasta: mostrar o link de edição" onclick="toggleSetting('folder_edit')"></button>
     </div>
     <div class="row">
-      <div class="txt">Keep tiles hidden<div class="hint">If the PS5 brings a hidden tile back — after an update, or after you play a game that was inside a folder — Home Screen Manager hides it again by itself, every few seconds while it's running. Turn off to leave the PS5's changes alone.<br>Other apps that add or change games, such as PS4 Mount or ShadowMountPlus, make the console reshuffle the home screen while they work: folders can show up on the Media tab and hidden games can appear for a moment. That is normal. Home Screen Manager waits until the other app is done and then puts everything back by itself, without restarting the home screen. Open and close any game or folder to redraw it sooner.</div></div>
-      <button class="switch" id="sw_reapply" aria-label="Keep tiles hidden" onclick="toggleSetting('reapply')"></button>
+      <div class="txt">Manter ícones ocultos<div class="hint">Se o PS5 trouxer de volta um ícone oculto (depois de uma atualização ou de você jogar um jogo que estava dentro de uma pasta), o Home Screen Manager o oculta de novo sozinho, a cada poucos segundos enquanto estiver rodando. Desative para não interferir nas alterações do PS5.<br>Outros aplicativos que adicionam ou alteram jogos, como PS4 Mount ou ShadowMountPlus, fazem o console reorganizar a tela inicial enquanto trabalham: pastas podem aparecer na aba Mídia e jogos ocultos podem surgir por um instante. Isso é normal. O Home Screen Manager espera o outro aplicativo terminar e depois coloca tudo de volta sozinho, sem reiniciar a tela inicial. Abra e feche qualquer jogo ou pasta para redesenhá-la mais cedo.</div></div>
+      <button class="switch" id="sw_reapply" aria-label="Manter ícones ocultos" onclick="toggleSetting('reapply')"></button>
     </div>
     <div class="row">
-      <div class="txt">Show a running game<div class="hint">While a game that is hidden (for example one inside a folder) is running, its tile stays on the home screen, in front of the folders, so you can close it from the home row. It is hidden again after you close the game. Turn off to hide it straight away.</div></div>
-      <button class="switch" id="sw_run" aria-label="Show a running game" onclick="toggleSetting('show_running')"></button>
+      <div class="txt">Mostrar o jogo em execução<div class="hint">Enquanto um jogo oculto (por exemplo, um dentro de uma pasta) está em execução, o ícone dele fica na tela inicial, na frente das pastas, para você poder fechá-lo pela linha inicial. Ele volta a ficar oculto depois que você fecha o jogo. Desative para ocultá-lo na hora.</div></div>
+      <button class="switch" id="sw_run" aria-label="Mostrar o jogo em execução" onclick="toggleSetting('show_running')"></button>
     </div>
   </details>
 
   <details class="section" id="bgSec">
-    <summary><span class="sumh">Wallpapers</span></summary>
-    <p class="hint">Use one still picture as the background of many games at once. The home screen shows it behind the games while a game is highlighted. Home Screen Manager converts the picture once and shares the result between the games. Folders and games without a background entry are left out.</p>
+    <summary><span class="sumh">Planos de fundo</span></summary>
+    <p class="hint">Use uma imagem estática como plano de fundo de vários jogos de uma vez. A tela inicial a mostra atrás dos jogos enquanto um deles está selecionado. O Home Screen Manager converte a imagem uma só vez e compartilha o resultado entre os jogos. Pastas e jogos sem entrada de plano de fundo ficam de fora.</p>
     <div class="actions">
-      <button class="ghost" onclick="bgUsbLoad(this)">Choose from PS5 USB Drive</button>
+      <button class="ghost" onclick="bgUsbLoad(this)">Escolher do USB do PS5</button>
       <span id="bgFileRow"><input type="file" id="bgFile" accept="image/*" onchange="bgUpload()"></span>
     </div>
     <div class="hint" id="bgUsbHint"></div>
     <div class="bgpick" id="bgUsbGrid"></div>
     <div id="bgPrev"></div>
     <div id="bgTiles"></div>
-    <label class="check" id="bgOvRow" style="display:none"><input type="checkbox" id="bgOverwrite" onchange="bgCount()">&nbsp; Overwrite backgrounds I've already set</label>
-    <label class="check" id="bgDefRow" style="display:none;align-items:flex-start"><input type="checkbox" id="bgDefault" style="margin-top:2px" onchange="bgToggle('NPXS00000',this.checked)">&nbsp; <span><b>Change default PS5 background.</b> Some games or apps that have no background of their own use the PS5's default. These cannot hold a single custom background. Use this option to replace the PS5 default background with yours and all games and apps without a background will display it.</span></label>
+    <label class="check" id="bgOvRow" style="display:none"><input type="checkbox" id="bgOverwrite" onchange="bgCount()">&nbsp; Substituir os planos de fundo que já defini</label>
+    <label class="check" id="bgDefRow" style="display:none;align-items:flex-start"><input type="checkbox" id="bgDefault" style="margin-top:2px" onchange="bgToggle('NPXS00000',this.checked)">&nbsp; <span><b>Alterar o plano de fundo padrão do PS5.</b> Alguns jogos ou aplicativos sem plano de fundo próprio usam o padrão do PS5. Eles não aceitam um plano de fundo personalizado individual. Use esta opção para trocar o plano de fundo padrão do PS5 pelo seu, e todos os jogos e aplicativos sem plano de fundo vão exibi-lo.</span></label>
     <div class="hint" id="bgSummary"></div>
-    <div class="attn" id="bgAttn"><b>!ATTENTION!</b> Applying or undoing a background for many games can take a while. Please do not open any apps or games while it runs. When it has finished, the homescreen will refresh automatically to show the results.</div>
+    <div class="attn" id="bgAttn"><b>!ATENÇÃO!</b> Aplicar ou desfazer um plano de fundo em muitos jogos pode demorar. Não abra aplicativos nem jogos enquanto isso roda. Ao terminar, a tela inicial será atualizada sozinha para mostrar o resultado.</div>
     <div class="actions">
-      <button class="gold" id="bgApplyBtn" onclick="bgApply(this)" disabled>Apply</button>
-      <button class="ghost" id="bgUndoSelBtn" onclick="bgUndoSel(this)" disabled>Use the original for the selected</button>
-      <button class="ghost" onclick="bgUndo(this)">Use the original for all</button>
+      <button class="gold" id="bgApplyBtn" onclick="bgApply(this)" disabled>Aplicar</button>
+      <button class="ghost" id="bgUndoSelBtn" onclick="bgUndoSel(this)" disabled>Usar o original nos selecionados</button>
+      <button class="ghost" onclick="bgUndo(this)">Usar o original em todos</button>
     </div>
     <div class="fm-msg" id="bgMsg"></div>
 
   </details>
 
   <details class="section" id="avSec" ontoggle="if(this.open){AVI.av.load();AVI.al.load()}">
-    <summary><span class="sumh">Profile Pictures</span></summary>
-    <h3 class="avh">Single Profile Picture</h3>
-    <p class="hint">Change the profile picture of any console user. The original image is saved and can be restored anytime. Your new picture is shown after the home screen refreshes.</p>
+    <summary><span class="sumh">Fotos de perfil</span></summary>
+    <h3 class="avh">Foto de perfil única</h3>
+    <p class="hint">Troque a foto de perfil de qualquer usuário do console. A imagem original é guardada e pode ser restaurada a qualquer momento. A nova foto aparece depois que a tela inicial é atualizada.</p>
     <div class="hint" id="avState"></div>
     <div id="avBody">
       <div class="avusers" id="avUsers"></div>
       <div class="actions">
-        <button class="ghost" onclick="toggleUsbPics(this,'avatar')">Choose from PS5 USB Drive</button>
+        <button class="ghost" onclick="toggleUsbPics(this,'avatar')">Escolher do USB do PS5</button>
         <span><input type="file" id="avFile" accept="image/*" onchange="AVI.av.pickFile()"></span>
       </div>
       <div id="avUsbHome"></div>
       <div id="avChosen"></div>
       <div id="avPool"></div>
-      <div class="attn"><b>!ATTENTION!</b> This writes files in the console's profile folder of that user. After saving, the home screen refreshes automatically to show the new picture. If you don't see the change, restart the console. If it doesn't work for you, use the original picture.</div>
+      <div class="attn"><b>!ATENÇÃO!</b> Isso grava arquivos na pasta de perfil desse usuário no console. Depois de salvar, a tela inicial é atualizada sozinha para mostrar a nova foto. Se você não vir a mudança, reinicie o console. Se não funcionar, use a foto original.</div>
       <div class="actions">
-        <button class="ghost" id="avReset" onclick="AVI.av.undo(this)" style="display:none">Use the original picture</button>
+        <button class="ghost" id="avReset" onclick="AVI.av.undo(this)" style="display:none">Usar a foto original</button>
       </div>
       <div class="fm-msg" id="avMsg"></div>
     </div>
     <div class="avsub" id="alSec">
-    <h3 class="avh">Multiple Profile Pictures Playlist</h3>
-    <p class="hint">Create a profile picture playlist. Choose up to 12 images and they will be displayed randomly. The original image is saved and can be restored anytime. Your new playlist starts after the home screen refreshes.</p>
+    <h3 class="avh">Lista de fotos de perfil</h3>
+    <p class="hint">Crie uma lista de fotos de perfil. Escolha até 12 imagens e elas serão exibidas em ordem aleatória. A imagem original é guardada e pode ser restaurada a qualquer momento. A nova lista começa depois que a tela inicial é atualizada.</p>
     <div class="hint" id="alState"></div>
     <div id="alBody">
       <div class="avusers" id="alUsers"></div>
       <div class="actions">
-        <button class="ghost" onclick="toggleUsbPics(this,'avatarlist')">Choose from PS5 USB Drive</button>
+        <button class="ghost" onclick="toggleUsbPics(this,'avatarlist')">Escolher do USB do PS5</button>
         <span><input type="file" id="alFile" accept="image/*" onchange="AVI.al.pickFile()"></span>
       </div>
       <div id="alUsbHome"></div>
       <div id="alChosen"></div>
       <div id="alPool"></div>
-      <div class="attn"><b>!ATTENTION!</b> This writes files in the console's profile folder of that user. After saving, the home screen refreshes automatically to show the new picture. If you don't see the change, restart the console. If it doesn't work for you, use the original picture.</div>
+      <div class="attn"><b>!ATENÇÃO!</b> Isso grava arquivos na pasta de perfil desse usuário no console. Depois de salvar, a tela inicial é atualizada sozinha para mostrar a nova foto. Se você não vir a mudança, reinicie o console. Se não funcionar, use a foto original.</div>
       <div class="actions">
-        <button class="ghost" id="alReset" onclick="AVI.al.undo(this)" style="display:none">Use the original picture</button>
+        <button class="ghost" id="alReset" onclick="AVI.al.undo(this)" style="display:none">Usar a foto original</button>
       </div>
       <div class="fm-msg" id="alMsg"></div>
     </div>
@@ -420,263 +420,263 @@ summary .n{margin-left:10px;color:var(--muted);font-weight:500;font-size:.85em}
   </details>
 
   <details class="section" id="muSec" ontoggle="if(this.open)muLoad()">
-    <summary><span class="sumh">Home Screen Music</span></summary>
-    <p class="hint">Play your own song on the home screen. You can use WAV or MP3 files up to 100MB. Songs longer than 5 minutes are cut, then the music loops. The console's original is kept: <b>Use the original music</b> puts it back.</p>
+    <summary><span class="sumh">Música da tela inicial</span></summary>
+    <p class="hint">Toque a sua própria música na tela inicial. Você pode usar arquivos WAV ou MP3 de até 100 MB. Músicas com mais de 5 minutos são cortadas, e depois a música se repete. A original do console é guardada: <b>Usar a música original</b> a coloca de volta.</p>
     <div class="hint" id="muState"></div>
     <div id="muBody">
       <div class="actions">
-        <button class="ghost" onclick="muUsbLoad(this)">Choose from PS5 USB Drive</button>
+        <button class="ghost" onclick="muUsbLoad(this)">Escolher do USB do PS5</button>
         <span><input type="file" id="muFile" accept=".mp3,.wav,audio/mpeg,audio/wav,audio/x-wav" onchange="muPickFile()"></span>
       </div>
       <div class="hint" id="muUsbHint"></div>
       <div id="muUsbList"></div>
       <div id="muChosen"></div>
-      <div class="row"><div class="txt"><b>Volume</b> <span id="muVolTxt">0 dB (the same loudness as the console's music)</span>
+      <div class="row"><div class="txt"><b>Volume</b> <span id="muVolTxt">0 dB (o mesmo volume da música do console)</span>
         <div class="zoomrow"><input type="range" id="muVol" min="-12" max="12" step="1" value="0" oninput="muVolDraw()" style="width:100%;max-width:340px"></div>
-        <div class="hint">The volume is matched to the console's own music automatically. Changing it means converting the song again.</div></div></div>
-      <div class="attn"><b>!ATTENTION!</b> When the song is in place (or the original is back), the homescreen will refresh automatically to start the new music. Please do not open any apps or games while it converts. If you don't hear the change, restart the console. If it doesn't work for you, use the original music.</div>
+        <div class="hint">O volume é ajustado automaticamente ao da música do console. Alterá-lo exige converter a música de novo.</div></div></div>
+      <div class="attn"><b>!ATENÇÃO!</b> Quando a música estiver no lugar (ou a original voltar), a tela inicial será atualizada sozinha para tocar a nova música. Não abra aplicativos nem jogos durante a conversão. Se você não ouvir a mudança, reinicie o console. Se não funcionar, use a música original.</div>
       <div class="actions">
-        <button id="muGo" onclick="muConvert(this)" disabled>Convert and use</button>
-        <button class="ghost" id="muCancel" onclick="muCancelJob()" style="display:none">Cancel</button>
-        <button class="ghost" id="muReset" onclick="muUndo(this)">Use the original music</button>
+        <button id="muGo" onclick="muConvert(this)" disabled>Converter e usar</button>
+        <button class="ghost" id="muCancel" onclick="muCancelJob()" style="display:none">Cancelar</button>
+        <button class="ghost" id="muReset" onclick="muUndo(this)">Usar a música original</button>
       </div>
       <div class="fm-msg" id="muMsg"></div>
-      <div class="hint">If another tool (Prospero Themes, for example) changed the home music earlier, the "original" Home Screen Manager keeps is that tool's file. It can't tell the difference.</div>
+      <div class="hint">Se outra ferramenta (o Prospero Themes, por exemplo) já tiver trocado a música da tela inicial, a "original" que o Home Screen Manager guarda é o arquivo dessa ferramenta. Ele não consegue notar a diferença.</div>
     </div>
   </details>
 
   <details class="section" id="ftSec" ontoggle="if(this.open)ftLoad()">
-    <summary><span class="sumh">System Font</span></summary>
-    <p class="hint">Change the font the whole console draws its text with. Choose one of the fonts below or add your own font file (.ttf or .otf). The console's own fonts are copied first and <b>Use the original font</b> puts them back.</p>
+    <summary><span class="sumh">Fonte do sistema</span></summary>
+    <p class="hint">Troque a fonte com que o console escreve todos os textos. Escolha uma das fontes abaixo ou adicione seu próprio arquivo de fonte (.ttf ou .otf). As fontes do console são copiadas antes, e <b>Usar a fonte original</b> as coloca de volta.</p>
     <div class="hint" id="ftState"></div>
     <div id="ftBody">
       <div id="ftList"></div>
-      <p class="hint"><b>Your fonts:</b></p>
+      <p class="hint"><b>Suas fontes:</b></p>
       <div id="ftCustom"></div>
       <div class="actions">
-        <button class="ghost" onclick="ftUsbLoad(this)">Choose from PS5 USB Drive</button>
+        <button class="ghost" onclick="ftUsbLoad(this)">Escolher do USB do PS5</button>
         <span><input type="file" id="ftFile" accept=".ttf,.otf,font/ttf,font/otf" onchange="ftPickFile()"></span>
-        <a class="btn ghost" id="ftDownload" href="https://github.com/lazyboy6791/PS5HomeScreenManager/raw/refs/heads/main/font_collection.zip" target="_blank" rel="noopener">Download a Font Collection</a>
+        <a class="btn ghost" id="ftDownload" href="https://github.com/lazyboy6791/PS5HomeScreenManager/raw/refs/heads/main/font_collection.zip" target="_blank" rel="noopener">Baixar uma coleção de fontes</a>
       </div>
       <div class="hint" id="ftUsbHint"></div>
       <div id="ftUsbList"></div>
-      <div class="attn"><b>!ATTENTION!</b> The home screen will refresh automatically after your new font is applied. The provided fonts have only been tested on a console with english language! If your language uses special characters and an incomplete font file is used that does not include those characters there could be certain issues, like missing characters or no font being displayed at all. In that case use the "Use the original font" button to revert to the default PS5 font.</div>
+      <div class="attn"><b>!ATENÇÃO!</b> A tela inicial será atualizada sozinha depois que a nova fonte for aplicada. As fontes fornecidas só foram testadas em console com o idioma inglês! Se o seu idioma tem caracteres especiais e a fonte usada está incompleta e não os inclui, podem ocorrer problemas, como caracteres ausentes ou nenhuma fonte exibida. Nesse caso, use o botão "Usar a fonte original" para voltar à fonte padrão do PS5.</div>
       <div class="actions">
-        <button id="ftGo" onclick="ftUse(this)" disabled>Use this font</button>
-        <button class="ghost" id="ftReset" onclick="ftOriginal(this)">Use the original font</button>
+        <button id="ftGo" onclick="ftUse(this)" disabled>Usar esta fonte</button>
+        <button class="ghost" id="ftReset" onclick="ftOriginal(this)">Usar a fonte original</button>
       </div>
       <div class="fm-msg" id="ftMsg"></div>
     </div>
   </details>
 
   <details class="section" id="nmSec">
-    <summary><span class="sumh">Clean Up Game Names</span></summary>
-    <p class="hint">Clean up game names in one go. You see every change before anything is saved, and <b>Use the original names</b> undoes it.</p>
-    <label class="check"><input type="checkbox" id="nmMarks" checked onchange="nmChanged()">&nbsp; Remove &trade;, &reg; and &copy;</label>
-    <label class="check"><input type="checkbox" id="nmPlat" checked onchange="nmChanged()">&nbsp; Remove platform tags such as (PS4) and (PS5)</label>
-    <label class="check"><input type="checkbox" id="nmSpaces" checked onchange="nmChanged()">&nbsp; Clean up spaces</label>
-    <label class="check"><input type="checkbox" id="nmCase" onchange="nmChanged()">&nbsp; Fix capital letters</label>
-    <div class="hint" style="margin:2px 0 0 32px">For names that are all upper case or all lower case, such as GOD OF WAR, and for words of four or more capital letters inside a name that has both, such as RESIDENT EVIL requiem. Shorter capital words (GTA, NBA) and the names you keep as written are left alone. Small words like of, the and and stay small. Roman numerals and words with digits are left alone.</div>
-    <div class="hint" style="margin-top:16px">Your own words and phrases to remove from names, in any language:</div>
+    <summary><span class="sumh">Limpar nomes de jogos</span></summary>
+    <p class="hint">Limpe os nomes dos jogos de uma vez. Você vê cada alteração antes de salvar, e <b>Usar os nomes originais</b> desfaz tudo.</p>
+    <label class="check"><input type="checkbox" id="nmMarks" checked onchange="nmChanged()">&nbsp; Remover &trade;, &reg; e &copy;</label>
+    <label class="check"><input type="checkbox" id="nmPlat" checked onchange="nmChanged()">&nbsp; Remover marcas de plataforma, como (PS4) e (PS5)</label>
+    <label class="check"><input type="checkbox" id="nmSpaces" checked onchange="nmChanged()">&nbsp; Limpar espaços</label>
+    <label class="check"><input type="checkbox" id="nmCase" onchange="nmChanged()">&nbsp; Corrigir letras maiúsculas</label>
+    <div class="hint" style="margin:2px 0 0 32px">Vale para nomes todos em maiúsculas ou todos em minúsculas, como GOD OF WAR, e para palavras com quatro ou mais letras maiúsculas dentro de um nome que tem os dois tipos, como RESIDENT EVIL requiem. Palavras curtas em maiúsculas (GTA, NBA) e os nomes que você mantém como estão não são alterados. Palavrinhas como of, the e and ficam em minúsculas. Algarismos romanos e palavras com números não são alterados.</div>
+    <div class="hint" style="margin-top:16px">Suas próprias palavras e frases para remover dos nomes, em qualquer idioma:</div>
     <div id="nmWords"></div>
     <div class="sugg" id="nmSugg"></div>
     <div class="actions">
-      <input type="text" id="nmWordIn" placeholder="Type a word or phrase" maxlength="60">
-      <button class="ghost" onclick="nmAdd()">Add</button>
+      <input type="text" id="nmWordIn" placeholder="Digite uma palavra ou frase" maxlength="60">
+      <button class="ghost" onclick="nmAdd()">Adicionar</button>
     </div>
-    <div class="subhead">Keep name as intended.</div>
-    <div class="hint">Words that must keep the capitals you write here when letters are fixed, for example FIFA or inFAMOUS:</div>
+    <div class="subhead">Manter o nome como deve ser.</div>
+    <div class="hint">Palavras que devem manter as maiúsculas escritas aqui quando as letras são corrigidas, por exemplo FIFA ou inFAMOUS:</div>
     <div id="nmKeep"></div>
     <div class="sugg" id="nmKeepSugg"></div>
     <div class="actions">
-      <input type="text" id="nmKeepIn" placeholder="Type a word, written the way it should look" maxlength="60">
-      <button class="ghost" onclick="nmKeepAdd()">Add</button>
+      <input type="text" id="nmKeepIn" placeholder="Digite uma palavra, escrita do jeito que deve ficar" maxlength="60">
+      <button class="ghost" onclick="nmKeepAdd()">Adicionar</button>
     </div>
     <div id="nmSel"></div>
     <div id="nmList"></div>
     <div class="hint" id="nmSummary"></div>
-    <div class="subhead">Games</div>
+    <div class="subhead">Jogos</div>
     <div class="hint" id="nmUndoInfo"></div>
     <div id="nmDone"></div>
-    <div class="attn" id="nmAttn" style="display:none"><b>!ATTENTION!</b> When the new names are saved, the homescreen will refresh automatically to show the results. Please do not open any apps or games while it runs.</div>
+    <div class="attn" id="nmAttn" style="display:none"><b>!ATENÇÃO!</b> Quando os novos nomes forem salvos, a tela inicial será atualizada sozinha para mostrar o resultado. Não abra aplicativos nem jogos enquanto isso roda.</div>
     <div class="actions">
-      <button id="nmApplyBtn" onclick="nmApply(this)" disabled>Apply</button>
-      <button class="ghost" onclick="nmUndo(this)">Use the original names</button>
-      <label class="check" style="margin-top:0"><input type="checkbox" id="nmHand" onchange="nmUndoInfo()">&nbsp; Also names I changed by hand</label>
+      <button id="nmApplyBtn" onclick="nmApply(this)" disabled>Aplicar</button>
+      <button class="ghost" onclick="nmUndo(this)">Usar os nomes originais</button>
+      <label class="check" style="margin-top:0"><input type="checkbox" id="nmHand" onchange="nmUndoInfo()">&nbsp; Incluir também os nomes que mudei manualmente</label>
     </div>
     <div class="fm-msg" id="nmMsg"></div>
   </details>
 
   <details class="section" id="rdSec" ontoggle="if(this.open)rdLoad()">
-    <summary><span class="sumh">Redirect Where System Tiles Open</span></summary>
-    <p class="hint">Make the PS Store, PS Plus or Welcome tile open something else. Pick a link from the list or choose a web address (https://...). A web address opens that page in the console's web browser through the tile. The console's own link is saved and can be restored.</p>
-    <div class="attn"><b>!ATTENTION!</b> This changes the console's own database. After saving, the home screen refreshes automatically to show the change. If a tile doesn't open any more, use the original.</div>
+    <summary><span class="sumh">Redirecionar o destino dos ícones do sistema</span></summary>
+    <p class="hint">Faça o ícone da PS Store, do PS Plus ou de Boas-vindas abrir outra coisa. Escolha um link da lista ou informe um endereço da web (https://...). Um endereço da web abre essa página no navegador do console por meio do ícone. O link original do console é guardado e pode ser restaurado.</p>
+    <div class="attn"><b>!ATENÇÃO!</b> Isso altera o banco de dados do próprio console. Depois de salvar, a tela inicial é atualizada sozinha para mostrar a mudança. Se um ícone deixar de abrir, use o original.</div>
     <div id="rdList"></div>
     <div class="fm-msg" id="rdMsg"></div>
   </details>
 
   <details class="section" id="startOpts">
-    <summary><span class="sumh">Start-Up Options</span></summary>
+    <summary><span class="sumh">Opções de inicialização</span></summary>
   <div class="row">
     <div class="txt"><div class="hint" id="openHint"></div>
       <div class="chips" id="openChips" style="margin-top:10px"></div></div>
   </div>
-  <label class="check" style="margin-top:14px"><input type="checkbox" id="quietStart" onchange="setQuietStart(this.checked)">&nbsp; Don't show the notification when Home Screen Manager starts</label>
+  <label class="check" style="margin-top:14px"><input type="checkbox" id="quietStart" onchange="setQuietStart(this.checked)">&nbsp; Não mostrar a notificação quando o Home Screen Manager iniciar</label>
   </details>
 
   <details class="section" id="updSettings">
-    <summary><span class="sumh">Update Settings</span></summary>
+    <summary><span class="sumh">Configurações de atualização</span></summary>
     <div class="row">
-      <div class="txt"><div id="updMsg">Checking for updates…</div><div class="hint" id="updHint"></div></div>
+      <div class="txt"><div id="updMsg">Verificando atualizações…</div><div class="hint" id="updHint"></div></div>
     </div>
     <div id="updOffers"></div>
     <div class="row">
-      <div class="txt">GitHub repository<div class="hint">Where new versions are published, for example <b>yourname/HomeScreenManager</b>. The latest release needs a HomeScreenManager .elf attached.<span id="repoDefault"></span></div>
-        <div class="inline"><input class="search" id="repo" placeholder="owner/name" autocomplete="off" spellcheck="false"><button class="ghost" onclick="saveRepo(this)">Save</button></div>
+      <div class="txt">Repositório do GitHub<div class="hint">Onde as novas versões são publicadas, por exemplo <b>seunome/HomeScreenManager</b>. A versão mais recente precisa ter um HomeScreenManager .elf anexado.<span id="repoDefault"></span></div>
+        <div class="inline"><input class="search" id="repo" placeholder="dono/nome" autocomplete="off" spellcheck="false"><button class="ghost" onclick="saveRepo(this)">Salvar</button></div>
       </div>
     </div>
     <div class="row">
-      <div class="txt">Check for updates when Home Screen Manager starts<div class="hint">Looks on GitHub and shows a notice when a newer version exists. Home Screen Manager never installs anything by itself: load the new version by hand.</div></div>
-      <button class="switch" id="sw_auto" aria-label="Check for updates at start" onclick="toggleSetting('auto_check')"></button>
+      <div class="txt">Verificar atualizações quando o Home Screen Manager iniciar<div class="hint">Consulta o GitHub e mostra um aviso quando existe uma versão mais nova. O Home Screen Manager nunca instala nada sozinho: carregue a nova versão manualmente.</div></div>
+      <button class="switch" id="sw_auto" aria-label="Verificar atualizações ao iniciar" onclick="toggleSetting('auto_check')"></button>
     </div>
   </details>
 
   <details class="section" id="expImp">
-    <summary><span class="sumh">Export &amp; Import</span></summary>
-    <p class="hint">Saves everything Home Screen Manager manages in one file: your folders with their pictures and backgrounds, the tiles you hid, custom names, pictures and backgrounds, the home screen order and the settings. Your games are not in it, and the original database backup stays a separate download.</p>
+    <summary><span class="sumh">Exportar e importar</span></summary>
+    <p class="hint">Salva em um só arquivo tudo o que o Home Screen Manager gerencia: suas pastas com imagens e planos de fundo, os ícones que você ocultou, nomes, imagens e planos de fundo personalizados, a ordem da tela inicial e as configurações. Seus jogos não estão incluídos, e a cópia de segurança do banco de dados original continua sendo um download separado.</p>
     <div class="actions">
-      <button class="ghost" onclick="exportUsb(this)">Export to USB drive</button>
-      <a class="btn ghost" href="/api/export" id="expDl">Download to this phone or PC</a>
+      <button class="ghost" onclick="exportUsb(this)">Exportar para o USB</button>
+      <a class="btn ghost" href="/api/export" id="expDl">Baixar neste celular ou PC</a>
     </div>
-    <div class="sumh2">Import</div>
-    <div class="attn" id="impAttn"><b>!ATTENTION!</b> Export your current setup first, so you can go back. Importing can take up to 10 minutes to import and install everything, depending on your firmware. Please do not open any apps or games while it runs. The homescreen will refresh automatically when it is done.</div>
+    <div class="sumh2">Importar</div>
+    <div class="attn" id="impAttn"><b>!ATENÇÃO!</b> Exporte antes a sua configuração atual, para poder voltar atrás. Importar e instalar tudo pode levar até 10 minutos, dependendo do seu firmware. Não abra aplicativos nem jogos enquanto isso roda. A tela inicial será atualizada sozinha quando terminar.</div>
     <div class="actions">
-      <button class="ghost" onclick="impUsbList(this)">Choose from PS5 USB Drive</button>
+      <button class="ghost" onclick="impUsbList(this)">Escolher do USB do PS5</button>
       <span id="impFileRow"><input type="file" id="impFile" accept=".zip,application/zip" onchange="impUpload()"></span>
     </div>
     <div id="impUsb"></div>
     <div id="impSummary"></div>
     <div class="fm-msg" id="impMsg"></div>
-    <p class="hint">Import adds the backup's folders next to the ones you have, hides the tiles it lists and restores the custom names, pictures and backgrounds. It replaces your saved home screen order and your settings with the backup's. Games that aren't installed on this console are skipped.</p>
+    <p class="hint">A importação adiciona as pastas da cópia de segurança junto às que você já tem, oculta os ícones listados nela e restaura os nomes, as imagens e os planos de fundo personalizados. Ela substitui a ordem da tela inicial e as configurações salvas pelas da cópia. Jogos que não estão instalados neste console são ignorados.</p>
   </details>
 
   <details class="section" id="adv">
-    <summary><span class="sumh">Troubleshooting &amp; More</span></summary>
+    <summary><span class="sumh">Solução de problemas e mais</span></summary>
     <div class="actions">
-      <button class="ghost" onclick="reloadShell(this)">Refresh home screen now</button>
-      <button class="ghost" onclick="unhideAll(this)">Show everything I hid</button>
-      <button class="ghost" onclick="diag(this)">Diagnostics</button>
-      <button class="ghost" onclick="copyLog(this)">Copy log</button>
-      <a class="btn ghost" href="/api/backup" id="dl">Download original backup</a>
+      <button class="ghost" onclick="reloadShell(this)">Atualizar a tela inicial agora</button>
+      <button class="ghost" onclick="unhideAll(this)">Mostrar tudo o que ocultei</button>
+      <button class="ghost" onclick="diag(this)">Diagnóstico</button>
+      <button class="ghost" onclick="copyLog(this)">Copiar registro</button>
+      <a class="btn ghost" href="/api/backup" id="dl">Baixar cópia de segurança original</a>
     </div>
     <pre id="diag"></pre>
     <div class="actions">
-      <button class="danger" onclick="undoEverything(this)">Undo everything I changed</button>
-      <button class="danger" onclick="restore(this)">Restore original backup</button>
-      <button class="danger" onclick="quitApp(this)">Quit Home Screen Manager</button>
+      <button class="danger" onclick="undoEverything(this)">Desfazer tudo o que alterei</button>
+      <button class="danger" onclick="restore(this)">Restaurar cópia de segurança original</button>
+      <button class="danger" onclick="quitApp(this)">Sair do Home Screen Manager</button>
     </div>
     <div class="fm-msg" id="advMsg"></div>
-    <p class="hint">"Refresh home screen now" restarts the home screen process. If it stays black for more than a few seconds, press the PS button or restart the console. "Undo everything I changed" takes back only what this tool did (folders, moved tiles, order, hidden tiles, pictures, backgrounds and names) and leaves the rest of your home screen alone. Your settings and the original backup stay. "Restore original backup" is the heavy option: it replaces the whole database with the copy taken the first time Home Screen Manager ran. Games deleted since then can come back as blank tiles that cannot be removed (only Safe Mode &gt; Rebuild Database clears them), and games installed since may be missing. Use "Undo everything I changed" first.</p>
+    <p class="hint">"Atualizar a tela inicial agora" reinicia o processo da tela inicial. Se ela ficar preta por mais de alguns segundos, pressione o botão PS ou reinicie o console. "Desfazer tudo o que alterei" desfaz apenas o que esta ferramenta fez (pastas, ícones movidos, ordem, ícones ocultos, imagens, planos de fundo e nomes) e não mexe no resto da tela inicial. Suas configurações e a cópia de segurança original são mantidas. "Restaurar cópia de segurança original" é a opção drástica: substitui todo o banco de dados pela cópia feita na primeira vez que o Home Screen Manager rodou. Jogos excluídos desde então podem voltar como ícones em branco que não podem ser removidos (só o Modo de segurança &gt; Recriar banco de dados os elimina), e jogos instalados desde então podem sumir. Use primeiro "Desfazer tudo o que alterei".</p>
       <div class="row">
-      <div class="txt">Folder page: show what the controller sends<div class="hint">For testing the d-pad on the folder page. A small box in the corner lists the buttons and clicks the browser receives. Leave it off normally.</div></div>
-      <button class="switch" id="sw_fd" aria-label="Folder page: show what the controller sends" onclick="toggleSetting('folder_debug')"></button>
+      <div class="txt">Página da pasta: mostrar o que o controle envia<div class="hint">Para testar o direcional na página da pasta. Uma caixa pequena no canto lista os botões e cliques que o navegador recebe. Normalmente, deixe desativado.</div></div>
+      <button class="switch" id="sw_fd" aria-label="Página da pasta: mostrar o que o controle envia" onclick="toggleSetting('folder_debug')"></button>
     </div>
       <div class="row">
-      <div class="txt">Bulk wallpapers test: picture as it is<div class="hint">For testing. The Wallpapers job for many tiles writes your picture as one JPG of 4K size instead of a converted file for each tile. That is a much smaller file (about 1.5 MB instead of 8 MB for a PS5 game), so the job should write far less and finish sooner. Compare the time in the log line "bulk background: … ms in all" with a run with the switch off.</div></div>
-      <button class="switch" id="sw_bulkraw" aria-label="Bulk wallpapers test: picture as it is" onclick="toggleSetting('bulk_raw')"></button>
+      <div class="txt">Teste de planos de fundo em lote: imagem como está<div class="hint">Para testes. A tarefa de planos de fundo para muitos ícones grava sua imagem como um único JPG em tamanho 4K, em vez de um arquivo convertido para cada ícone. O arquivo fica bem menor (cerca de 1,5 MB em vez de 8 MB em um jogo de PS5), então a tarefa deve gravar bem menos e terminar mais rápido. Compare o tempo na linha do registro "bulk background: … ms in all" com uma execução com a chave desativada.</div></div>
+      <button class="switch" id="sw_bulkraw" aria-label="Teste de planos de fundo em lote: imagem como está" onclick="toggleSetting('bulk_raw')"></button>
     </div>
   </details>
 
   </div>
 <div class="panel" id="editorView" style="display:none">
-    <div class="editbar"><button class="ghost" onclick="closeFolder()">&larr; Back</button></div>
-    <h2 id="fmTitle">New folder</h2>
-    <div class="field"><div class="lbl">Name</div>
-      <input class="search" id="fmName" maxlength="48" placeholder="For example: Sports" autocomplete="off" style="width:100%"></div>
-    <div class="field"><div class="lbl">Show the folder on</div>
+    <div class="editbar"><button class="ghost" onclick="closeFolder()">&larr; Voltar</button></div>
+    <h2 id="fmTitle">Nova pasta</h2>
+    <div class="field"><div class="lbl">Nome</div>
+      <input class="search" id="fmName" maxlength="48" placeholder="Por exemplo: Esportes" autocomplete="off" style="width:100%"></div>
+    <div class="field"><div class="lbl">Mostrar a pasta em</div>
       <div class="chips" id="fmTab"></div></div>
-    <div class="field"><div class="lbl">Games in this folder: <b id="fmCount">0</b> <span class="hint">(they're hidden from the home screen and shown inside the folder)</span></div>
-      <div class="toolbar"><input class="search" id="fmQ" type="search" placeholder="Search" oninput="renderPicker()" autocomplete="off">
+    <div class="field"><div class="lbl">Jogos nesta pasta: <b id="fmCount">0</b> <span class="hint">(ficam ocultos da tela inicial e aparecem dentro da pasta)</span></div>
+      <div class="toolbar"><input class="search" id="fmQ" type="search" placeholder="Buscar" oninput="renderPicker()" autocomplete="off">
         <div class="chips" id="fmChips"></div></div>
       <div class="pick" id="fmPick"></div></div>
-    <div class="field"><div class="lbl">Colour</div><div id="fmColors"></div></div>
-    <div class="field"><div class="lbl">Folder picture</div>
+    <div class="field"><div class="lbl">Cor</div><div id="fmColors"></div></div>
+    <div class="field"><div class="lbl">Imagem da pasta</div>
       <div class="fm-icon"><img id="fmIcon" alt="">
-        <div><div class="hint" id="fmIconHint">The first four games make up the picture.</div>
+        <div><div class="hint" id="fmIconHint">Os quatro primeiros jogos formam a imagem.</div>
           <div class="chips" id="fmStyles" style="margin:6px 0"></div>
           <div class="inline">
-            <button class="ghost small" id="fmUsbBtn" onclick="toggleUsbPics(this)">Choose from PS5 USB Drive</button>
-            <button class="ghost small" id="fmCollage" onclick="useCollage(this)">Use game pictures</button></div>
-          <div class="inline" id="fmFileRow"><span class="hint">From this phone or PC:</span>
+            <button class="ghost small" id="fmUsbBtn" onclick="toggleUsbPics(this)">Escolher do USB do PS5</button>
+            <button class="ghost small" id="fmCollage" onclick="useCollage(this)">Usar imagens dos jogos</button></div>
+          <div class="inline" id="fmFileRow"><span class="hint">Deste celular ou PC:</span>
             <input type="file" id="fmFile" accept="image/*" onchange="pickPicture()"></div></div></div>
       <div id="fmUsbHome"><div id="usbPics" style="display:none">
         <div class="inline"><span class="hint" id="usbHint"></span>
-          <button class="ghost small" onclick="loadUsbPics()">Refresh</button></div>
+          <button class="ghost small" onclick="loadUsbPics()">Atualizar</button></div>
         <div class="pick" id="usbGrid"></div></div></div>
-      <div class="hint">GIFs use their first frame: home screen tiles can't play animation.</div></div>
-    <div class="field"><div class="lbl">Background on the home screen <span class="hint">(shown behind the home screen when the folder tile is selected)</span></div>
+      <div class="hint">GIFs usam o primeiro quadro: os ícones da tela inicial não reproduzem animação.</div></div>
+    <div class="field"><div class="lbl">Plano de fundo na tela inicial <span class="hint">(aparece atrás da tela inicial quando o ícone da pasta está selecionado)</span></div>
       <div class="fm-icon"><img id="fmBg" class="bgprev" alt="">
         <div><div class="hint" id="fmBgHint"></div>
           <div class="inline">
-            <button class="ghost small" onclick="toggleUsbPics(this,'folderbg')">Choose from PS5 USB Drive</button>
-            <button class="ghost small" id="fmBgNone" onclick="fmNoBg()">No background</button></div>
-          <div class="inline" id="fmBgFileRow"><span class="hint">From this phone or PC:</span>
+            <button class="ghost small" onclick="toggleUsbPics(this,'folderbg')">Escolher do USB do PS5</button>
+            <button class="ghost small" id="fmBgNone" onclick="fmNoBg()">Sem plano de fundo</button></div>
+          <div class="inline" id="fmBgFileRow"><span class="hint">Deste celular ou PC:</span>
             <input type="file" id="fmBgFile" accept="image/*" onchange="fmPickBgFile()"></div></div></div>
       <div id="fmBgUsbHome"></div>
-      <div class="hint">Use a wide picture (16:9, ideally 3840&times;2160). It's cropped from the middle. Saving a background can take up to 10 seconds.</div></div>
+      <div class="hint">Use uma imagem larga (16:9, de preferência 3840&times;2160). Ela é cortada pelo meio. Salvar um plano de fundo pode levar até 10 segundos.</div></div>
     <div class="attn" id="fmAttn"></div>
     <div class="fm-msg" id="fmMsg"></div>
     <div class="actions">
-      <button onclick="saveFolder(this)">Save folder</button>
-      <button class="ghost" onclick="closeFolder()">Cancel</button>
-      <button class="danger" id="fmDelete" onclick="deleteFolder(this)">Delete folder</button>
+      <button onclick="saveFolder(this)">Salvar pasta</button>
+      <button class="ghost" onclick="closeFolder()">Cancelar</button>
+      <button class="danger" id="fmDelete" onclick="deleteFolder(this)">Excluir pasta</button>
     </div>
   </div>
 
   <div class="panel" id="tileView" style="display:none">
-    <div class="editbar"><button class="ghost" onclick="closeTile()">&larr; Back</button></div>
-    <h2>Name, picture and background</h2>
-    <div class="field"><div class="lbl">Name on the home screen</div>
+    <div class="editbar"><button class="ghost" onclick="closeTile()">&larr; Voltar</button></div>
+    <h2>Nome, imagem e plano de fundo</h2>
+    <div class="field"><div class="lbl">Nome na tela inicial</div>
       <input class="search" id="teName" maxlength="64" autocomplete="off" style="width:100%">
       <div class="inline"><span class="hint" id="teOrig"></span>
-        <button class="ghost small" id="teOrigName" onclick="teOriginalName()">Use the original name</button></div></div>
-    <div class="field" id="tePicField"><div class="lbl">Picture</div>
+        <button class="ghost small" id="teOrigName" onclick="teOriginalName()">Usar o nome original</button></div></div>
+    <div class="field" id="tePicField"><div class="lbl">Imagem</div>
       <div class="fm-icon"><img id="teIcon" alt="">
         <div><div class="hint" id="teIconHint"></div>
           <div class="inline">
-            <button class="ghost small" onclick="toggleUsbPics(this,'tile')">Choose from PS5 USB Drive</button>
-            <button class="ghost small" id="teOrigPic" onclick="teOriginalPic()">Use the original picture</button></div>
-          <div class="inline" id="teFileRow"><span class="hint">From this phone or PC:</span>
+            <button class="ghost small" onclick="toggleUsbPics(this,'tile')">Escolher do USB do PS5</button>
+            <button class="ghost small" id="teOrigPic" onclick="teOriginalPic()">Usar a imagem original</button></div>
+          <div class="inline" id="teFileRow"><span class="hint">Deste celular ou PC:</span>
             <input type="file" id="teFile" accept="image/*" onchange="tePickFile()"></div></div></div>
       <div id="teUsbHome"></div>
-      <label class="check"><input type="checkbox" id="teClear"> Keep see-through parts transparent (no background colour)</label>
-      <div class="hint">GIFs use their first frame: home screen tiles can't play animation.</div></div>
-    <div class="field" id="teBgField"><div class="lbl">Background on the home screen <span class="hint">(shown behind the home screen when this tile is selected)</span></div>
+      <label class="check"><input type="checkbox" id="teClear"> Manter as partes transparentes (sem cor de fundo)</label>
+      <div class="hint">GIFs usam o primeiro quadro: os ícones da tela inicial não reproduzem animação.</div></div>
+    <div class="field" id="teBgField"><div class="lbl">Plano de fundo na tela inicial <span class="hint">(aparece atrás da tela inicial quando este ícone está selecionado)</span></div>
       <div class="fm-icon"><img id="teBg" class="bgprev" alt="">
         <div><div class="hint" id="teBgHint"></div>
           <div class="inline">
-            <button class="ghost small" onclick="toggleUsbPics(this,'tilebg')">Choose from PS5 USB Drive</button>
-            <button class="ghost small" id="teOrigBg" onclick="teOriginalBg()">Use the original background</button></div>
-          <div class="inline" id="teBgFileRow"><span class="hint">From this phone or PC:</span>
+            <button class="ghost small" onclick="toggleUsbPics(this,'tilebg')">Escolher do USB do PS5</button>
+            <button class="ghost small" id="teOrigBg" onclick="teOriginalBg()">Usar o plano de fundo original</button></div>
+          <div class="inline" id="teBgFileRow"><span class="hint">Deste celular ou PC:</span>
             <input type="file" id="teBgFile" accept="image/*" onchange="tePickBgFile()"></div></div></div>
       <div id="teBgUsbHome"></div>
-      <div class="inline"><span class="hint">File size (test):</span>
-        <select id="teBgSmall"><option value="3">Smallest: the picture as it is (JPG of the tile's size if it is not 16:9 or over 8 MB)</option><option value="0">Converted to the game's own format (largest)</option><option value="1">Smaller: BC1, half the size</option><option value="2">Smaller still: BC1, 4K pictures at 1080p</option></select></div>
-      <div class="hint">Use a wide picture (16:9, ideally 3840&times;2160). It's cropped from the middle and saved in the same format as the game's own background. Saving can take up to 10 seconds.</div></div>
-    <div class="field" id="teMoveField"><div class="lbl">Tab</div>
+      <div class="inline"><span class="hint">Tamanho do arquivo (teste):</span>
+        <select id="teBgSmall"><option value="3">Menor: a imagem como está (JPG do tamanho do ícone se não for 16:9 ou passar de 8 MB)</option><option value="0">Convertida para o formato do próprio jogo (maior)</option><option value="1">Menor: BC1, metade do tamanho</option><option value="2">Ainda menor: BC1, imagens 4K em 1080p</option></select></div>
+      <div class="hint">Use uma imagem larga (16:9, de preferência 3840&times;2160). Ela é cortada pelo meio e salva no mesmo formato do plano de fundo do próprio jogo. Salvar pode levar até 10 segundos.</div></div>
+    <div class="field" id="teMoveField"><div class="lbl">Aba</div>
       <div id="teMove"></div></div>
     <div class="fm-msg" id="teMsg"></div>
     <div class="actions">
-      <button onclick="saveTile(this)">Save</button>
-      <button class="ghost" onclick="closeTile()">Cancel</button>
+      <button onclick="saveTile(this)">Salvar</button>
+      <button class="ghost" onclick="closeTile()">Cancelar</button>
     </div>
-    <p class="hint">The game itself isn't changed. Home Screen Manager only changes what the home screen shows, and puts your
-      name, picture and background back if the PS5 resets them. The home screen shows changes after it restarts.</p>
+    <p class="hint">O jogo em si não é alterado. O Home Screen Manager só muda o que a tela inicial mostra e recoloca seu
+      nome, imagem e plano de fundo se o PS5 os redefinir. A tela inicial mostra as alterações depois de reiniciar.</p>
   </div>
 
   <div class="actions" id="holdBox" style="display:none;margin-top:28px;justify-content:center;flex-direction:column;align-items:center">
     <p id="holdHint" style="margin:0 0 14px;font-size:.85em;font-weight:700;text-align:center;color:var(--text)"></p>
-    <button class="gold" onclick="holdRefresh(this)">Refresh Home Screen Manually</button>
+    <button class="gold" onclick="holdRefresh(this)">Atualizar a tela inicial manualmente</button>
   </div>
   <div class="foot" id="foot"></div>
 </div>
@@ -684,22 +684,22 @@ summary .n{margin-left:10px;color:var(--muted);font-weight:500;font-size:.85em}
 
 
 
-<div id="cropView" role="dialog" aria-label="Crop the picture">
+<div id="cropView" role="dialog" aria-label="Recortar a imagem">
   <div class="box">
-    <h2 id="cropTitle" style="margin:0 0 4px">Crop the picture</h2>
-    <div class="hint" id="cropHint">Drag the picture to move it. Zoom with the mouse wheel, the slider or the + and &minus; buttons. With a controller: select the picture, press the select button, then use the arrow keys.</div>
+    <h2 id="cropTitle" style="margin:0 0 4px">Recortar a imagem</h2>
+    <div class="hint" id="cropHint">Arraste a imagem para movê-la. Amplie com a roda do mouse, o controle deslizante ou os botões + e &minus;. Com um controle: selecione a imagem, pressione o botão de seleção e use as setas.</div>
     <div id="cropStage" tabindex="0"><canvas id="cropCanvas"></canvas></div>
     <div class="zoomrow">
-      <button class="ghost zbtn" id="cropMinus" aria-label="Zoom out" onclick="cropZoomBy(1/1.15)">&minus;</button>
+      <button class="ghost zbtn" id="cropMinus" aria-label="Diminuir zoom" onclick="cropZoomBy(1/1.15)">&minus;</button>
       <input type="range" id="cropZoom" min="0" max="100" value="0" aria-label="Zoom" oninput="cropSlide(this.value)">
-      <button class="ghost zbtn" id="cropPlus" aria-label="Zoom in" onclick="cropZoomBy(1.15)">+</button>
-      <button class="ghost small" onclick="cropReset()">Reset</button>
+      <button class="ghost zbtn" id="cropPlus" aria-label="Aumentar zoom" onclick="cropZoomBy(1.15)">+</button>
+      <button class="ghost small" onclick="cropReset()">Redefinir</button>
     </div>
     <div class="hint" id="cropInfo" style="text-align:center"></div>
     <div class="actions" style="justify-content:center">
-      <button onclick="cropOk()">Use this crop</button>
-      <button class="ghost" id="cropAsIs" onclick="cropFinish('asis')">Use without cropping</button>
-      <button class="ghost" onclick="cropFinish(null)">Cancel</button>
+      <button onclick="cropOk()">Usar este recorte</button>
+      <button class="ghost" id="cropAsIs" onclick="cropFinish('asis')">Usar sem recortar</button>
+      <button class="ghost" onclick="cropFinish(null)">Cancelar</button>
     </div>
   </div>
 </div>
@@ -708,7 +708,7 @@ summary .n{margin-left:10px;color:var(--muted);font-weight:500;font-size:.85em}
 window.onerror = function (msg, src, line) {
   try {
     var b = document.getElementById('banner');
-    document.getElementById('bannerMsg').innerHTML = 'Menu error: ' + String(msg).replace(/</g, '&lt;') + ' (line ' + line + ')';
+    document.getElementById('bannerMsg').innerHTML = 'Erro no menu: ' + String(msg).replace(/</g, '&lt;') + ' (linha ' + line + ')';
     b.className = 'banner show err';
     var x = new XMLHttpRequest();
     x.open('POST', '/api/clientlog?msg=' + encodeURIComponent(String(msg) + ' @' + line), true);
@@ -743,7 +743,7 @@ function req(method, url, cb) {
     try { j = JSON.parse(x.responseText); } catch (e) { j = { ok: false, error: x.responseText || ('HTTP ' + x.status) }; }
     cb(j, x);
   };
-  x.onerror = x.ontimeout = function () { cb({ ok: false, error: 'Home Screen Manager is not responding. Is it still running?' }, x); };
+  x.onerror = x.ontimeout = function () { cb({ ok: false, error: 'O Home Screen Manager não está respondendo. Ele ainda está em execução?' }, x); };
   x.send(method === 'POST' ? '' : null);
 }
 
@@ -769,13 +769,13 @@ function notice(kind, html, action) {
   toast(plainText(html), action ? 14000 : kind === 'err' ? 9000 : 7000, kind === 'err' ? 'err' : '', action);
 }
 /* the pop-up button that restarts the home screen */
-var REFRESH_ACT = { label: 'Refresh home screen', fn: function () { reloadShell(null); } };
+var REFRESH_ACT = { label: 'Atualizar tela inicial', fn: function () { reloadShell(null); } };
 
-/* "Good Morning and Welcome, " by the clock of the device that shows the menu; at night just "Welcome, " */
+/* "Bom dia e bem-vindo, " by the clock of the device that shows the menu; at night just "Bem-vindo, " */
 function greeting() {
   var h = new Date().getHours();
-  var g = h >= 6 && h < 12 ? 'Good Morning' : h >= 12 && h < 18 ? 'Good Afternoon' : h >= 18 && h < 24 ? 'Good Evening' : '';
-  return (g ? g + ' and ' : '') + 'Welcome, ';
+  var g = h >= 6 && h < 12 ? 'Bom dia' : h >= 12 && h < 18 ? 'Boa tarde' : h >= 18 && h < 24 ? 'Boa noite' : '';
+  return g ? g + ' e bem-vindo, ' : 'Bem-vindo, ';
 }
 
 function busy(btn, on) {
@@ -799,8 +799,8 @@ function loadStatus(after) {
 
 /* what the messages say about the home screen: with "several changes first" it is not refreshing by itself */
 function RT(long) {
-  if (state && state.settings && state.settings.hold_refresh) return 'Refresh the home screen with the button at the bottom when you have made all your changes.';
-  return long ? 'The home screen is refreshing to show the result…' : 'The home screen is refreshing…';
+  if (state && state.settings && state.settings.hold_refresh) return 'Quando terminar todas as alterações, atualize a tela inicial com o botão no fim da página.';
+  return long ? 'A tela inicial está sendo atualizada para mostrar o resultado…' : 'A tela inicial está sendo atualizada…';
 }
 
 /* while "several changes first" is on, the line under the switch follows what the server knows */
@@ -810,7 +810,7 @@ function holdPoll() {
     if (!j || !j.ok || !state || !state.settings) return;
     state.settings.hold_pending = j.settings.hold_pending;
     document.getElementById('holdHint').textContent = j.settings.hold_pending
-      ? 'Changes have been made and are pending a home screen refresh' : 'No changes have been made yet';
+      ? 'Há alterações pendentes de atualização da tela inicial' : 'Nenhuma alteração feita ainda';
   });
 }
 setInterval(holdPoll, 3000);
@@ -848,7 +848,7 @@ function renderStatus() {
   setSwitch('sw_hold', s.settings.hold_refresh);
   document.getElementById('holdBox').style.display = s.settings.hold_refresh ? '' : 'none';
   document.getElementById('holdHint').textContent = s.settings.hold_pending
-    ? 'Changes have been made and are pending a home screen refresh' : 'No changes have been made yet';
+    ? 'Há alterações pendentes de atualização da tela inicial' : 'Nenhuma alteração feita ainda';
   setSwitch('sw_fh', s.settings.folder_header);
   setSwitch('sw_fb', s.settings.folder_bar);
   setSwitch('sw_fe', s.settings.folder_edit);
@@ -859,27 +859,27 @@ function renderStatus() {
   var repoEl = document.getElementById('repo');
   if (document.activeElement !== repoEl) repoEl.value = s.settings.repo || '';
   document.getElementById('repoDefault').innerHTML = s.settings.default_repo
-    ? ' Leave the field empty to use the default, <b>' + esc(s.settings.default_repo) + '</b>.' : '';
+    ? ' Deixe o campo vazio para usar o padrão, <b>' + esc(s.settings.default_repo) + '</b>.' : '';
   document.getElementById('dl').style.display = s.backup ? '' : 'none';
   document.getElementById('foot').innerHTML = s.ip
-    ? 'Also open this menu from a phone or PC: <b>http://' + esc(s.ip) + ':' + s.port + '</b>' : '';
+    ? 'Abra este menu também em um celular ou PC: <b>http://' + esc(s.ip) + ':' + s.port + '</b>' : '';
   if (!s.db.ok) {
-    bar('err', '<b>Can\'t read the home screen database.</b> ' + esc(s.db.error) +
-      ' Open <b>Troubleshooting &amp; More &gt; Diagnostics</b> and share the output.');
+    bar('err', '<b>Não foi possível ler o banco de dados da tela inicial.</b> ' + esc(s.db.error) +
+      ' Abra <b>Solução de problemas e mais &gt; Diagnóstico</b> e compartilhe o resultado.');
   } else if (!state._told) {
     state._told = true;
     var notes = [];
-    if (s.reapplied_at_launch > 0) notes.push('The system had brought back ' + s.reapplied_at_launch +
-      ' hidden tile(s). Home Screen Manager hid them again.');
+    if (s.reapplied_at_launch > 0) notes.push('O sistema havia trazido de volta ' + s.reapplied_at_launch +
+      ' ícone(s) oculto(s). O Home Screen Manager os ocultou de novo.');
 
     if (notes.length) notice('info', notes.join(' '));
   }
 }
 
 var OPEN_MODES = [
-  [1, 'Open the menu', 'The menu opens in the PS5 browser every time.'],
-  [2, 'Quiet when started by Autoload', 'The first start after the PS5 turns on (Autoload) runs quietly in the background. Starting Home Screen Manager again from Payload Manager opens the menu.'],
-  [0, 'Never open the menu', 'Home Screen Manager always runs quietly. Open the menu from a phone or PC, or at http://127.0.0.1:9797 in the PS5 browser.']
+  [1, 'Abrir o menu', 'O menu abre no navegador do PS5 todas as vezes.'],
+  [2, 'Silencioso ao iniciar pelo Autoload', 'A primeira inicialização depois que o PS5 liga (Autoload) roda em silêncio, em segundo plano. Iniciar o Home Screen Manager de novo pelo Payload Manager abre o menu.'],
+  [0, 'Nunca abrir o menu', 'O Home Screen Manager sempre roda em silêncio. Abra o menu em um celular ou PC, ou em http://127.0.0.1:9797 no navegador do PS5.']
 ];
 
 function renderOpenChips(mode) {
@@ -909,9 +909,9 @@ function setSwitch(id, on) {
 /* ---------- list ---------- */
 
 var FILTERS = [
-  ['all', 'All'], ['folders', 'Folders'], ['games', 'Games tab'], ['media', 'Media tab'], ['hidden', 'Hidden']
+  ['all', 'Todos'], ['folders', 'Pastas'], ['games', 'Aba Jogos'], ['media', 'Aba Mídia'], ['hidden', 'Ocultos']
 ];
-var SECTIONS = [['games', 'Games tab'], ['media', 'Media tab'], ['none', 'Not on a tab']];
+var SECTIONS = [['games', 'Aba Jogos'], ['media', 'Aba Mídia'], ['none', 'Fora das abas']];
 
 function matches(t, f) {
   if (f === 'hidden') return t.hidden;
@@ -961,18 +961,18 @@ function setFilter(f) { filter = f; renderList(); }
 /* up/down controls that reorder a tile within its tab */
 function ordCtrl(tab, idx, count) {
   return '<span class="ord">' +
-    '<button class="ghost"' + (idx === 0 ? ' disabled' : '') + ' title="Move earlier" onclick="ordMove(\'' + tab + '\',' + idx + ',-1)">▲</button>' +
-    '<button class="ghost"' + (idx === count - 1 ? ' disabled' : '') + ' title="Move later" onclick="ordMove(\'' + tab + '\',' + idx + ',1)">▼</button></span>';
+    '<button class="ghost"' + (idx === 0 ? ' disabled' : '') + ' title="Mover para antes" onclick="ordMove(\'' + tab + '\',' + idx + ',-1)">▲</button>' +
+    '<button class="ghost"' + (idx === count - 1 ? ' disabled' : '') + ' title="Mover para depois" onclick="ordMove(\'' + tab + '\',' + idx + ',1)">▼</button></span>';
 }
 
 function card(t, move) {
   var badge;
-  if (t.hidden) badge = '<span class="badge b-hid">' + (t.on_list ? 'Hidden' : 'Hidden by the system') + '</span>';
-  else badge = '<span class="badge b-vis">Visible</span>' + (t.on_list ? ' <span class="badge b-hid">Came back</span>' : '');
-  if (t.kind === 'system') badge += ' <span class="badge b-sys">System</span>';
+  if (t.hidden) badge = '<span class="badge b-hid">' + (t.on_list ? 'Oculto' : 'Oculto pelo sistema') + '</span>';
+  else badge = '<span class="badge b-vis">Visível</span>' + (t.on_list ? ' <span class="badge b-hid">Voltou</span>' : '');
+  if (t.kind === 'system') badge += ' <span class="badge b-sys">Sistema</span>';
   var main = t.hidden
-    ? '<button class="ghost" onclick="toggle(\'' + t.id + '\',0,this)">Show</button>'
-    : '<button class="violet" onclick="toggle(\'' + t.id + '\',1,this)">Hide</button>';
+    ? '<button class="ghost" onclick="toggle(\'' + t.id + '\',0,this)">Mostrar</button>'
+    : '<button class="violet" onclick="toggle(\'' + t.id + '\',1,this)">Ocultar</button>';
 
   if (t.folder) {
     var fl = t.folders && t.folders.length ? t.folders : [t.folder], fnames = [];
@@ -980,16 +980,16 @@ function card(t, move) {
     for (var fi = 0; fi < fl.length; fi++) {
       fnames.push(folderName(fl[fi]));
       main += '<button class="ghost" onclick="editFolder(\'' + fl[fi] + '\')">' +
-        (fl.length > 1 ? 'Edit ' + esc(folderName(fl[fi])) : 'Edit folder') + '</button>';
+        (fl.length > 1 ? 'Editar ' + esc(folderName(fl[fi])) : 'Editar pasta') + '</button>';
     }
-    badge = '<span class="badge b-fold">In ' + (fl.length > 1 ? 'folders' : 'folder') + ': ' + esc(fnames.join(', ')) + '</span>';
+    badge = '<span class="badge b-fold">' + (fl.length > 1 ? 'Nas pastas' : 'Na pasta') + ': ' + esc(fnames.join(', ')) + '</span>';
   }
-  var edit = '<button class="gold small" onclick="editTile(\'' + t.id + '\')">Edit</button>';
-  var open = '<button class="ghost small" onclick="launch(\'' + t.id + '\',this)">Open</button>';
+  var edit = '<button class="gold small" onclick="editTile(\'' + t.id + '\')">Editar</button>';
+  var open = '<button class="ghost small" onclick="launch(\'' + t.id + '\',this)">Abrir</button>';
   var changes = [];
-  if (t.renamed) changes.push('Renamed');
-  if (t.custom_icon) changes.push('New picture');
-  if (t.custom_bg) changes.push('New background');
+  if (t.renamed) changes.push('Renomeado');
+  if (t.custom_icon) changes.push('Nova imagem');
+  if (t.custom_bg) changes.push('Novo plano de fundo');
   if (changes.length) badge += ' <span class="badge b-sys">' + changes.join(', ') + '</span>';
   var fallback = svg(SYS_ICONS[t.id] || (t.kind === 'system' ? SYS_ICON : GAME_ICON));
   var off = (t.hidden || t.folder) ? ' off' : '';
@@ -1002,14 +1002,14 @@ function card(t, move) {
 
 function folderCard(f, move) {
   var n = f.items.length;
-  var badge = '<span class="badge b-fold">Folder</span>' +
-    (f.installed ? '' : ' <span class="badge b-hid">Tile missing: open Edit, then Save</span>');
+  var badge = '<span class="badge b-fold">Pasta</span>' +
+    (f.installed ? '' : ' <span class="badge b-hid">Ícone ausente: abra Editar e depois Salvar</span>');
   return '<div class="card">' + (move || '') +
     '<div class="icon"><img alt="" src="/api/folder_icon?id=' + f.id + '&v=' + Date.now() + '"></div>' +
     '<div class="info"><div class="name">' + esc(f.name) + '</div>' +
-    '<div class="meta">' + n + ' game' + (n === 1 ? '' : 's') + ' inside</div>' + badge + '</div>' +
-    '<div class="btns"><button class="gold" onclick="editFolder(\'' + f.id + '\')">Edit</button>' +
-    '<a class="btn ghost small" href="/folder/' + f.id + '"' + (LOCAL ? '' : ' target="_blank"') + '>Open</a></div></div>';
+    '<div class="meta">' + n + ' jogo' + (n === 1 ? '' : 's') + ' dentro</div>' + badge + '</div>' +
+    '<div class="btns"><button class="gold" onclick="editFolder(\'' + f.id + '\')">Editar</button>' +
+    '<a class="btn ghost small" href="/folder/' + f.id + '"' + (LOCAL ? '' : ' target="_blank"') + '>Abrir</a></div></div>';
 }
 
 function entryCard(e, move) { return e.kind === 'folder' ? folderCard(e.f, move) : card(e.t, move); }
@@ -1073,14 +1073,14 @@ function ordSave(btn) {
     notice('info', esc(j.note));
     loadArrange(); loadFolders(function () { loadList(); });
   };
-  x.onerror = x.ontimeout = function () { busy(btn, false); notice('err', 'Home Screen Manager stopped responding.'); };
+  x.onerror = x.ontimeout = function () { busy(btn, false); notice('err', 'O Home Screen Manager parou de responder.'); };
   x.send('items=' + encodeURIComponent(items.join(',')) + '&pinned=');
 }
 
 function ordUndo() { orderOverride = {}; renderList(); }
 
 function ordAuto(btn) {
-  confirmTwice(btn, 'Press again for automatic order', function () {
+  confirmTwice(btn, 'Toque de novo para a ordem automática', function () {
     req('POST', '/api/arrange/clear', function (j) {
       if (!j.ok) { notice('err', esc(j.error)); return; }
       orderOverride = {};
@@ -1092,13 +1092,13 @@ function ordAuto(btn) {
 
 function orderBar() {
   if (orderDirty())
-    return '<div class="ordbar dirty"><span>Order changed. It takes effect on your home screen when you save.</span>' +
-      '<span class="sp"><button onclick="ordSave(this)">Save order</button>' +
-      '<button class="ghost" onclick="ordUndo()">Undo</button></span></div>';
+    return '<div class="ordbar dirty"><span>Ordem alterada. Ela passa a valer na tela inicial quando você salvar.</span>' +
+      '<span class="sp"><button onclick="ordSave(this)">Salvar ordem</button>' +
+      '<button class="ghost" onclick="ordUndo()">Desfazer</button></span></div>';
   if (arrangeOn)
-    return '<div class="ordbar"><span>Your own order is on. Use the ▲▼ arrows to change it, or go back to the PS5\'s automatic order.</span>' +
-      '<span class="sp"><button class="ghost small" onclick="ordAuto(this)">Automatic order</button></span></div>';
-  return '<p class="hint" style="margin:-2px 0 10px">Tip: use the <b>▲▼</b> arrows on a tile to move it earlier or later on its tab. Hidden tiles stay at the end.</p>';
+    return '<div class="ordbar"><span>Sua ordem personalizada está ativa. Use as setas ▲▼ para alterá-la ou volte à ordem automática do PS5.</span>' +
+      '<span class="sp"><button class="ghost small" onclick="ordAuto(this)">Ordem automática</button></span></div>';
+  return '<p class="hint" style="margin:-2px 0 10px">Dica: use as setas <b>▲▼</b> de um ícone para movê-lo para antes ou depois na aba. Os ícones ocultos ficam no fim.</p>';
 }
 
 function renderList() {
@@ -1117,7 +1117,7 @@ function renderList() {
     }
     var fhtml = shown.length ? '<div class="grid" style="margin-top:14px">' : '';
     for (var m = 0; m < shown.length; m++) fhtml += entryCard(shown[m]);
-    fhtml += shown.length ? '</div>' : '<div class="empty">' + (all.length ? 'Nothing matches.' : 'No games or apps found.') + '</div>';
+    fhtml += shown.length ? '</div>' : '<div class="empty">' + (all.length ? 'Nada corresponde à busca.' : 'Nenhum jogo ou aplicativo encontrado.') + '</div>';
     document.getElementById('list').innerHTML = fhtml;
     loadIcons();
     return;
@@ -1133,7 +1133,7 @@ function renderList() {
     fl.sort(function (x, y) { var a = x.name.toLowerCase(), b = y.name.toLowerCase(); return a < b ? -1 : (a > b ? 1 : 0); });
     var fpart = '';
     for (var fj = 0; fj < fl.length; fj++) fpart += entryCard(fl[fj]);
-    html += '<h2>Folders<span class="n">' + fl.length + '</span></h2><div class="grid">' + fpart + '</div>';
+    html += '<h2>Pastas<span class="n">' + fl.length + '</span></h2><div class="grid">' + fpart + '</div>';
   }
   for (var s = 0; s < SECTIONS.length; s++) {
     var tab = SECTIONS[s][0];
@@ -1156,7 +1156,7 @@ function renderList() {
     for (var o = 0; o < off.length; o++) part += entryCard(off[o]);
     html += '<h2>' + SECTIONS[s][1] + '<span class="n">' + (vis.length + fixed.length + off.length) + '</span></h2><div class="grid">' + part + '</div>';
   }
-  if (!any) html = '<div class="empty">No games or apps found.</div>';
+  if (!any) html = '<div class="empty">Nenhum jogo ou aplicativo encontrado.</div>';
   document.getElementById('list').innerHTML = html;
   loadIcons();
 }
@@ -1198,7 +1198,7 @@ function pumpIcons() {
 
 /* ---------- actions ---------- */
 
-var APPLY_NOTE = 'Saved. Refresh the home screen to see it, or open and close any game or app.';
+var APPLY_NOTE = 'Salvo. Atualize a tela inicial para ver, ou abra e feche qualquer jogo ou aplicativo.';
 
 function toggle(id, hide, btn) {
   busy(btn, true);
@@ -1236,7 +1236,7 @@ function launch(id, btn, closeRunning) {
 function pollLaunch(job, id, btn, tries) {
   req('GET', '/api/launch_status?job=' + job, function (j) {
     if (!j.ok) {
-      if (/not responding/.test(j.error || '') && tries < 20) setTimeout(function () { pollLaunch(job, id, btn, tries + 1); }, 1000);
+      if (/not responding|não está respondendo/.test(j.error || '') && tries < 20) setTimeout(function () { pollLaunch(job, id, btn, tries + 1); }, 1000);
       else busy(btn, false);
       return;
     }
@@ -1248,9 +1248,9 @@ function pollLaunch(job, id, btn, tries) {
     busy(btn, false);
     if (j.result === 'ok') notice('info', esc(j.note) + '…');
     else if (j.result === 'other_running')
-      ask('<b>' + esc(j.other.name) + '</b> is running. Close it and start <b>' + esc(j.name) +
-        '</b>? Anything you haven\'t saved in ' + esc(j.other.name) + ' will be lost.',
-        'Close it and start', function () { launch(id, btn, true); });
+      ask('<b>' + esc(j.other.name) + '</b> está em execução. Fechá-lo e iniciar <b>' + esc(j.name) +
+        '</b>? Tudo o que você não salvou em ' + esc(j.other.name) + ' será perdido.',
+        'Fechar e iniciar', function () { launch(id, btn, true); });
     else notice('err', esc(j.error));
   });
 }
@@ -1268,7 +1268,7 @@ function toggleSetting(key) {
   req('POST', '/api/settings?' + key + '=' + v, function (j) {
     if (!j.ok) { notice('err', esc(j.error)); return; }
     if (key === 'folders_first')
-      notice('info', (v ? 'Folders will stay in the first spots.' : 'Folders are back to the PS5\'s own order.') + ' Refresh the home screen to see it.', REFRESH_ACT);
+      notice('info', (v ? 'As pastas ficarão nas primeiras posições.' : 'As pastas voltaram à ordem própria do PS5.') + ' Atualize a tela inicial para ver.', REFRESH_ACT);
     loadStatus(function () { loadList(); });
   });
 }
@@ -1282,13 +1282,13 @@ function setQuietStart(on) {
 
 /* Show everything I hid: press twice, then a small pop-up. */
 function unhideAll(btn) {
-  confirmTwice(btn, 'Press again to show everything', function () {
+  confirmTwice(btn, 'Toque de novo para mostrar tudo', function () {
     busy(btn, true);
     req('POST', '/api/unhide_all', function (j) {
       busy(btn, false);
       if (!j.ok) { toast(j.error, 5000); return; }
       loadStatus(function () {
-        loadList(function () { toast(j.note + '. They appear after you open and close an app, or after a home screen refresh.', 8000); });
+        loadList(function () { toast(j.note + '. Eles aparecem depois que você abre e fecha um aplicativo, ou depois de atualizar a tela inicial.', 8000); });
       });
     });
   });
@@ -1305,7 +1305,7 @@ function holdRefresh(btn) {
   req('POST', '/api/reload_shell', function (j) {
     busy(btn, false);
     if (!j.ok) { toast(j.error, 5000, 'err'); return; }
-    toast('The home screen is restarting…', 4000);
+    toast('A tela inicial está reiniciando…', 4000);
     loadStatus();
   });
 }
@@ -1315,7 +1315,7 @@ function reloadShell(btn, keep) {
   req('POST', '/api/reload_shell' + (keep ? '?keep=1' : ''), function (j) {
     busy(btn, false);
     if (!j.ok) toast(j.error, 5000, 'err');
-    else { toast('The home screen is restarting…', 4000); loadStatus(); }
+    else { toast('A tela inicial está reiniciando…', 4000); loadStatus(); }
   });
 }
 /* a question with two buttons (a pop-up that fades away can't carry them) */
@@ -1377,17 +1377,17 @@ function copyLog(btn) {
   x.onload = function () {
     busy(btn, false);
     var text = x.responseText || '';
-    if (x.status !== 200 || !text) { toast('The log is empty or could not be read.', 5000); return; }
+    if (x.status !== 200 || !text) { toast('O registro está vazio ou não pôde ser lido.', 5000); return; }
     var lines = text.split('\n').length - (text.charAt(text.length - 1) === '\n' ? 1 : 0);
     copyText(text, function (ok) {
-      if (ok) { toast('Log copied (' + lines + ' lines)'); return; }
+      if (ok) { toast('Registro copiado (' + lines + ' linhas)'); return; }
       var p = document.getElementById('diag');
       p.textContent = text;
       p.className = 'show';
-      toast('Couldn\'t copy automatically. The log is shown below the buttons: select it and copy it by hand.', 8000);
+      toast('Não foi possível copiar automaticamente. O registro aparece abaixo dos botões: selecione-o e copie manualmente.', 8000);
     });
   };
-  x.onerror = function () { busy(btn, false); toast('Could not load the log.', 5000); };
+  x.onerror = function () { busy(btn, false); toast('Não foi possível carregar o registro.', 5000); };
   x.send(null);
 }
 
@@ -1406,7 +1406,7 @@ function exportUsb(btn) {
   req('POST', '/api/export/usb', function (j) {
     busy(btn, false);
     if (!j.ok) { toast(j.error, 5000); return; }
-    toast('Backup written to the USB drive: ' + j.path.split('/').pop() + ' (' + mb(j.size) + ')', 5000);
+    toast('Cópia de segurança gravada no USB: ' + j.path.split('/').pop() + ' (' + mb(j.size) + ')', 5000);
   });
 }
 
@@ -1418,7 +1418,7 @@ function impUsbList(btn) {
     if (!j.ok) { el.innerHTML = ''; toast(j.error, 5000); return; }
     impUsbFiles = j.files;
     if (!j.files.length) {
-      el.innerHTML = '<div class="hint">No backup file found on a USB drive. Put <b>HomeScreenManager-backup-….zip</b> at the top of the drive and try again.</div>';
+      el.innerHTML = '<div class="hint">Nenhum arquivo de cópia de segurança encontrado em um USB. Coloque <b>HomeScreenManager-backup-….zip</b> na raiz da unidade e tente de novo.</div>';
       return;
     }
     var h = '';
@@ -1439,7 +1439,7 @@ function impUpload() {
 function impInspect(url, file, btn) {
   busy(btn, true);
   document.getElementById('impSummary').innerHTML = '';
-  impMsg('<span class="spin"></span>&nbsp; Reading the backup file…', true);
+  impMsg('<span class="spin"></span>&nbsp; Lendo o arquivo da cópia de segurança…', true);
   var x = new XMLHttpRequest();
   x.open('POST', url, true);
   x.timeout = 300000;
@@ -1451,7 +1451,7 @@ function impInspect(url, file, btn) {
     impToken = j.token;
     document.getElementById('impSummary').innerHTML = impSummaryHtml(j);
   };
-  x.onerror = x.ontimeout = function () { busy(btn, false); impMsg('The file didn\'t reach Home Screen Manager.'); };
+  x.onerror = x.ontimeout = function () { busy(btn, false); impMsg('O arquivo não chegou ao Home Screen Manager.'); };
   x.send(file);
 }
 
@@ -1462,22 +1462,22 @@ function impSummaryHtml(j) {
   var fl = [], i;
   for (i = 0; i < j.folders.length; i++) {
     var f = j.folders[i];
-    fl.push(esc(f.name) + ' (' + plural(f.games, 'game', 'games') + (f.missing ? ', ' + f.missing + ' not installed' : '') + ')');
+    fl.push(esc(f.name) + ' (' + plural(f.games, 'jogo', 'jogos') + (f.missing ? ', ' + f.missing + ' não instalado(s)' : '') + ')');
   }
-  var h = '<div class="offer"><div class="t">This backup holds</div><div class="notes">';
-  h += plural(j.folders.length, 'folder', 'folders') + (fl.length ? ': ' + fl.join(', ') : '') + '<br>';
-  h += plural(j.hidden, 'hidden tile', 'hidden tiles') + '<br>';
-  h += plural(j.custom, 'tile with a custom name, picture or background', 'tiles with a custom name, picture or background') + '<br>';
-  h += (j.order ? 'a saved home screen order (' + plural(j.order, 'tile', 'tiles') + ')' : 'no saved home screen order') + '<br>';
-  h += (j.settings ? 'your settings' : 'no settings');
-  if (j.created) h += '<br><span class="hint">Made ' + esc(j.created) + (j.app_version ? ' with version ' + esc(j.app_version) : '') + '</span>';
+  var h = '<div class="offer"><div class="t">Esta cópia de segurança contém</div><div class="notes">';
+  h += plural(j.folders.length, 'pasta', 'pastas') + (fl.length ? ': ' + fl.join(', ') : '') + '<br>';
+  h += plural(j.hidden, 'ícone oculto', 'ícones ocultos') + '<br>';
+  h += plural(j.custom, 'ícone com nome, imagem ou plano de fundo personalizado', 'ícones com nome, imagem ou plano de fundo personalizado') + '<br>';
+  h += (j.order ? 'uma ordem salva da tela inicial (' + plural(j.order, 'ícone', 'ícones') + ')' : 'nenhuma ordem salva da tela inicial') + '<br>';
+  h += (j.settings ? 'suas configurações' : 'nenhuma configuração');
+  if (j.created) h += '<br><span class="hint">Criada em ' + esc(j.created) + (j.app_version ? ' com a versão ' + esc(j.app_version) : '') + '</span>';
   h += '</div>';
   if (j.missing && j.missing.length)
-    h += '<div class="hint" style="margin:8px 0">Not installed on this console, so skipped: ' + esc(j.missing.join(', ')) + '</div>';
-  h += '<div class="hint" style="margin:8px 0">The folders are added next to the ' + plural(j.existing_folders, 'folder', 'folders') +
-    ' you have now. Nothing is deleted. Your saved home screen order and your settings are replaced by the backup\'s.</div>';
-  h += '<div class="inline"><button onclick="impStart(this)">Import</button> ' +
-    '<button class="ghost" onclick="impCancel()">Cancel</button></div></div>';
+    h += '<div class="hint" style="margin:8px 0">Não instalados neste console, por isso ignorados: ' + esc(j.missing.join(', ')) + '</div>';
+  h += '<div class="hint" style="margin:8px 0">As pastas são adicionadas junto com ' + plural(j.existing_folders, 'pasta', 'pastas') +
+    ' que você tem agora. Nada é excluído. A ordem salva da tela inicial e as configurações são substituídas pelas da cópia de segurança.</div>';
+  h += '<div class="inline"><button onclick="impStart(this)">Importar</button> ' +
+    '<button class="ghost" onclick="impCancel()">Cancelar</button></div></div>';
   return h;
 }
 
@@ -1497,15 +1497,15 @@ function impStart(btn) {
 
 function impDraw(r, first) {
   var s = Math.floor((Date.now() - impT0) / 1000);
-  impMsg('<span class="spin"></span>&nbsp; Importing… ' + fmtElapsed(s) +
-    (r.folder_n ? ' · folder ' + Math.min(r.folder_i, r.folder_n) + ' of ' + r.folder_n : '') +
-    '<br><span class="hint">' + esc(r.phase || '') + '</span><br><span class="hint">This can take up to 10 minutes depending on your firmware. ' +
-    'Please do not open any apps or games.</span>', true, !first);
+  impMsg('<span class="spin"></span>&nbsp; Importando… ' + fmtElapsed(s) +
+    (r.folder_n ? ' · pasta ' + Math.min(r.folder_i, r.folder_n) + ' de ' + r.folder_n : '') +
+    '<br><span class="hint">' + esc(r.phase || '') + '</span><br><span class="hint">Isso pode levar até 10 minutos, dependendo do seu firmware. ' +
+    'Não abra aplicativos nem jogos.</span>', true, !first);
 }
 
 function impPoll(first) {
   req('GET', '/api/import/job?job=' + impJob, function (r) {
-    if (!r.ok) { impMsg(esc(r.error || 'Lost track of the import.')); return; }
+    if (!r.ok) { impMsg(esc(r.error || 'Perdi o andamento da importação.')); return; }
     if (r.done) { impDone(r.result); return; }
     impDraw(r, first);
     impTimer = setTimeout(function () { impPoll(false); }, 1000);
@@ -1513,15 +1513,15 @@ function impPoll(first) {
 }
 
 function impDone(res) {
-  if (!res.ok) { impMsg('The import didn\'t run: ' + esc(res.error)); return; }
+  if (!res.ok) { impMsg('A importação não foi executada: ' + esc(res.error)); return; }
   impMsg('');
-  var h = 'Import done: ' + plural(res.folders_made, 'folder', 'folders') + ' created';
-  if (res.folders_skipped) h += ' (' + res.folders_skipped + ' skipped)';
-  h += ', ' + plural(res.hidden, 'tile', 'tiles') + ' hidden, ' + plural(res.custom, 'custom tile', 'custom tiles') + ' restored';
-  if (res.order) h += ', the home screen order restored';
-  if (res.settings) h += ', the settings restored';
+  var h = 'Importação concluída: ' + plural(res.folders_made, 'pasta criada', 'pastas criadas');
+  if (res.folders_skipped) h += ' (' + res.folders_skipped + ' ignorada(s))';
+  h += ', ' + plural(res.hidden, 'ícone oculto', 'ícones ocultos') + ', ' + plural(res.custom, 'ícone personalizado restaurado', 'ícones personalizados restaurados');
+  if (res.order) h += ', ordem da tela inicial restaurada';
+  if (res.settings) h += ', configurações restauradas';
   h += '. ';
-  if (res.problems) h += '<br>' + plural(res.problems, 'problem', 'problems') + ': ' + esc(res.notes) + '<br>';
+  if (res.problems) h += '<br>' + plural(res.problems, 'problema', 'problemas') + ': ' + esc(res.notes) + '<br>';
   h += RT(1);
   if (res.problems) impMsg(h, true); /* problems stay readable under the Import controls */
   else toast(h.replace(/<br>/g, ' '), 8000);
@@ -1534,7 +1534,7 @@ function applyTheme(t) {
   if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
   else document.documentElement.removeAttribute('data-theme');
   var b = document.getElementById('themeBtn');
-  if (b) b.textContent = t === 'light' ? 'Dark mode' : 'Light mode';
+  if (b) b.textContent = t === 'light' ? 'Modo escuro' : 'Modo claro';
 }
 function toggleTheme() {
   var t = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
@@ -1573,7 +1573,7 @@ function bulkLoad(cb) {
           can_bg: !!x.can_bg, sys: !!x.sys, no_own: !!x.no_own, can_rename: !!x.can_rename, orig_name: x.orig_name || t.name, by: x.by || '' });
       }
       if (info.NPXS00000 && info.NPXS00000.sys) /* every game and app without a background of its own shows this one */
-        bulk.tiles.push({ id: 'NPXS00000', name: 'Default PS5 background', kind: 'system', tab: 'all', renamed: false,
+        bulk.tiles.push({ id: 'NPXS00000', name: 'Plano de fundo padrão do PS5', kind: 'system', tab: 'all', renamed: false,
           custom_bg: !!info.NPXS00000.sys_custom, can_bg: true, sys: true, no_own: false, can_rename: false, orig_name: '', by: '' });
       req('GET', '/api/folders', function (fj) { /* a folder keeps its own record of its background */
         var m = {}, q;
@@ -1610,13 +1610,13 @@ function bulkOpen() {
 /* ----- the background tool ----- */
 function bgUsbLoad(btn) {
   busy(btn, true);
-  el('bgUsbHint').innerHTML = '<span class="spin"></span>&nbsp; Looking for pictures on USB drives…';
+  el('bgUsbHint').innerHTML = '<span class="spin"></span>&nbsp; Procurando imagens nos USBs…';
   req('GET', '/api/usb_images', function (j) {
     busy(btn, false);
     if (!j.ok) { el('bgUsbHint').textContent = ''; toast(j.error, 5000); return; }
     bgPics = j.images;
-    el('bgUsbHint').textContent = bgPics.length ? bgPics.length + ' picture' + (bgPics.length === 1 ? '' : 's') + ' found. Pick one:'
-      : 'No pictures found. Copy PNG, JPG, BMP or GIF files to a USB drive (any folder), plug it in and try again. Over FTP, use /data/homescreenmanager/pictures.';
+    el('bgUsbHint').textContent = bgPics.length ? bgPics.length + ' imagem' + (bgPics.length === 1 ? '' : 'ns') + ' encontrada' + (bgPics.length === 1 ? '' : 's') + '. Escolha uma:'
+      : 'Nenhuma imagem encontrada. Copie arquivos PNG, JPG, BMP ou GIF para um USB (em qualquer pasta), conecte-o e tente de novo. Por FTP, use /data/homescreenmanager/pictures.';
     var h = '', i;
     for (i = 0; i < bgPics.length; i++)
       h += '<button class="pickc" onclick="bgUsbPick(' + i + ')"><span class="pin"><span class="icon"><img alt="" data-thumb="' + esc(bgPics[i].path) +
@@ -1645,16 +1645,16 @@ function bgUpload() {
   });
 }
 function bgPrepare(url, file) {
-  setMsg('bgMsg', '<span class="spin"></span>&nbsp; Preparing the picture…', true);
+  setMsg('bgMsg', '<span class="spin"></span>&nbsp; Preparando a imagem…', true);
   post(url, file, function (j) {
     if (!j.ok) { setMsg('bgMsg', esc(j.error)); return; }
     setMsg('bgMsg', '');
     bgState = j;
     var w = [];
-    if (j.width < 3840 || j.height < 2160) w.push('Smaller than 3840&times;2160: it will be enlarged and may look soft.');
-    if (Math.abs(j.width / j.height - 16 / 9) > 0.02) w.push('Not 16:9: the top and bottom (or the sides) are cut away, from the middle.');
+    if (j.width < 3840 || j.height < 2160) w.push('Menor que 3840&times;2160: ela será ampliada e pode ficar com aspecto borrado.');
+    if (Math.abs(j.width / j.height - 16 / 9) > 0.02) w.push('Não é 16:9: o topo e a base (ou as laterais) são cortados, a partir do centro.');
     el('bgPrev').innerHTML = '<div class="bgframe"><img alt="" src="/api/bulk/bg/preview?t=' + Date.now() + '"></div>' +
-      '<div class="hint">' + j.width + '&times;' + j.height + ' &middot; prepared as 3840&times;2160 (' + mb(j.bytes) + ')</div>' +
+      '<div class="hint">' + j.width + '&times;' + j.height + ' &middot; preparada como 3840&times;2160 (' + mb(j.bytes) + ')</div>' +
       (w.length ? '<div class="hint" style="color:var(--warn)">' + w.join('<br>') + '</div>' : '');
     bulkLoad(function () { bgRenderTiles(); });
   });
@@ -1681,29 +1681,29 @@ function bgRenderTiles() {
   for (i = 0; i < g.media.length; i++) if (bgSel[g.media[i].id] === undefined) bgSel[g.media[i].id] = false;
   for (i = 0; i < g.folders.length; i++) if (bgSel[g.folders[i].id] === undefined) bgSel[g.folders[i].id] = false;
   for (i = 0; i < g.system.length; i++) if (bgSel[g.system[i].id] === undefined) bgSel[g.system[i].id] = false;
-  h += '<div class="actions" style="margin:14px 0 6px"><button class="ghost small" onclick="bgSetAll(true)">Select all</button>' +
-    '<button class="ghost small" onclick="bgSetAll(false)">Select none</button>' +
-    '<button class="ghost small" onclick="bgSetTab(\'games\')">Games tab only</button>' +
-    '<button class="ghost small" onclick="bgSetTab(\'media\')">Media tab only</button>' +
-    '<button class="ghost small" onclick="bgSetGroup(\'folders\')">Folders only</button>' +
-    '<button class="ghost small" onclick="bgSetGroup(\'system\')">System tiles only</button></div>';
+  h += '<div class="actions" style="margin:14px 0 6px"><button class="ghost small" onclick="bgSetAll(true)">Selecionar tudo</button>' +
+    '<button class="ghost small" onclick="bgSetAll(false)">Desmarcar tudo</button>' +
+    '<button class="ghost small" onclick="bgSetTab(\'games\')">Só aba Jogos</button>' +
+    '<button class="ghost small" onclick="bgSetTab(\'media\')">Só aba Mídia</button>' +
+    '<button class="ghost small" onclick="bgSetGroup(\'folders\')">Só pastas</button>' +
+    '<button class="ghost small" onclick="bgSetGroup(\'system\')">Só ícones do sistema</button></div>';
   function rows(list) {
     var out = '', k;
     for (k = 0; k < list.length; k++) {
       t = list[k];
       out += '<label class="trow"><input type="checkbox" ' + (bgSel[t.id] ? 'checked ' : '') + 'onchange="bgToggle(\'' + t.id + '\',this.checked)">' +
         '<span>' + esc(t.name) + '</span> <span class="badge">' + esc(t.tab) + '</span>' +
-        (t.custom_bg ? ' <span class="badge b-vis">your background</span>' : '') +
-        (t.no_own ? ' <span class="badge" title="Putting the original back leaves it without a wallpaper.">' + (t.kind === 'game' ? 'game' : 'tile') + ' has no own wallpaper</span>' : '') + '</label>';
+        (t.custom_bg ? ' <span class="badge b-vis">seu plano de fundo</span>' : '') +
+        (t.no_own ? ' <span class="badge" title="Colocar o original de volta deixa sem plano de fundo.">' + (t.kind === 'game' ? 'jogo sem' : 'ícone sem') + ' plano de fundo próprio</span>' : '') + '</label>';
     }
     return out;
   }
-  h += '<div class="hint" style="margin-top:10px"><b>Games</b> (' + g.games.length + ')</div>' + rows(g.games);
-  if (g.others.length) h += '<div class="hint" style="margin-top:10px"><b>Apps and other tiles</b> that can take a background (' + g.others.length + ')</div>' + rows(g.others);
-  if (g.media.length) h += '<div class="hint" style="margin-top:10px"><b>Media tab</b> (' + g.media.length + ')</div>' + rows(g.media);
-  if (g.system.length) h += '<div class="hint" style="margin-top:10px"><b>System tiles</b> (' + g.system.length + ')</div>' + rows(g.system);
-  if (g.none.length) h += '<div class="hint" style="margin-top:10px">Other system tiles (' + g.none.length + ') are not included: they have no tile name, so it is not known which they are.</div>';
-  if (g.folders.length) h += '<div class="hint" style="margin-top:10px"><b>Folders</b> (' + g.folders.length + ')</div>' + rows(g.folders);
+  h += '<div class="hint" style="margin-top:10px"><b>Jogos</b> (' + g.games.length + ')</div>' + rows(g.games);
+  if (g.others.length) h += '<div class="hint" style="margin-top:10px"><b>Aplicativos e outros ícones</b> que aceitam plano de fundo (' + g.others.length + ')</div>' + rows(g.others);
+  if (g.media.length) h += '<div class="hint" style="margin-top:10px"><b>Aba Mídia</b> (' + g.media.length + ')</div>' + rows(g.media);
+  if (g.system.length) h += '<div class="hint" style="margin-top:10px"><b>Ícones do sistema</b> (' + g.system.length + ')</div>' + rows(g.system);
+  if (g.none.length) h += '<div class="hint" style="margin-top:10px">Outros ícones do sistema (' + g.none.length + ') não estão incluídos: eles não têm nome, então não se sabe quais são.</div>';
+  if (g.folders.length) h += '<div class="hint" style="margin-top:10px"><b>Pastas</b> (' + g.folders.length + ')</div>' + rows(g.folders);
   el('bgTiles').innerHTML = h;
   el('bgOvRow').style.display = '';
   var hasDef = false;
@@ -1744,14 +1744,14 @@ function bgPlan() {
 }
 function bgCount() {
   var p = bgPlan(), g = bgGroups(), s = '';
-  if (g.none.length) s += ' ' + g.none.length + ' other system tile' + (g.none.length === 1 ? '' : 's') + ' not included.';
-  if (p.already) s += ' ' + p.already + ' skipped: already set by you.';
+  if (g.none.length) s += ' ' + g.none.length + ' outro' + (g.none.length === 1 ? '' : 's') + ' ícone' + (g.none.length === 1 ? '' : 's') + ' do sistema não incluído' + (g.none.length === 1 ? '' : 's') + '.';
+  if (p.already) s += ' ' + p.already + ' ignorado(s): já definido(s) por você.';
   el('bgSummary').textContent = s.replace(/^\s+/, '');
   el('bgApplyBtn').disabled = !bgState || !p.ids.length;
   var u = bgTickedWithBg();
   el('bgUndoSelBtn').disabled = !u.length;
-  el('bgUndoSelBtn').textContent = u.length ? 'Use the original for the ' + u.length + ' selected' : 'Use the original for the selected';
-  if (p.already && !p.ids.length) el('bgSummary').textContent += (el('bgSummary').textContent ? ' ' : '') + 'Tick "Overwrite" to replace them, or take them away with "Use the original for the selected".';
+  el('bgUndoSelBtn').textContent = u.length ? 'Usar o original nos ' + u.length + ' selecionados' : 'Usar o original nos selecionados';
+  if (p.already && !p.ids.length) el('bgSummary').textContent += (el('bgSummary').textContent ? ' ' : '') + 'Marque "Substituir" para trocá-los, ou remova-os com "Usar o original nos selecionados".';
 }
 /* the ticked tiles that have a background of ours */
 function bgTickedWithBg() {
@@ -1765,11 +1765,11 @@ function bgTickedWithBg() {
 function bgUndoSel(btn) {
   var ids = bgTickedWithBg();
   if (!ids.length) return;
-  confirmTwice(btn, 'Press again to put the originals back', function () {
+  confirmTwice(btn, 'Toque de novo para restaurar os originais', function () {
     busy(btn, true);
     post('/api/bulk/bg/undo', JSON.stringify({ ids: ids }), function (j) {
       if (!j.ok) { busy(btn, false); toast(j.error, 5000); return; }
-      if (!j.job) { busy(btn, false); toast('Nothing to take away.', 5000); return; }
+      if (!j.job) { busy(btn, false); toast('Nada para remover.', 5000); return; }
       bgJobT = Date.now();
       bgPoll(j.job, btn, true);
     });
@@ -1787,10 +1787,10 @@ function bgApply(btn) {
 }
 function bgPoll(job, btn, undo) {
   req('GET', '/api/bulk/job?job=' + job, function (r) {
-    if (!r.ok) { busy(btn, false); setMsg('bgMsg', esc(r.error || 'Lost track of the job.')); return; }
+    if (!r.ok) { busy(btn, false); setMsg('bgMsg', esc(r.error || 'Perdi o andamento da tarefa.')); return; }
     if (!r.done) {
-      setMsg('bgMsg', '<span class="spin"></span>&nbsp; ' + (undo ? 'Putting the original backgrounds back… ' : 'Applying the background… ') + fmtElapsed(Math.floor((Date.now() - bgJobT) / 1000)) +
-        ' &middot; ' + r.i + ' of ' + r.n + '<br><span class="hint">Please do not open any apps or games. The home screen refreshes by itself when it is done.</span>', true);
+      setMsg('bgMsg', '<span class="spin"></span>&nbsp; ' + (undo ? 'Restaurando os planos de fundo originais… ' : 'Aplicando o plano de fundo… ') + fmtElapsed(Math.floor((Date.now() - bgJobT) / 1000)) +
+        ' &middot; ' + r.i + ' de ' + r.n + '<br><span class="hint">Não abra aplicativos nem jogos. A tela inicial é atualizada sozinha ao terminar.</span>', true);
       setTimeout(function () { bgPoll(job, btn, undo); }, 800);
       return;
     }
@@ -1798,25 +1798,25 @@ function bgPoll(job, btn, undo) {
     var x = r.result;
     if (undo) {
       setMsg('bgMsg', '');
-      toast('Original backgrounds put back on ' + x.changed + ' tile' + (x.changed === 1 ? '' : 's') + '. ' + RT(), 8000);
+      toast('Planos de fundo originais restaurados em ' + x.changed + ' ícone' + (x.changed === 1 ? '' : 's') + '. ' + RT(), 8000);
       loadList();
       return;
     }
-    if (x.stopped) setMsg('bgMsg', 'Stopped after ' + x.applied + ' tiles: ' + esc(x.error) + ' Use the original for all takes them away again.', false);
-    else if (x.failed) setMsg('bgMsg', 'Applied to ' + x.applied + ' tiles. ' + x.failed + ' failed: ' + esc(x.error) + ' ' + RT(), true);
+    if (x.stopped) setMsg('bgMsg', 'Interrompido após ' + x.applied + ' ícones: ' + esc(x.error) + ' "Usar o original em todos" os remove de novo.', false);
+    else if (x.failed) setMsg('bgMsg', 'Aplicado a ' + x.applied + ' ícones. ' + x.failed + ' falharam: ' + esc(x.error) + ' ' + RT(), true);
     else {
       setMsg('bgMsg', '');
-      toast('Background applied to ' + x.applied + ' tile' + (x.applied === 1 ? '' : 's') + (x.folders || x.system ? ' (' + (x.folders ? x.folders + ' folder' + (x.folders === 1 ? '' : 's') : '') + (x.folders && x.system ? ', ' : '') + (x.system ? x.system + ' system tile' + (x.system === 1 ? '' : 's') : '') + ')' : '') + '. ' + RT(), 8000);
+      toast('Plano de fundo aplicado a ' + x.applied + ' ícone' + (x.applied === 1 ? '' : 's') + (x.folders || x.system ? ' (' + (x.folders ? x.folders + ' pasta' + (x.folders === 1 ? '' : 's') : '') + (x.folders && x.system ? ', ' : '') + (x.system ? x.system + ' ícone' + (x.system === 1 ? '' : 's') + ' do sistema' : '') + ')' : '') + '. ' + RT(), 8000);
     }
     loadList();
   });
 }
 function bgUndo(btn) {
-  confirmTwice(btn, 'Press again to put the originals back', function () {
+  confirmTwice(btn, 'Toque de novo para restaurar os originais', function () {
     busy(btn, true);
     post('/api/bulk/bg/undo', JSON.stringify({ all: true }), function (j) {
       if (!j.ok) { busy(btn, false); toast(j.error, 5000); return; }
-      if (!j.job) { busy(btn, false); toast('No custom backgrounds to take away.', 5000); return; }
+      if (!j.job) { busy(btn, false); toast('Não há planos de fundo personalizados para remover.', 5000); return; }
       bgJobT = Date.now();
       bgPoll(j.job, btn, true);
     });
@@ -1923,13 +1923,13 @@ function nmWordsDraw() {
   var h = '', i, have = {};
   for (i = 0; i < bulk.prefs.words.length; i++) {
     have[bulk.prefs.words[i].toLowerCase()] = true;
-    h += '<span class="wchip">' + esc(bulk.prefs.words[i]) + '<button onclick="nmDel(' + i + ')" aria-label="Remove">&times;</button></span>';
+    h += '<span class="wchip">' + esc(bulk.prefs.words[i]) + '<button onclick="nmDel(' + i + ')" aria-label="Remover">&times;</button></span>';
   }
-  el('nmWords').innerHTML = h || '<span class="hint">None yet. Nothing is removed until you add something.</span>';
+  el('nmWords').innerHTML = h || '<span class="hint">Nenhuma ainda. Nada é removido até você adicionar algo.</span>';
   var sg = '';
   for (i = 0; i < NM_SUGGEST.length; i++)
     if (!have[NM_SUGGEST[i].toLowerCase()]) sg += '<button class="ghost" onclick="nmAddWord(' + i + ')">+ ' + esc(NM_SUGGEST[i]) + '</button>';
-  el('nmSugg').innerHTML = sg ? '<div class="hint">Suggestions, one tap adds one:</div>' + sg : '';
+  el('nmSugg').innerHTML = sg ? '<div class="hint">Sugestões, um toque adiciona uma:</div>' + sg : '';
 }
 function nmAddText(t) {
   t = t.replace(/^\s+|\s+$/g, '');
@@ -1944,13 +1944,13 @@ function nmKeepDraw() {
   var h = '', i, have = {};
   for (i = 0; i < bulk.prefs.keep.length; i++) {
     have[bulk.prefs.keep[i].toLowerCase()] = true;
-    h += '<span class="wchip">' + esc(bulk.prefs.keep[i]) + '<button onclick="nmKeepDel(' + i + ')" aria-label="Remove">&times;</button></span>';
+    h += '<span class="wchip">' + esc(bulk.prefs.keep[i]) + '<button onclick="nmKeepDel(' + i + ')" aria-label="Remover">&times;</button></span>';
   }
-  el('nmKeep').innerHTML = h || '<span class="hint">None yet. Nothing is kept until you add something.</span>';
+  el('nmKeep').innerHTML = h || '<span class="hint">Nenhuma ainda. Nada é mantido até você adicionar algo.</span>';
   var sg = '';
   for (i = 0; i < NM_KEEP_SUGGEST.length; i++)
     if (!have[NM_KEEP_SUGGEST[i].toLowerCase()]) sg += '<button class="ghost" onclick="nmKeepAddSug(' + i + ')">+ ' + esc(NM_KEEP_SUGGEST[i]) + '</button>';
-  el('nmKeepSugg').innerHTML = sg ? '<div class="hint">Suggestions, one tap adds one:</div>' + sg : '';
+  el('nmKeepSugg').innerHTML = sg ? '<div class="hint">Sugestões, um toque adiciona uma:</div>' + sg : '';
 }
 function nmKeepAddText(t) {
   t = t.replace(/^\s+|\s+$/g, '');
@@ -1983,7 +1983,7 @@ function nmRebuild() {
   }
   for (i = 0; i < rows.length; i++) {
     var same = finalNames[rows[i].nw.toLowerCase()];
-    rows[i].warn = same.length > 1 ? same.length + ' games would be called ' + rows[i].nw : '';
+    rows[i].warn = same.length > 1 ? same.length + ' jogos ficariam com o nome ' + rows[i].nw : '';
     if (nmSel[rows[i].id] === undefined) nmSel[rows[i].id] = !rows[i].warn;
   }
   rows.sort(function (x, y) { var a = x.old.toLowerCase(), b = y.old.toLowerCase(); return a < b ? -1 : (a > b ? 1 : 0); }); /* alphabetical */
@@ -1993,14 +1993,14 @@ function nmRebuild() {
   for (i = 0; i < rows.length; i++)
     h += '<label class="trow"><input type="checkbox" ' + (nmSel[rows[i].id] ? 'checked ' : '') + 'onchange="nmToggle(\'' + rows[i].id + '\',this.checked)">' +
       '<span class="was">' + esc(rows[i].old) + '</span><span>&rarr;</span><b>' + esc(rows[i].nw) + '</b>' +
-      (rows[i].by === 'hand' ? '<span class="warnt" style="color:var(--muted)">Renamed by hand before</span>' : '') +
-      (rows[i].warn ? '<span class="warnt">&#9888; ' + esc(rows[i].warn) + '. Not ticked: you decide.</span>' : '') + '</label>';
-  el('nmSel').innerHTML = rows.length ? '<div class="actions" style="margin:14px 0 6px"><button class="ghost small" onclick="nmSetAll(true)">Select all</button>' +
-    '<button class="ghost small" onclick="nmSetAll(false)">Select none</button></div>' : '';
-  el('nmList').innerHTML = h || '<div class="hint" style="margin:10px 0">' + (bulk.loaded ? 'No name would change with these rules.' : 'Loading the games…') + '</div>';
+      (rows[i].by === 'hand' ? '<span class="warnt" style="color:var(--muted)">Já renomeado manualmente</span>' : '') +
+      (rows[i].warn ? '<span class="warnt">&#9888; ' + esc(rows[i].warn) + '. Não marcado: você decide.</span>' : '') + '</label>';
+  el('nmSel').innerHTML = rows.length ? '<div class="actions" style="margin:14px 0 6px"><button class="ghost small" onclick="nmSetAll(true)">Selecionar tudo</button>' +
+    '<button class="ghost small" onclick="nmSetAll(false)">Desmarcar tudo</button></div>' : '';
+  el('nmList').innerHTML = h || '<div class="hint" style="margin:10px 0">' + (bulk.loaded ? 'Nenhum nome mudaria com estas regras.' : 'Carregando os jogos…') + '</div>';
   el('nmAttn').style.display = rows.length ? '' : 'none';
   el('nmSummary').textContent = rows.length
-    ? rows.length + ' name' + (rows.length === 1 ? '' : 's') + ' would change.' + (empty ? ' ' + empty + ' skipped: the name would be empty.' : '') + (long ? ' ' + long + ' skipped: too long.' : '')
+    ? rows.length + (rows.length === 1 ? ' nome mudaria.' : ' nomes mudariam.') + (empty ? ' ' + empty + ' ignorado(s): o nome ficaria vazio.' : '') + (long ? ' ' + long + ' ignorado(s): nome longo demais.' : '')
     : '';
   nmCount();
 }
@@ -2018,10 +2018,10 @@ function nmDoneDraw() {
   for (i = 0; i < list.length; i++) {
     t = list[i];
     n++;
-    h += '<div class="trow"><b>' + esc(t.name) + '</b><span class="was">' + esc(t.orig_name) + '</span><span class="badge' + (t.by === 'tool' ? '' : ' b-vis') + '">' + (t.by === 'tool' ? 'by the cleanup' : 'by hand') + '</span>' +
-      '<button class="ghost small" style="margin-left:auto" onclick="nmUndoOne(\'' + t.id + '\', this)">Use the original</button></div>';
+    h += '<div class="trow"><b>' + esc(t.name) + '</b><span class="was">' + esc(t.orig_name) + '</span><span class="badge' + (t.by === 'tool' ? '' : ' b-vis') + '">' + (t.by === 'tool' ? 'pela limpeza' : 'manualmente') + '</span>' +
+      '<button class="ghost small" style="margin-left:auto" onclick="nmUndoOne(\'' + t.id + '\', this)">Usar o original</button></div>';
   }
-  el('nmDone').innerHTML = n ? '<div class="hint" style="margin-top:24px"><b>Names you\'ve changed</b> (' + n + ')</div>' + h : '';
+  el('nmDone').innerHTML = n ? '<div class="hint" style="margin-top:24px"><b>Nomes que você alterou</b> (' + n + ')</div>' + h : '';
   nmUndoInfo();
 }
 /* how many names Use the original names would put back */
@@ -2036,17 +2036,17 @@ function nmCounts() {
 }
 function nmUndoInfo() {
   var c = nmCounts(), box = el('nmHand').checked, n = box ? c.tool + c.hand : c.tool;
-  el('nmUndoInfo').textContent = !c.tool && !c.hand ? 'No names are changed.' :
-    box ? 'Puts back ' + n + ' name' + (n === 1 ? '' : 's') + ' (' + c.tool + ' by the cleanup, ' + c.hand + ' by hand).' :
-    c.tool ? 'Puts back ' + c.tool + ' name' + (c.tool === 1 ? '' : 's') + ' changed by the cleanup.' + (c.hand ? ' The ' + c.hand + ' you changed by hand stay.' : '') :
-    'No names were changed by the cleanup. The ' + c.hand + ' you changed by hand stay.';
+  el('nmUndoInfo').textContent = !c.tool && !c.hand ? 'Nenhum nome foi alterado.' :
+    box ? 'Restaura ' + n + (n === 1 ? ' nome' : ' nomes') + ' (' + c.tool + ' pela limpeza, ' + c.hand + ' manualmente).' :
+    c.tool ? 'Restaura ' + c.tool + (c.tool === 1 ? ' nome alterado' : ' nomes alterados') + ' pela limpeza.' + (c.hand ? ' Os ' + c.hand + ' que você alterou manualmente continuam.' : '') :
+    'Nenhum nome foi alterado pela limpeza. Os ' + c.hand + ' que você alterou manualmente continuam.';
 }
 function nmUndoOne(id, btn) {
   busy(btn, true);
   post('/api/bulk/rename_undo', JSON.stringify({ ids: [id] }), function (j) {
     busy(btn, false);
     if (!j.ok) { toast(j.error, 5000); return; }
-    toast('The original name is back. ' + RT(), 8000);
+    toast('O nome original voltou. ' + RT(), 8000);
     nmSel = {};
     loadList();
   });
@@ -2055,24 +2055,24 @@ function nmCount() {
   var n = 0, i;
   for (i = 0; i < nmRows.length; i++) if (nmSel[nmRows[i].id]) n++;
   el('nmApplyBtn').disabled = n === 0;
-  el('nmApplyBtn').textContent = n ? 'Apply to ' + n + ' name' + (n === 1 ? '' : 's') : 'Apply';
+  el('nmApplyBtn').textContent = n ? 'Aplicar a ' + n + (n === 1 ? ' nome' : ' nomes') : 'Aplicar';
 }
 function nmApply(btn) {
   var items = [], i;
   for (i = 0; i < nmRows.length; i++) if (nmSel[nmRows[i].id]) items.push({ id: nmRows[i].id, name: nmRows[i].nw });
   if (!items.length) return;
   busy(btn, true);
-  setMsg('nmMsg', '<span class="spin"></span>&nbsp; Saving the names…', true);
+  setMsg('nmMsg', '<span class="spin"></span>&nbsp; Salvando os nomes…', true);
   post('/api/bulk/rename', JSON.stringify(items), function (j) {
     busy(btn, false);
     if (!j.ok) { setMsg('nmMsg', esc(j.error)); return; }
     if (j.failed_count) {
       var f = [], k;
       for (k = 0; k < j.failed.length && k < 5; k++) f.push(esc(j.failed[k].id) + ': ' + esc(j.failed[k].error));
-      setMsg('nmMsg', j.changed + ' renamed, ' + j.failed_count + ' failed: ' + f.join('; ') + '. ' + RT(), true);
+      setMsg('nmMsg', j.changed + ' renomeado(s), ' + j.failed_count + ' com falha: ' + f.join('; ') + '. ' + RT(), true);
     } else {
       setMsg('nmMsg', '');
-      toast(j.changed + ' name' + (j.changed === 1 ? '' : 's') + ' saved. ' + RT(), 8000);
+      toast(j.changed + (j.changed === 1 ? ' nome salvo. ' : ' nomes salvos. ') + RT(), 8000);
     }
     nmSel = {};
     loadList();
@@ -2080,13 +2080,13 @@ function nmApply(btn) {
 }
 function nmUndo(btn) {
   var c = nmCounts(), box = el('nmHand').checked, n = box ? c.tool + c.hand : c.tool;
-  if (!n) { toast(box ? 'No names are changed.' : 'No names were changed by the cleanup.', 5000); return; }
-  confirmTwice(btn, 'Press again to put back ' + n + ' name' + (n === 1 ? '' : 's'), function () {
+  if (!n) { toast(box ? 'Nenhum nome foi alterado.' : 'Nenhum nome foi alterado pela limpeza.', 5000); return; }
+  confirmTwice(btn, 'Toque de novo para restaurar ' + n + (n === 1 ? ' nome' : ' nomes'), function () {
     busy(btn, true);
     post('/api/bulk/rename_undo', JSON.stringify({ all: true, hand: box }), function (j) {
       busy(btn, false);
       if (!j.ok) { toast(j.error, 5000); return; }
-      toast(j.changed ? 'Original names put back on ' + j.changed + ' game' + (j.changed === 1 ? '' : 's') + '. ' + RT() : 'No names to take away.', 8000);
+      toast(j.changed ? 'Nomes originais restaurados em ' + j.changed + (j.changed === 1 ? ' jogo' : ' jogos') + '. ' + RT() : 'Não há nomes para restaurar.', 8000);
       nmSel = {};
       loadList();
     });
@@ -2115,7 +2115,7 @@ function diag(btn) {
     p.textContent = x.responseText;
     p.className = 'show';
   };
-  x.onerror = function () { busy(btn, false); toast('Could not load diagnostics.', 5000); };
+  x.onerror = function () { busy(btn, false); toast('Não foi possível carregar o diagnóstico.', 5000); };
   x.send(null);
 }
 
@@ -2131,12 +2131,12 @@ function confirmTwice(btn, label, go) {
 }
 
 function restore(btn) {
-  confirmTwice(btn, 'Press again to restore', function () {
+  confirmTwice(btn, 'Toque de novo para restaurar', function () {
     busy(btn, true);
     req('POST', '/api/restore', function (j) {
       busy(btn, false);
       if (!j.ok) { advMsg(esc(j.error)); return; }
-      advMsg('Original backup restored. Restart the PS5 so the home screen is right.', true);
+      advMsg('Cópia de segurança original restaurada. Reinicie o PS5 para a tela inicial ficar correta.', true);
       loadStatus(function () { loadList(); });
     });
   });
@@ -2145,7 +2145,7 @@ function restore(btn) {
 /* Undo everything I changed: press twice, then a job with progress. */
 var undoAllT = 0;
 function undoEverything(btn) {
-  confirmTwice(btn, 'Press again to undo everything', function () {
+  confirmTwice(btn, 'Toque de novo para desfazer tudo', function () {
     busy(btn, true);
     post('/api/undo_everything', '{}', function (j) {
       if (!j.ok) { busy(btn, false); advMsg(esc(j.error)); return; }
@@ -2156,37 +2156,37 @@ function undoEverything(btn) {
 }
 function undoAllPoll(job, btn) {
   req('GET', '/api/bulk/job?job=' + job, function (r) {
-    if (!r.ok) { busy(btn, false); advMsg(esc(r.error || 'Lost track of the job.')); return; }
+    if (!r.ok) { busy(btn, false); advMsg(esc(r.error || 'Perdi o andamento da tarefa.')); return; }
     if (!r.done) {
-      advMsg('<span class="spin"></span>&nbsp; ' + esc(r.phase) + (r.n ? ' ' + r.i + ' of ' + r.n : '') + ' &middot; ' +
+      advMsg('<span class="spin"></span>&nbsp; ' + esc(r.phase) + (r.n ? ' ' + r.i + ' de ' + r.n : '') + ' &middot; ' +
         fmtElapsed(Math.floor((Date.now() - undoAllT) / 1000)) +
-        '<br><span class="hint">Please do not open any apps or games. The home screen refreshes by itself when it is done.</span>', true);
+        '<br><span class="hint">Não abra aplicativos nem jogos. A tela inicial é atualizada sozinha ao terminar.</span>', true);
       setTimeout(function () { undoAllPoll(job, btn); }, 800);
       return;
     }
     busy(btn, false);
     var x = r.result, parts = [];
-    if (x.folders) parts.push(x.folders + ' folder' + (x.folders === 1 ? '' : 's') + ' removed');
-    if (x.tabs) parts.push(x.tabs + ' moved tile' + (x.tabs === 1 ? '' : 's') + ' put back');
-    if (x.order) parts.push('home screen order cleared');
-    if (x.shown) parts.push(x.shown + ' tile' + (x.shown === 1 ? '' : 's') + ' shown again');
-    if (x.pics) parts.push(x.pics + ' picture' + (x.pics === 1 ? '' : 's') + ' restored');
-    if (x.bgs) parts.push(x.bgs + ' background' + (x.bgs === 1 ? '' : 's') + ' restored');
-    if (x.music) parts.push('home screen music restored');
-    if (x.avatars) parts.push(x.avatars + ' profile picture' + (x.avatars === 1 ? '' : 's') + ' restored');
-    if (x.links) parts.push(x.links + ' tile link' + (x.links === 1 ? '' : 's') + ' restored');
-    if (x.names) parts.push(x.names + ' name' + (x.names === 1 ? '' : 's') + ' restored');
-    advMsg((parts.length ? 'Done: ' + parts.join(', ') + '.' : 'Nothing was changed.') +
-      (x.failed ? ' ' + x.failed + ' step' + (x.failed === 1 ? '' : 's') + ' failed; see the log.' : '') +
+    if (x.folders) parts.push(x.folders + (x.folders === 1 ? ' pasta removida' : ' pastas removidas'));
+    if (x.tabs) parts.push(x.tabs + (x.tabs === 1 ? ' ícone movido restaurado' : ' ícones movidos restaurados'));
+    if (x.order) parts.push('ordem da tela inicial removida');
+    if (x.shown) parts.push(x.shown + (x.shown === 1 ? ' ícone exibido de novo' : ' ícones exibidos de novo'));
+    if (x.pics) parts.push(x.pics + (x.pics === 1 ? ' imagem restaurada' : ' imagens restauradas'));
+    if (x.bgs) parts.push(x.bgs + (x.bgs === 1 ? ' plano de fundo restaurado' : ' planos de fundo restaurados'));
+    if (x.music) parts.push('música da tela inicial restaurada');
+    if (x.avatars) parts.push(x.avatars + (x.avatars === 1 ? ' foto de perfil restaurada' : ' fotos de perfil restauradas'));
+    if (x.links) parts.push(x.links + (x.links === 1 ? ' link de ícone restaurado' : ' links de ícones restaurados'));
+    if (x.names) parts.push(x.names + (x.names === 1 ? ' nome restaurado' : ' nomes restaurados'));
+    advMsg((parts.length ? 'Concluído: ' + parts.join(', ') + '.' : 'Nada foi alterado.') +
+      (x.failed ? ' ' + x.failed + (x.failed === 1 ? ' etapa falhou' : ' etapas falharam') + '; veja o registro.' : '') +
       ' ' + RT(), !x.failed);
     loadStatus(function () { loadList(); });
   });
 }
 
 function quitApp(btn) {
-  confirmTwice(btn, 'Press again to quit', function () {
+  confirmTwice(btn, 'Toque de novo para sair', function () {
     req('POST', '/api/quit', function () {
-      toast('Home Screen Manager has stopped. Launch it again from Payload Manager when you need it.', 8000);
+      toast('O Home Screen Manager foi encerrado. Inicie-o de novo pelo Payload Manager quando precisar.', 8000);
     });
   });
 }
@@ -2228,18 +2228,18 @@ function mb(n) { return (n / 1048576).toFixed(1) + ' MB'; }
 function renderUpd() {
   var u = upd, msg = '', hint = '';
   if (!u) return;
-  if (u.busy) msg = '<span class="spin"></span>&nbsp; ' + esc(u.message || 'Working…');
+  if (u.busy) msg = '<span class="spin"></span>&nbsp; ' + esc(u.message || 'Trabalhando…');
   else if (u.phase === 'error') msg = '<span class="err-text">' + esc(u.message) + '</span>';
-  else if (u.github.newer || browserOffer) msg = 'You\'re running <b>v' + esc(u.current) + '</b>. An updated version has been found.';
-  else msg = 'You\'re running <b>v' + esc(u.current) + '</b>.' + (u.message && u.phase === 'idle' ? ' ' + esc(u.message.replace(/^You have the latest version.*$/, 'It\'s the latest version.')) : '');
-  if (!u.repo) hint = 'Set your GitHub repository in Update settings to be told about new versions.';
+  else if (u.github.newer || browserOffer) msg = 'Você está usando a <b>v' + esc(u.current) + '</b>. Foi encontrada uma versão mais recente.';
+  else msg = 'Você está usando a <b>v' + esc(u.current) + '</b>.' + (u.message && u.phase === 'idle' ? ' ' + esc(u.message.replace(/^You have the latest version.*$/, 'É a versão mais recente.')) : '');
+  if (!u.repo) hint = 'Defina o seu repositório do GitHub em Configurações de atualização para ser avisado sobre novas versões.';
   else {
     var ghErr = u.github.checked && u.github.error ? u.github.error : '', tail = esc(ghErr);
     if (ghErr && /reach|error/i.test(ghErr)) { /* the console itself can't connect securely: this browser asks GitHub instead */
-      if (browserBusy) tail = 'checking with this browser…';
+      if (browserBusy) tail = 'verificando com este navegador…';
       else if (browserRes && browserRes.state === 'ok')
-        tail = browserRes.newer ? 'a newer version was found by this browser' : 'no newer version available';
-      else if (browserRes && browserRes.state === 'none') tail = 'No published release found in ' + esc(u.repo) + ' (checked by this browser)';
+        tail = browserRes.newer ? 'este navegador encontrou uma versão mais recente' : 'nenhuma versão mais recente disponível';
+      else if (browserRes && browserRes.state === 'none') tail = 'Nenhuma versão publicada encontrada em ' + esc(u.repo) + ' (verificado por este navegador)';
     }
     hint = 'GitHub: ' + esc(u.repo) + (tail ? ' — ' + tail : '');
   }
@@ -2248,12 +2248,12 @@ function renderUpd() {
   document.getElementById('updHint').innerHTML = hint;
 
   var html = '';
-  if (u.github.newer) html += offer('v' + u.github.version + ' is on GitHub and ProsperoStore', u.github.notes);
-  else if (browserOffer) html += offer('v' + browserOffer.version + ' is on GitHub and ProsperoStore', browserOffer.notes);
+  if (u.github.newer) html += offer('A v' + u.github.version + ' está no GitHub e na ProsperoStore', u.github.notes);
+  else if (browserOffer) html += offer('A v' + browserOffer.version + ' está no GitHub e na ProsperoStore', browserOffer.notes);
   document.getElementById('updOffers').innerHTML = html;
   var topVer = u.github.newer ? u.github.version : (browserOffer ? browserOffer.version : '');
   document.getElementById('updTop').className = 'banner info' + (topVer ? ' show' : '');
-  document.getElementById('updTopMsg').innerHTML = topVer ? 'Home Screen Manager <b>v' + esc(topVer) + '</b> is available.' : '';
+  document.getElementById('updTopMsg').innerHTML = topVer ? 'O Home Screen Manager <b>v' + esc(topVer) + '</b> está disponível.' : '';
 }
 
 function offer(title, notes) {
@@ -2323,7 +2323,7 @@ Array.prototype.forEach.call(document.querySelectorAll('input[type=file]'), func
   var b = document.createElement('button');
   b.type = 'button';
   b.className = 'ghost' + (/^(fm|te)/.test(inp.id) ? ' small' : '');
-  b.textContent = 'Browse this Device…';
+  b.textContent = 'Procurar neste dispositivo…';
   b.onclick = function () { inp.click(); };
   inp.parentNode.insertBefore(b, inp);
   inp.style.display = 'none';
@@ -2351,14 +2351,14 @@ function renderFolders() {
 }
 
 /* shown above the buttons of the folder editor: saving can take long on newer firmware */
-var ATTN_NEW = '<b>!ATTENTION!</b> Creating a folder can take up to 90 seconds depending on your firmware. ' +
-  'Please do not open any apps or games during the process. ' +
-  'There will be tile movement on the home screen until the process is finished. ' +
-  'Once the folder is created it will appear in the chosen tab.';
-var ATTN_EDIT = '<b>!ATTENTION!</b> Editing a folder takes about 5 to 10 seconds. ' +
-  'Please do not open any apps or games during this process. ' +
-  'Once it has finished you will get a short pop-up message. ' +
-  'Deletion of a folder follows the same pattern.';
+var ATTN_NEW = '<b>!ATENÇÃO!</b> Criar uma pasta pode levar até 90 segundos, dependendo do seu firmware. ' +
+  'Não abra aplicativos nem jogos durante o processo. ' +
+  'Os ícones vão se mexer na tela inicial até o processo terminar. ' +
+  'Quando a pasta for criada, ela aparecerá na aba escolhida.';
+var ATTN_EDIT = '<b>!ATENÇÃO!</b> Editar uma pasta leva cerca de 5 a 10 segundos. ' +
+  'Não abra aplicativos nem jogos durante este processo. ' +
+  'Quando terminar, você verá uma mensagem curta. ' +
+  'Excluir uma pasta segue o mesmo padrão.';
 
 function editFolder(id) {
   var f = null;
@@ -2376,7 +2376,7 @@ function editFolder(id) {
   document.getElementById('fmFileRow').style.display = IS_PS5 ? 'none' : '';
   document.getElementById('fmFile').value = '';
   document.getElementById('fmQ').value = '';
-  document.getElementById('fmTitle').textContent = f ? 'Edit folder' : 'New folder';
+  document.getElementById('fmTitle').textContent = f ? 'Editar pasta' : 'Nova pasta';
   document.getElementById('fmAttn').innerHTML = f ? ATTN_EDIT : ATTN_NEW;
   document.getElementById('fmName').value = fm.name;
   document.getElementById('fmDelete').style.display = f ? '' : 'none';
@@ -2406,14 +2406,14 @@ function closeFolder() {
 }
 
 function renderFm() {
-  var tabs = [['games', 'Games tab'], ['media', 'Media tab']], h = '';
+  var tabs = [['games', 'Aba Jogos'], ['media', 'Aba Mídia']], h = '';
   for (var i = 0; i < tabs.length; i++)
     h += '<button class="chip' + (fm.tab === tabs[i][0] ? ' on' : '') + '" onclick="fm.tab=\'' + tabs[i][0] + '\';renderFm()">' + tabs[i][1] + '</button>';
   document.getElementById('fmTab').innerHTML = h;
   h = '';
   for (var c = 0; c < COLORS.length; c++)
     h += '<button class="sw' + (COLORS[c][0] === 'none' ? ' none' : '') + (fm.color === COLORS[c][0] ? ' on' : '') +
-      '" aria-label="' + (COLORS[c][0] === 'none' ? 'no colour (see-through)' : COLORS[c][0]) + '"' +
+      '" aria-label="' + (COLORS[c][0] === 'none' ? 'sem cor (transparente)' : COLORS[c][0]) + '"' +
       (COLORS[c][1] ? ' style="background:' + COLORS[c][1] + '"' : '') +
       ' onclick="fm.color=\'' + COLORS[c][0] + '\';renderFm()"></button>';
   document.getElementById('fmColors').innerHTML = h;
@@ -2426,22 +2426,22 @@ function renderFm() {
   else if (fm.id) img.src = '/api/folder_icon?id=' + fm.id + '&v=' + Date.now();
   else img.removeAttribute('src');
   var own = !!(fm.custom || fmPendingFile || fmPendingUsb);
-  var sty = '', STY = ['Grid 2×2', 'Grid 3×3', 'Stack', 'Feature', 'Single'], STYV = [0, 4, 1, 2, 3];
+  var sty = '', STY = ['Grade 2×2', 'Grade 3×3', 'Pilha', 'Destaque', 'Único'], STYV = [0, 4, 1, 2, 3];
   for (var si = 0; si < STY.length; si++)
     sty += '<button class="chip' + (fm.style === STYV[si] ? ' on' : '') + '" onclick="fm.style=' + STYV[si] + ';renderFm()">' + STY[si] + '</button>';
   document.getElementById('fmStyles').innerHTML = sty;
   document.getElementById('fmStyles').style.display = own ? 'none' : '';
-  document.getElementById('fmIconHint').textContent = fmPendingUsb || fmPendingFile ? 'This picture is used when you save.'
-    : fm.custom ? 'Using your own picture.' : 'Made from the games in the folder, on the colour you pick. Choose how they are laid out:';
+  document.getElementById('fmIconHint').textContent = fmPendingUsb || fmPendingFile ? 'Esta imagem será usada quando você salvar.'
+    : fm.custom ? 'Usando a sua própria imagem.' : 'Feita com os jogos da pasta, sobre a cor que você escolher. Escolha como eles são organizados:';
   document.getElementById('fmCollage').style.display = fm.custom || fmPendingFile || fmPendingUsb ? '' : 'none';
   var bg = document.getElementById('fmBg');
   if (fm.bgUsb) bg.src = '/api/usb_thumb?path=' + encodeURIComponent(fm.bgUsb);
   else if (fm.bgFile && window.URL && URL.createObjectURL) bg.src = URL.createObjectURL(fm.bgFile);
   else if (fm.customBg && !fm.bgReset) bg.src = '/api/folder_bg?id=' + fm.id + '&v=' + Date.now();
   else bg.removeAttribute('src');
-  document.getElementById('fmBgHint').textContent = fm.bgUsb || fm.bgFile ? 'This background is used when you save.'
-    : fm.bgReset ? 'The background is removed when you save.'
-    : fm.customBg ? 'Using your background.' : 'No background yet.';
+  document.getElementById('fmBgHint').textContent = fm.bgUsb || fm.bgFile ? 'Este plano de fundo será usado quando você salvar.'
+    : fm.bgReset ? 'O plano de fundo será removido quando você salvar.'
+    : fm.customBg ? 'Usando o seu plano de fundo.' : 'Ainda sem plano de fundo.';
   document.getElementById('fmBgNone').style.display = fm.customBg || fm.bgUsb || fm.bgFile ? '' : 'none';
   document.getElementById('fmBgFileRow').style.display = IS_PS5 ? 'none' : '';
   renderPicker();
@@ -2457,7 +2457,7 @@ function pickable() {
 function renderPicker() {
   if (!fm) return;
   var list = pickable(), q = document.getElementById('fmQ').value.toLowerCase();
-  var F = [['all', 'All'], ['sel', 'In this folder'], ['games', 'Games tab'], ['media', 'Media tab']], h = '';
+  var F = [['all', 'Todos'], ['sel', 'Nesta pasta'], ['games', 'Aba Jogos'], ['media', 'Aba Mídia']], h = '';
   for (var i = 0; i < F.length; i++)
     h += '<button class="chip' + (fmFilter === F[i][0] ? ' on' : '') + '" onclick="fmFilter=\'' + F[i][0] + '\';renderPicker()">' + F[i][1] + '</button>';
   document.getElementById('fmChips').innerHTML = h;
@@ -2468,12 +2468,12 @@ function renderPicker() {
     if ((fmFilter === 'games' || fmFilter === 'media') && t.tab !== fmFilter) continue;
     if (q && t.name.toLowerCase().indexOf(q) < 0 && t.id.toLowerCase().indexOf(q) < 0) continue;
     var elsewhere = (t.folders || []).filter(function (x) { return x !== fm.id; }).map(folderName);
-    var other = elsewhere.length ? '<span class="other">Also in ' + esc(elsewhere.join(', ')) + '</span>' : '';
+    var other = elsewhere.length ? '<span class="other">Também em ' + esc(elsewhere.join(', ')) + '</span>' : '';
     h += '<button class="pickc' + (sel ? ' sel' : '') + '" onclick="togglePick(\'' + t.id + '\')">' +
       '<span class="chk">&#10003;</span><span class="pin"><span class="icon" data-id="' + t.id + '">' + svg(GAME_ICON) + '</span>' +
       '<span class="pn">' + esc(t.name) + '</span>' + other + '</span></button>';
   }
-  document.getElementById('fmPick').innerHTML = h || '<div class="empty">Nothing here.</div>';
+  document.getElementById('fmPick').innerHTML = h || '<div class="empty">Nada aqui.</div>';
   document.getElementById('fmCount').textContent = fm.items.length;
   loadIcons();
 }
@@ -2516,7 +2516,7 @@ function cropOpen(src, shape, done) {
     crop = { img: img, iw: iw, ih: ih, W: W, H: H, dpr: dpr, shape: shape, done: done, url: url, src: src,
              minS: Math.max(W / iw, H / ih), s: 0, cx: iw / 2, cy: ih / 2, drag: null, pinch: 0, moveMode: false };
     crop.s = crop.minS;
-    el('cropTitle').textContent = shape.title || 'Crop the picture';
+    el('cropTitle').textContent = shape.title || 'Recortar a imagem';
         el('cropStage').className = '';
     el('cropView').style.display = 'block';
     document.body.style.overflow = 'hidden';
@@ -2558,8 +2558,8 @@ function cropDraw() {
   }
   el('cropZoom').value = Math.round(100 * Math.log(c.s / c.minS) / Math.log(10));
   var ow = Math.min(Math.round(w), c.shape.max), oh = Math.round(ow * c.shape.h / c.shape.w);
-  el('cropInfo').innerHTML = 'Result: ' + ow + '&times;' + oh + ' px' +
-    (Math.round(w) < c.shape.max * 0.5 ? ' &middot; <span style="color:var(--warn)">small for this use: it may look soft</span>' : '');
+  el('cropInfo').innerHTML = 'Resultado: ' + ow + '&times;' + oh + ' px' +
+    (Math.round(w) < c.shape.max * 0.5 ? ' &middot; <span style="color:var(--warn)">pequena para este uso: pode ficar com aspecto borrado</span>' : '');
 }
 
 function cropZoomAt(f, px, py) {
@@ -2676,9 +2676,9 @@ function cropOk() {
   else made(null);
 }
 
-var CROP_AVATAR = { w: 1, h: 1, max: 1024, type: 'png', title: 'Crop the profile picture', circle: true };
-var CROP_TILE = { w: 1, h: 1, max: 1024, type: 'png', title: 'Crop the picture' };
-var CROP_BG = { w: 16, h: 9, max: 3840, type: 'jpeg', title: 'Crop the background' };
+var CROP_AVATAR = { w: 1, h: 1, max: 1024, type: 'png', title: 'Recortar a foto de perfil', circle: true };
+var CROP_TILE = { w: 1, h: 1, max: 1024, type: 'png', title: 'Recortar a imagem' };
+var CROP_BG = { w: 16, h: 9, max: 3840, type: 'jpeg', title: 'Recortar o plano de fundo' };
 
 function pickPicture() {
   var f = document.getElementById('fmFile').files[0];
@@ -2722,15 +2722,15 @@ function toggleUsbPics(btn, target) {
 }
 
 function loadUsbPics() {
-  document.getElementById('usbHint').innerHTML = '<span class="spin"></span>&nbsp; Looking for pictures on USB drives…';
+  document.getElementById('usbHint').innerHTML = '<span class="spin"></span>&nbsp; Procurando imagens nos USBs…';
   document.getElementById('usbGrid').innerHTML = '';
   req('GET', '/api/usb_images', function (j) {
     if (!j.ok) { document.getElementById('usbHint').textContent = j.error; return; }
     usbPics = j.images;
     document.getElementById('usbHint').textContent = usbPics.length
-      ? usbPics.length + ' picture' + (usbPics.length === 1 ? '' : 's') + ' found. Pick one:'
-      : 'No pictures found. Copy PNG, JPG, BMP or GIF files to a USB drive (any folder), plug it into the PS5 and press Refresh. ' +
-        'Over FTP, you can put them in /data/homescreenmanager/pictures instead.';
+      ? usbPics.length + ' imagem' + (usbPics.length === 1 ? '' : 'ns') + ' encontrada' + (usbPics.length === 1 ? '' : 's') + '. Escolha uma:'
+      : 'Nenhuma imagem encontrada. Copie arquivos PNG, JPG, BMP ou GIF para um USB (em qualquer pasta), conecte-o ao PS5 e toque em Atualizar. ' +
+        'Por FTP, você pode colocá-las em /data/homescreenmanager/pictures.';
     renderUsbPics();
   });
 }
@@ -2816,7 +2816,7 @@ function post(url, file, cb) {
   x.open('POST', url, true);
   x.timeout = 300000;
   x.onload = function () { var j; try { j = JSON.parse(x.responseText); } catch (e) { j = { ok: false, error: 'HTTP ' + x.status }; } cb(j); };
-  x.onerror = x.ontimeout = function () { cb({ ok: false, error: 'Home Screen Manager is not responding.' }); };
+  x.onerror = x.ontimeout = function () { cb({ ok: false, error: 'O Home Screen Manager não está respondendo.' }); };
   x.send(file || '');
 }
 
@@ -2844,7 +2844,7 @@ function uploadPicture(id, file, cb, refresh, later) {
   x.open('POST', '/api/folders/icon?id=' + id + (refresh ? '&refresh=1' : '') + (later ? '&later=1' : ''), true);
   x.timeout = 300000;
   x.onload = function () { var j; try { j = JSON.parse(x.responseText); } catch (e) { j = { ok: false, error: 'HTTP ' + x.status }; } cb(j); };
-  x.onerror = x.ontimeout = function () { cb({ ok: false, error: 'The picture didn\'t reach Home Screen Manager.' }); };
+  x.onerror = x.ontimeout = function () { cb({ ok: false, error: 'A imagem não chegou ao Home Screen Manager.' }); };
   x.send(file);
 }
 
@@ -2859,13 +2859,13 @@ function useCollage(btn) {
   }
   if (!fm.id) { renderFm(); return; }
   busy(btn, true);
-  startSaveTimer('Resetting the picture');
+  startSaveTimer('Redefinindo a imagem');
   post('/api/folders/icon?id=' + fm.id + '&reset=1&refresh=1', null, function (j) {
     stopSaveTimer();
     busy(btn, false);
     if (!j.ok) { fmMsg(esc(j.error)); return; }
     fm.custom = false;
-    fmMsg('Picture reset. ' + RT(1), true);
+    fmMsg('Imagem redefinida. ' + RT(1), true);
     loadFolders(function () { if (fm) renderFm(); });
   });
 }
@@ -2877,11 +2877,11 @@ function folderJob(job, cb, tries) {
   req('GET', '/api/folders/job?job=' + job, function (r) {
     if (r.ok && r.done) { cb(r.result); return; }
     if (!r.ok && /Unknown folder job/.test(r.error || '')) {
-      cb({ ok: false, error: 'Home Screen Manager was restarted while saving. Open the folder list to see whether the folder was made.' });
+      cb({ ok: false, error: 'O Home Screen Manager foi reiniciado durante o salvamento. Abra a lista de pastas para ver se a pasta foi criada.' });
       return;
     }
     if (tries >= 400) { /* about 10 minutes */
-      cb({ ok: false, error: 'Home Screen Manager is taking too long. Check the folder list in a minute. If the folder is missing, open Troubleshooting & More > Diagnostics.' });
+      cb({ ok: false, error: 'O Home Screen Manager está demorando demais. Confira a lista de pastas em um minuto. Se a pasta não aparecer, abra Solução de problemas e mais > Diagnóstico.' });
       return;
     }
     setTimeout(function () { folderJob(job, cb, tries + 1); }, 1500);
@@ -2895,8 +2895,8 @@ function fmtElapsed(s) { return s < 60 ? s + ' s' : Math.floor(s / 60) + ' min '
 function drawSaveTimer(first) {
   var s = Math.floor((Date.now() - saveT0) / 1000);
   var html = '<span class="spin"></span>&nbsp; ' + saveStep + '… ' + fmtElapsed(s) +
-    '. This can take about 90 seconds depending on your firmware' +
-    (s >= 150 ? '. Still working: the console\'s installer can be slow' : '');
+    '. Isso pode levar cerca de 90 segundos, dependendo do seu firmware' +
+    (s >= 150 ? '. Ainda trabalhando: o instalador do console pode ser lento' : '');
   if (first) fmMsg(html, true);
   else document.getElementById('fmMsg').innerHTML = html;  /* no scrolling every second */
 }
@@ -2911,11 +2911,11 @@ function startSaveTimer(step) {
 
 function saveFolder(btn) {
   fm.name = document.getElementById('fmName').value.replace(/^\s+|\s+$/g, '');
-  if (!fm.name) { fmMsg('Give the folder a name first.'); document.getElementById('fmName').focus(); return; }
-  if (!fm.items.length) { fmMsg('Pick at least one game for the folder.'); return; }
+  if (!fm.name) { fmMsg('Dê um nome à pasta primeiro.'); document.getElementById('fmName').focus(); return; }
+  if (!fm.items.length) { fmMsg('Escolha pelo menos um jogo para a pasta.'); return; }
   busy(btn, true);
   var creating = !fm.id;
-  startSaveTimer(creating ? 'Creating folder' : 'Saving folder');
+  startSaveTimer(creating ? 'Criando pasta' : 'Salvando pasta');
   /* The home screen is restarted once, by Home Screen Manager, after the last step that changes
    * something: the folder itself, then a new picture, then a new background. */
   var hasPic = !!(fmPendingUsb || fmPendingFile);
@@ -2928,33 +2928,33 @@ function saveFolder(btn) {
   x.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
   x.timeout = 30000;
   var afterSave = function (j) {
-    if (!j.ok) { stopSaveTimer(); busy(btn, false); fmMsg('Couldn\'t save the folder: ' + esc(j.error)); return; }
+    if (!j.ok) { stopSaveTimer(); busy(btn, false); fmMsg('Não foi possível salvar a pasta: ' + esc(j.error)); return; }
     var nothing = j.changed === false && !hasPic && !hasBg;
     var done = function (extra) {
       stopSaveTimer();
       busy(btn, false);
       closeFolder();
       loadFolders(function () { loadList(); });
-      var what = (creating ? 'Folder created. ' : 'Folder saved. ') + (j.note ? esc(j.note) + ' ' : '');
+      var what = (creating ? 'Pasta criada. ' : 'Pasta salva. ') + (j.note ? esc(j.note) + ' ' : '');
       if (extra) { /* a later step failed, so the home screen was not restarted */
-        notice('info', what + extra + 'Refresh the home screen, or open and close any game or app, to see it.', REFRESH_ACT);
+        notice('info', what + extra + 'Atualize a tela inicial, ou abra e feche qualquer jogo ou aplicativo, para ver.', REFRESH_ACT);
       } else if (nothing) {
-        notice('info', 'Nothing was changed.');
+        notice('info', 'Nada foi alterado.');
       } else {
-        if (creating) notice('info', 'Your folder has been successfully created.\nPlease check the PS5 home screen to see the result.' + (j.note ? ' ' + esc(j.note) : ''));
+        if (creating) notice('info', 'Sua pasta foi criada com sucesso.\nConfira a tela inicial do PS5 para ver o resultado.' + (j.note ? ' ' + esc(j.note) : ''));
         else if (state && state.settings && state.settings.hold_refresh) notice('info', what + RT(1));
-        else notice('info', 'Your folder has been successfully edited.\nPlease check the PS5 home screen to see the result.');
+        else notice('info', 'Sua pasta foi editada com sucesso.\nConfira a tela inicial do PS5 para ver o resultado.');
       }
     };
     var bgStep = function (extra) {
       var after = function (r) { done(extra + (r.ok ? '' : esc(r.error) + ' ')); };
-      if (hasBg) saveStep = 'Making the background';
+      if (hasBg) saveStep = 'Criando o plano de fundo';
       if (fm.bgUsb) post('/api/folders/bg?id=' + j.id + '&refresh=1&usb=' + encodeURIComponent(fm.bgUsb), null, after);
       else if (fm.bgFile) post('/api/folders/bg?id=' + j.id + '&refresh=1', fm.bgFile, after);
       else if (fm.bgReset) post('/api/folders/bg?id=' + j.id + '&refresh=1&reset=1', null, after);
       else done(extra);
     };
-    if (hasPic) saveStep = 'Adding the picture';
+    if (hasPic) saveStep = 'Adicionando a imagem';
     if (fmPendingUsb) post('/api/folders/icon?id=' + j.id + (hasBg ? '&later=1' : '&refresh=1') + '&usb=' + encodeURIComponent(fmPendingUsb), null,
       function (r) { bgStep(r.ok ? '' : esc(r.error) + ' '); });
     else if (fmPendingFile) uploadPicture(j.id, fmPendingFile, function (r) { bgStep(r.ok ? '' : esc(r.error) + ' '); }, !hasBg, hasBg);
@@ -2968,8 +2968,8 @@ function saveFolder(btn) {
   x.onerror = x.ontimeout = function () {
     stopSaveTimer();
     busy(btn, false);
-    fmMsg('Home Screen Manager stopped responding while saving. Start it again from Payload Manager, then open ' +
-      '<b>Troubleshooting &amp; More &gt; Diagnostics</b> and send the log at the bottom.');
+    fmMsg('O Home Screen Manager parou de responder durante o salvamento. Inicie-o de novo pelo Payload Manager, depois abra ' +
+      '<b>Solução de problemas e mais &gt; Diagnóstico</b> e envie o registro que aparece no fim.');
   };
   x.send(body);
 }
@@ -2997,8 +2997,8 @@ function editTile(id) {
     nm.value = te.name;
     nm.disabled = !te.can_rename;
     document.getElementById('teOrig').textContent = te.can_rename
-      ? (te.renamed ? 'Original name: ' + te.orig_name : '')
-      : 'This tile\'s name isn\'t stored where Home Screen Manager can change it.';
+      ? (te.renamed ? 'Nome original: ' + te.orig_name : '')
+      : 'O nome deste ícone não fica guardado onde o Home Screen Manager consegue alterá-lo.';
     document.getElementById('teOrigName').style.display = te.renamed ? '' : 'none';
     document.getElementById('tePicField').style.display = te.can_icon ? '' : 'none';
     teMsg('');
@@ -3031,25 +3031,25 @@ function renderTeMove() {
     var tf = te._folders, tn = [], tb = '';
     for (var i = 0; i < tf.length; i++) {
       tn.push('<b>' + esc(folderName(tf[i])) + '</b>');
-      tb += '<button class="ghost" onclick="teTakeOut(this,\'' + tf[i] + '\')">Take out of ' +
-        (tf.length > 1 ? esc(folderName(tf[i])) : 'folder') + '</button>';
+      tb += '<button class="ghost" onclick="teTakeOut(this,\'' + tf[i] + '\')">Tirar de ' +
+        (tf.length > 1 ? esc(folderName(tf[i])) : 'pasta') + '</button>';
     }
-    box.innerHTML = '<div class="hint">This app is inside ' + (tf.length > 1 ? 'the folders ' : 'the folder ') + tn.join(', ') +
-      '. Take it out ' + (tf.length > 1 ? 'of all of them ' : '') + 'to put it back on its own tab, then you can move it.</div>' + tb;
+    box.innerHTML = '<div class="hint">Este aplicativo está ' + (tf.length > 1 ? 'nas pastas ' : 'na pasta ') + tn.join(', ') +
+      '. Tire-o ' + (tf.length > 1 ? 'de todas ' : '') + 'para devolvê-lo à própria aba; depois você poderá movê-lo.</div>' + tb;
     return;
   }
   if (te._locked) {
-    box.innerHTML = '<div class="hint">The PS5 controls where this tile sits, so Home Screen Manager can\'t move or reorder it. ' +
-      'You can still hide it.</div>';
+    box.innerHTML = '<div class="hint">O PS5 controla a posição deste ícone, então o Home Screen Manager não consegue movê-lo nem reordená-lo. ' +
+      'Você ainda pode ocultá-lo.</div>';
     return;
   }
-  var on = te._tab === 'games' ? 'On the <b>Games</b> tab.' : te._tab === 'media' ? 'On the <b>Media</b> tab.' : 'Not on a tab yet.';
-  var h = '<div class="hint">' + on + ' The change shows after you open and close any game, or restart.</div><div class="inline">';
-  if (te._tab === 'games') h += '<button class="ghost" onclick="teMove(\'media\',this)">Move to Media Tab</button>';
-  else if (te._tab === 'media') h += '<button class="ghost" onclick="teMove(\'games\',this)">Move to Games Tab</button>';
-  else h += '<button class="ghost" onclick="teMove(\'games\',this)">Move to Games Tab</button>' +
-            '<button class="ghost" onclick="teMove(\'media\',this)">Move to Media Tab</button>';
-  if (tabMoved[te.id]) h += '<button class="ghost small" onclick="teMove(\'reset\',this)">Back to original tab</button>';
+  var on = te._tab === 'games' ? 'Na aba <b>Jogos</b>.' : te._tab === 'media' ? 'Na aba <b>Mídia</b>.' : 'Ainda fora de uma aba.';
+  var h = '<div class="hint">' + on + ' A mudança aparece depois que você abre e fecha qualquer jogo, ou reinicia.</div><div class="inline">';
+  if (te._tab === 'games') h += '<button class="ghost" onclick="teMove(\'media\',this)">Mover para a aba Mídia</button>';
+  else if (te._tab === 'media') h += '<button class="ghost" onclick="teMove(\'games\',this)">Mover para a aba Jogos</button>';
+  else h += '<button class="ghost" onclick="teMove(\'games\',this)">Mover para a aba Jogos</button>' +
+            '<button class="ghost" onclick="teMove(\'media\',this)">Mover para a aba Mídia</button>';
+  if (tabMoved[te.id]) h += '<button class="ghost small" onclick="teMove(\'reset\',this)">Voltar à aba original</button>';
   box.innerHTML = h + '</div>';
 }
 
@@ -3090,18 +3090,18 @@ function renderTe() {
   else if (te.file && window.URL && URL.createObjectURL) img.src = URL.createObjectURL(te.file);
   else if (te.reset) img.removeAttribute('src');
   else img.src = iconUrl(te.id);
-  document.getElementById('teIconHint').textContent = te.usb || te.file ? 'This picture is used when you save.'
-    : te.reset ? 'The original picture comes back when you save.'
-    : te.custom_icon ? 'Using your own picture.' : 'The game\'s own picture.';
+  document.getElementById('teIconHint').textContent = te.usb || te.file ? 'Esta imagem será usada quando você salvar.'
+    : te.reset ? 'A imagem original volta quando você salvar.'
+    : te.custom_icon ? 'Usando a sua própria imagem.' : 'A imagem do próprio jogo.';
   document.getElementById('teOrigPic').style.display = te.custom_icon || te.usb || te.file ? '' : 'none';
   var bg = document.getElementById('teBg');
   if (te.bgUsb) bg.src = '/api/usb_thumb?path=' + encodeURIComponent(te.bgUsb);
   else if (te.bgFile && window.URL && URL.createObjectURL) bg.src = URL.createObjectURL(te.bgFile);
   else if (te.custom_bg && !te.bgReset) bg.src = '/api/custom_bg?id=' + te.id + '&v=' + Date.now();
   else bg.removeAttribute('src');
-  document.getElementById('teBgHint').textContent = te.bgUsb || te.bgFile ? 'This background is used when you save.'
-    : te.bgReset ? 'The original background comes back when you save.'
-    : te.custom_bg ? 'Using your background.' : 'The original background.';
+  document.getElementById('teBgHint').textContent = te.bgUsb || te.bgFile ? 'Este plano de fundo será usado quando você salvar.'
+    : te.bgReset ? 'O plano de fundo original volta quando você salvar.'
+    : te.custom_bg ? 'Usando o seu plano de fundo.' : 'O plano de fundo original.';
   document.getElementById('teOrigBg').style.display = te.custom_bg || te.bgUsb || te.bgFile ? '' : 'none';
 }
 
@@ -3164,7 +3164,7 @@ function saveTile(btn) {
       x.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
       x.timeout = 30000;
       x.onload = function () { var j; try { j = JSON.parse(x.responseText); } catch (e) { j = { ok: false, error: 'HTTP ' + x.status }; } next(j); };
-      x.onerror = x.ontimeout = function () { next({ ok: false, error: 'Home Screen Manager is not responding.' }); };
+      x.onerror = x.ontimeout = function () { next({ ok: false, error: 'O Home Screen Manager não está respondendo.' }); };
       x.send('name=' + encodeURIComponent(name));
     });
   var clear = document.getElementById('teClear').checked ? '&clear=1' : '';
@@ -3174,17 +3174,17 @@ function saveTile(btn) {
     x.open('POST', '/api/custom/icon?id=' + te.id + clear, true);
     x.timeout = 120000;
     x.onload = function () { var j; try { j = JSON.parse(x.responseText); } catch (e) { j = { ok: false, error: 'HTTP ' + x.status }; } next(j); };
-    x.onerror = x.ontimeout = function () { next({ ok: false, error: 'The picture didn\'t reach Home Screen Manager.' }); };
+    x.onerror = x.ontimeout = function () { next({ ok: false, error: 'A imagem não chegou ao Home Screen Manager.' }); };
     x.send(te.file);
   });
   else if (te.reset) steps.push(function (next) { req('POST', '/api/custom/icon?id=' + te.id + '&reset=1', next); });
-  var bgNote = function () { teMsg('<span class="spin"></span>&nbsp; Making the background. This can take up to 10 seconds…', true); };
+  var bgNote = function () { teMsg('<span class="spin"></span>&nbsp; Criando o plano de fundo. Isso pode levar até 10 segundos…', true); };
   if (te.bgUsb) steps.push(function (next) { bgNote(); post('/api/custom/bg?id=' + te.id + '&small=' + el('teBgSmall').value + '&usb=' + encodeURIComponent(te.bgUsb), null, next); });
   else if (te.bgFile) steps.push(function (next) { bgNote(); post('/api/custom/bg?id=' + te.id + '&small=' + el('teBgSmall').value, te.bgFile, next); });
   else if (te.bgReset) steps.push(function (next) { post('/api/custom/bg?id=' + te.id + '&reset=1', null, next); });
   if (!steps.length) { closeTile(); return; }
   busy(btn, true);
-  teMsg('<span class="spin"></span>&nbsp; Saving…', true);
+  teMsg('<span class="spin"></span>&nbsp; Salvando…', true);
   var id = te.id, i = 0;
   var run = function () {
     if (i >= steps.length) {
@@ -3193,7 +3193,7 @@ function saveTile(btn) {
       delete iconOk[id]; delete iconBad[id];
       closeTile();
       loadList(function () {
-        notice('info', 'Saved. Refresh the home screen to see the changes.', REFRESH_ACT);
+        notice('info', 'Salvo. Atualize a tela inicial para ver as alterações.', REFRESH_ACT);
       });
       return;
     }
@@ -3206,12 +3206,12 @@ function saveTile(btn) {
 }
 
 function deleteFolder(btn) {
-  confirmTwice(btn, 'Press again to delete', function () {
+  confirmTwice(btn, 'Toque de novo para excluir', function () {
     req('POST', '/api/folders/delete?id=' + fm.id, function (j) {
       if (!j.ok) { fmMsg(esc(j.error)); return; }
       closeFolder();
       loadFolders(function () { loadList(); });
-      notice('info', 'Your folder has been successfully deleted.\nPlease check the PS5 home screen to see the result.');
+      notice('info', 'Sua pasta foi excluída com sucesso.\nConfira a tela inicial do PS5 para ver o resultado.');
     });
   });
 }
@@ -3253,7 +3253,7 @@ setTimeout(loadUpd, 3000);
 var rdTiles = [], rdPresets = [];
 function rdLoad() {
   req('GET', '/api/redirect', function (j) {
-    if (!j.ok) { el('rdList').textContent = j.error || 'Could not read the tiles.'; return; }
+    if (!j.ok) { el('rdList').textContent = j.error || 'Não foi possível ler os ícones.'; return; }
     rdTiles = j.tiles; rdPresets = j.presets || []; rdDraw();
   });
 }
@@ -3280,19 +3280,19 @@ function rdDraw() {
   var h = '', inst = rdInstalled();
   rdTiles.forEach(function (t, i) {
     h += '<div class="row"><div class="txt"><b>' + esc(t.name) + '</b><div class="hint">';
-    if (!t.available) h += 'This console has no launch link for this tile, so it can\'t be changed.</div></div></div>';
+    if (!t.available) h += 'Este console não tem link de abertura para este ícone, então ele não pode ser alterado.</div></div></div>';
     else {
       var at = rdAppTile(t), nm = at ? at.name : rdName(t);
-      h += (at ? 'Opens <b>' + esc(at.name) + '</b>.' : nm === 'normal' ? 'Opens as <b>' + esc(t.name) + '</b>.' : nm ? 'Opens as <b>' + esc(nm) + '</b>.' : 'Opens the website <b>' + esc(t.url) + '</b>.') + '</div>';
-      h += '<select id="rdSel' + i + '" onchange="rdPick(' + i + ')"><option value="">Choose a link…</option>';
+      h += (at ? 'Abre <b>' + esc(at.name) + '</b>.' : nm === 'normal' ? 'Abre como <b>' + esc(t.name) + '</b>.' : nm ? 'Abre como <b>' + esc(nm) + '</b>.' : 'Abre o site <b>' + esc(t.url) + '</b>.') + '</div>';
+      h += '<select id="rdSel' + i + '" onchange="rdPick(' + i + ')"><option value="">Escolha um link…</option>';
       rdPresets.forEach(function (p, k) { h += '<option value="' + k + '"' + (!at && nm === p.name ? ' selected' : '') + '>' + esc(p.name) + '</option>'; });
-      h += '<option value="app"' + (at ? ' selected' : '') + '>Open any App or Game Installed on Your Console</option>';
-      h += '<option value="web"' + (nm === null ? ' selected' : '') + '>Open Website</option></select> ' +
-        '<select id="rdApp' + i + '" style="max-width:100%;' + (at ? '' : 'display:none') + '"><option value="">Choose an app or game…</option>' +
+      h += '<option value="app"' + (at ? ' selected' : '') + '>Abrir qualquer aplicativo ou jogo instalado no console</option>';
+      h += '<option value="web"' + (nm === null ? ' selected' : '') + '>Abrir site</option></select> ' +
+        '<select id="rdApp' + i + '" style="max-width:100%;' + (at ? '' : 'display:none') + '"><option value="">Escolha um aplicativo ou jogo…</option>' +
         inst.map(function (g) { return '<option value="' + esc(g.id) + '"' + (at && at.id === g.id ? ' selected' : '') + '>' + esc(g.name) + '</option>'; }).join('') + '</select> ' +
-        '<input type="text" id="rdUrl' + i + '" placeholder="https://example.com" style="width:100%;max-width:420px;' + (nm === null ? '' : 'display:none') + '" value="' + esc(nm === null ? t.url : '') + '">' +
-        '<div class="actions"><button onclick="rdSet(' + i + ',this)">Use this link</button>' +
-        (t.custom ? '<button class="ghost" onclick="rdUndo(' + i + ',this)">Use the original</button>' : '') + '</div></div></div>';
+        '<input type="text" id="rdUrl' + i + '" placeholder="https://exemplo.com" style="width:100%;max-width:420px;' + (nm === null ? '' : 'display:none') + '" value="' + esc(nm === null ? t.url : '') + '">' +
+        '<div class="actions"><button onclick="rdSet(' + i + ',this)">Usar este link</button>' +
+        (t.custom ? '<button class="ghost" onclick="rdUndo(' + i + ',this)">Usar o original</button>' : '') + '</div></div></div>';
     }
   });
   el('rdList').innerHTML = h;
@@ -3305,7 +3305,7 @@ function rdPick(i) { /* the address box is only there for "Open Website" */
 }
 function rdDone(j, ok, btn) {
   if (btn) btn.disabled = false;
-  if (!j.ok) { toast(j.error || 'That did not work.', 6000, 'err'); return; }
+  if (!j.ok) { toast(j.error || 'Isso não funcionou.', 6000, 'err'); return; }
   rdTiles = j.tiles; rdDraw();
   toast(ok, 5000);
 }
@@ -3314,15 +3314,15 @@ function rdSet(i, btn) {
   if (v === 'web') url = el('rdUrl' + i).value.trim();
   else if (v === 'app') { var gid = el('rdApp' + i).value; if (gid) url = 'psgm:play?id=' + gid; }
   else if (v !== '') url = rdPresets[+v].url;
-  if (!url) { toast(v === 'web' ? 'Type the web address first.' : v === 'app' ? 'Choose the app or game first.' : 'Choose a link first.', 4000, 'err'); return; }
+  if (!url) { toast(v === 'web' ? 'Digite primeiro o endereço da web.' : v === 'app' ? 'Escolha primeiro o aplicativo ou jogo.' : 'Escolha primeiro um link.', 4000, 'err'); return; }
   btn.disabled = true;
   req('POST', '/api/redirect/set?id=' + encodeURIComponent(rdTiles[i].id) + '&url=' + encodeURIComponent(url),
-    function (j) { rdDone(j, 'Saved. The home screen refreshes now.', btn); });
+    function (j) { rdDone(j, 'Salvo. A tela inicial está sendo atualizada agora.', btn); });
 }
 function rdUndo(i, btn) {
   btn.disabled = true;
   req('POST', '/api/redirect/reset?id=' + encodeURIComponent(rdTiles[i].id),
-    function (j) { rdDone(j, 'The original link is back. The home screen refreshes now.', btn); });
+    function (j) { rdDone(j, 'O link original voltou. A tela inicial está sendo atualizada agora.', btn); });
 }
 /* ----- profile picture (one picture) and profile pictures list (several) ----- */
 var AVI = {};
@@ -3330,11 +3330,11 @@ function AvUI(p, multi) {
   var I = { profiles: [], sel: '', file: null, usb: null }, E = function (x) { return el(p + x); }, me = 'AVI.' + p;
   I.load = function () {
     req('GET', '/api/avatar', function (j) {
-      if (!j.ok) { E('State').textContent = j.error || 'Could not read the profile folders.'; return; }
+      if (!j.ok) { E('State').textContent = j.error || 'Não foi possível ler as pastas de perfil.'; return; }
       I.profiles = j.profiles || [];
       E('Body').style.display = j.available && I.profiles.length ? '' : 'none';
-      E('State').textContent = !j.available ? 'This console has no profile picture folder, so there is nothing to change here.'
-        : (I.profiles.length ? '' : 'No user profile was found on this console.');
+      E('State').textContent = !j.available ? 'Este console não tem pasta de fotos de perfil, então não há nada para alterar aqui.'
+        : (I.profiles.length ? '' : 'Nenhum perfil de usuário foi encontrado neste console.');
       var ok = false;
       for (var i = 0; i < I.profiles.length; i++) if (I.profiles[i].id === I.sel) ok = true;
       if (!ok) I.sel = I.profiles.length === 1 ? I.profiles[0].id : '';
@@ -3352,7 +3352,7 @@ function AvUI(p, multi) {
       var q = I.profiles[i], sel = q.id === I.sel;
       h += '<button class="pickc' + (sel ? ' sel' : '') + '" onclick="' + me + '.select(' + i + ')"><span class="chk">&#10003;</span><span class="pin"><span class="icon">' +
         (q.has_picture ? '<img alt="" style="border-radius:50%" src="/api/avatar/picture?id=' + encodeURIComponent(q.id) + '&t=' + t + '">' : '<span class="avph">' + esc((q.name || String(i + 1)).charAt(0).toUpperCase()) + '</span>') +
-        '</span><span class="pn" title="' + (q.name ? esc(q.name) : 'User ' + (i + 1)) + '">' + (q.name ? esc(q.name) : 'User ' + (i + 1)) + '</span>' + (q.custom ? '<span class="other">changed</span>' : '') + '</span></button>';
+        '</span><span class="pn" title="' + (q.name ? esc(q.name) : 'Usuário ' + (i + 1)) + '">' + (q.name ? esc(q.name) : 'Usuário ' + (i + 1)) + '</span>' + (q.custom ? '<span class="other">alterada</span>' : '') + '</span></button>';
     }
     E('Users').innerHTML = h;
     var cur = I.cur();
@@ -3366,10 +3366,10 @@ function AvUI(p, multi) {
     else if (I.usb) src = '/api/usb_thumb?path=' + encodeURIComponent(I.usb);
     if (src) {
       var dis = I.sel ? '' : ' disabled';
-      h = '<div class="hint">Your new profile picture</div><div class="avrow"><img alt="" src="' + src + '" style="width:128px;height:128px;border-radius:50%;object-fit:cover;display:block">' +
-        '<div class="actions">' + (multi ? '<button class="ghost" onclick="' + me + '.add(this)"' + dis + '>Add to the list</button>'
-          : '<button onclick="' + me + '.save(this)"' + dis + '>Use this picture</button>') + '</div></div>' +
-        (I.sel ? '' : '<div class="hint">Choose whose picture it is, above.</div>');
+      h = '<div class="hint">Sua nova foto de perfil</div><div class="avrow"><img alt="" src="' + src + '" style="width:128px;height:128px;border-radius:50%;object-fit:cover;display:block">' +
+        '<div class="actions">' + (multi ? '<button class="ghost" onclick="' + me + '.add(this)"' + dis + '>Adicionar à lista</button>'
+          : '<button onclick="' + me + '.save(this)"' + dis + '>Usar esta foto</button>') + '</div></div>' +
+        (I.sel ? '' : '<div class="hint">Escolha acima de quem é a foto.</div>');
     }
     E('Chosen').innerHTML = h;
   };
@@ -3381,31 +3381,31 @@ function AvUI(p, multi) {
       if (!r) return;
       I.file = r === 'asis' ? f : r; I.usb = null;
       I.drawChosen();
-      if (multi && I.sel) { E('Msg').textContent = 'Adding to the list…'; I.add(null); } /* a cropped picture goes straight into the list */
+      if (multi && I.sel) { E('Msg').textContent = 'Adicionando à lista…'; I.add(null); } /* a cropped picture goes straight into the list */
     });
   };
   I.drawPool = function (cur) {
     var box = E('Pool');
     if (!cur) { box.innerHTML = ''; return; }
-    var h = '<div class="hint">Pictures in the list for this user' + (cur.pool.length ? ' (' + cur.pool.length + '). &times; takes one out:' : ': none yet.') + '</div><div class="avpool">', t = Date.now();
+    var h = '<div class="hint">Fotos na lista deste usuário' + (cur.pool.length ? ' (' + cur.pool.length + '). O &times; remove uma:' : ': nenhuma ainda.') + '</div><div class="avpool">', t = Date.now();
     for (var i = 0; i < cur.pool.length; i++) {
       var n = cur.pool[i];
       h += '<span class="avp"><img alt="" src="/api/avatar/pool_pic?id=' + encodeURIComponent(cur.id) + '&n=' + n + '&t=' + t + '">' +
-        '<button class="ghost avx" onclick="' + me + '.poolRemove(' + n + ')" title="Take out of the list">&times;</button></span>';
+        '<button class="ghost avx" onclick="' + me + '.poolRemove(' + n + ')" title="Remover da lista">&times;</button></span>';
     }
     h += '</div>';
     if (cur.pool.length) {
-      if (cur.auto && cur.pool.length >= 2) h += '<div class="hint"><b>This list is in use.</b> A random picture of it is used when Home Screen Manager starts and when a game starts. The console shows the new one when the home screen comes back (the PlayStation button in the game, or closing it).</div>' +
-        '<div class="actions"><button class="ghost" onclick="' + me + '.undo(this)">Stop using this list and use the original picture</button></div>';
-      else h += '<div class="actions"><button onclick="' + me + '.setAuto(1,this)"' + (cur.pool.length < 2 ? ' disabled' : '') + '>Use this playlist</button></div>' +
-        (cur.pool.length < 2 ? '<div class="hint">Add at least two pictures to use the list.</div>' : '');
+      if (cur.auto && cur.pool.length >= 2) h += '<div class="hint"><b>Esta lista está em uso.</b> Uma foto aleatória dela é usada quando o Home Screen Manager inicia e quando um jogo inicia. O console mostra a nova foto quando a tela inicial volta (botão PlayStation no jogo, ou ao fechá-lo).</div>' +
+        '<div class="actions"><button class="ghost" onclick="' + me + '.undo(this)">Parar de usar esta lista e usar a foto original</button></div>';
+      else h += '<div class="actions"><button onclick="' + me + '.setAuto(1,this)"' + (cur.pool.length < 2 ? ' disabled' : '') + '>Usar esta lista</button></div>' +
+        (cur.pool.length < 2 ? '<div class="hint">Adicione pelo menos duas fotos para usar a lista.</div>' : '');
     }
     box.innerHTML = h;
   };
   function fail(j, btn) {
     if (btn) busy(btn, false);
-    E('Msg').textContent = j.error || 'It did not work.';
-    toast(j.error || 'It did not work.', 8000, 'err');
+    E('Msg').textContent = j.error || 'Não funcionou.';
+    toast(j.error || 'Não funcionou.', 8000, 'err');
   }
   I.add = function (btn) {
     if (!I.sel || !(I.file || I.usb)) return;
@@ -3415,14 +3415,14 @@ function AvUI(p, multi) {
       if (!j.ok) { fail(j, btn); I.drawChosen(); return; }
       busy(btn, false);
       I.file = null; I.usb = null;
-      E('Msg').textContent = 'Added to the list.';
+      E('Msg').textContent = 'Adicionada à lista.';
       I.load();
     });
   };
   I.poolRemove = function (n) {
     if (!I.sel) return;
     post('/api/avatar/pool_remove?id=' + encodeURIComponent(I.sel) + '&n=' + n, null, function (j) {
-      if (!j.ok) { E('Msg').textContent = j.error || 'It did not work.'; return; }
+      if (!j.ok) { E('Msg').textContent = j.error || 'Não funcionou.'; return; }
       I.load();
     });
   };
@@ -3432,7 +3432,7 @@ function AvUI(p, multi) {
     post('/api/avatar/auto?id=' + encodeURIComponent(I.sel) + '&on=' + on, null, function (j) {
       busy(btn, false);
       if (!j.ok) { fail(j); return; }
-      E('Msg').textContent = on ? 'The list is in use. A random picture is set; the home screen refreshes now.' : 'The list is not used any more. The current picture stays.';
+      E('Msg').textContent = on ? 'A lista está em uso. Uma foto aleatória foi definida; a tela inicial está sendo atualizada agora.' : 'A lista não está mais em uso. A foto atual continua.';
       I.load();
     });
   };
@@ -3444,8 +3444,8 @@ function AvUI(p, multi) {
       if (!j.ok) { fail(j, btn); I.drawChosen(); return; }
       busy(btn, false);
       I.file = null; I.usb = null;
-      E('Msg').textContent = 'Saved. The home screen refreshes now.';
-      toast('Your profile picture is in place. ' + RT(), 8000);
+      E('Msg').textContent = 'Salvo. A tela inicial está sendo atualizada agora.';
+      toast('Sua foto de perfil está no lugar. ' + RT(), 8000);
       I.load();
     });
   };
@@ -3455,7 +3455,7 @@ function AvUI(p, multi) {
     post('/api/avatar/reset?id=' + encodeURIComponent(I.sel), null, function (j) {
       busy(btn, false);
       if (!j.ok) { fail(j); return; }
-      E('Msg').textContent = 'The console\'s own picture is back. The home screen refreshes now.';
+      E('Msg').textContent = 'A foto original do console voltou. A tela inicial está sendo atualizada agora.';
       I.load();
     });
   };
@@ -3490,15 +3490,15 @@ function ftDraw() {
   var f = ftInfo, h = '', i;
   if (!f) return;
   el('ftBody').style.display = f.available ? '' : 'none';
-  el('ftState').innerHTML = !f.available ? 'This console has no system font folder, so there is nothing to change here.'
-    : f.current ? '<b>The system font is now:</b> ' + esc(ftName(f.current)) : 'The console\'s own font is in use.';
+  el('ftState').innerHTML = !f.available ? 'Este console não tem pasta de fontes do sistema, então não há nada para alterar aqui.'
+    : f.current ? '<b>A fonte do sistema agora é:</b> ' + esc(ftName(f.current)) : 'A fonte original do console está em uso.';
   if (f.available && f.auto_restored) el('ftState').innerHTML += '<div class="hint" style="color:var(--bad,#e55)"><b>' + esc(f.auto_restored) + '</b></div>';
   el('ftReset').style.display = f.current ? '' : 'none';
   var rows = function (list, own) {
     var o = '';
     for (var k = 0; k < list.length; k++) {
       var x = list[k], sel = ftSel ? x.id === ftSel : x.id === f.current; /* the font in use is highlighted until another one is picked */
-      var inuse = x.id === f.current ? ' <span class="hint" style="margin-left:10px;font-size:14px;white-space:nowrap"><b>Currently in use</b></span>' : '';
+      var inuse = x.id === f.current ? ' <span class="hint" style="margin-left:10px;font-size:14px;white-space:nowrap"><b>Em uso no momento</b></span>' : '';
       o += '<div class="row" style="align-items:center"><button class="pickc' + (sel ? ' sel' : '') + '" style="flex:1;text-align:left" onclick="ftChoose(\'' + esc(x.id).replace(/'/g, '') + '\')">' +
         '<span class="chk">&#10003;</span> <span style="font-family:\'' + ftFace(x.id) + '\',sans-serif;font-size:22px">' + esc(x.name) + ' &mdash; PlayStation 5 Home Screen Manager</span>' + inuse +
         '</button>' +
@@ -3507,15 +3507,15 @@ function ftDraw() {
     return o;
   };
   var pick = (f.builtin || []).concat(f.console || []).sort(function (a, b) { return a.name.toLowerCase() < b.name.toLowerCase() ? -1 : a.name.toLowerCase() > b.name.toLowerCase() ? 1 : 0; }); /* A to Z */
-  h += '<div class="hint"><b>Fonts to choose from:</b></div>' + rows(pick, false);
-  el('ftCustom').innerHTML = (f.custom || []).length ? '<div class="hint">(&times; removes one from the list, it does not change the system font)</div>' + rows(f.custom, true) : '';
+  h += '<div class="hint"><b>Fontes para escolher:</b></div>' + rows(pick, false);
+  el('ftCustom').innerHTML = (f.custom || []).length ? '<div class="hint">(o &times; remove uma da lista, mas não altera a fonte do sistema)</div>' + rows(f.custom, true) : '';
   el('ftList').innerHTML = h;
   el('ftGo').disabled = !ftSel;
 }
 function ftChoose(id) { ftSel = id; setMsg('ftMsg', ''); ftDraw(); }
 function ftDone(j, ok, btn) {
   busy(btn, false);
-  if (!j.ok) { setMsg('ftMsg', esc(j.error || 'That did not work.')); toast(j.error || 'That did not work.', 7000, 'err'); ftLoad(); return; }
+  if (!j.ok) { setMsg('ftMsg', esc(j.error || 'Isso não funcionou.')); toast(j.error || 'Isso não funcionou.', 7000, 'err'); ftLoad(); return; }
   setMsg('ftMsg', ok, true);
   toast(ok, 6000);
   ftLoad();
@@ -3523,20 +3523,20 @@ function ftDone(j, ok, btn) {
 function ftUse(btn) {
   if (!ftSel) return;
   busy(btn, true);
-  setMsg('ftMsg', '<span class="spin"></span>&nbsp; Changing the font. Please wait…');
-  post('/api/fonts/apply?id=' + encodeURIComponent(ftSel), null, function (j) { ftDone(j, 'Done. The home screen refreshes now to show the new font.', btn); });
+  setMsg('ftMsg', '<span class="spin"></span>&nbsp; Trocando a fonte. Aguarde…');
+  post('/api/fonts/apply?id=' + encodeURIComponent(ftSel), null, function (j) { ftDone(j, 'Pronto. A tela inicial está sendo atualizada agora para mostrar a nova fonte.', btn); });
 }
 function ftOriginal(btn) {
   busy(btn, true);
-  setMsg('ftMsg', '<span class="spin"></span>&nbsp; Putting the console\'s own fonts back. Please wait…');
-  post('/api/fonts/restore', null, function (j) { ftSel = ''; ftDone(j, 'Done. The console\'s own fonts are back. The home screen refreshes now.', btn); });
+  setMsg('ftMsg', '<span class="spin"></span>&nbsp; Restaurando as fontes originais do console. Aguarde…');
+  post('/api/fonts/restore', null, function (j) { ftSel = ''; ftDone(j, 'Pronto. As fontes originais do console voltaram. A tela inicial está sendo atualizada agora.', btn); });
 }
 function ftAdd(url, name, btn) {
-  setMsg('ftMsg', '<span class="spin"></span>&nbsp; Checking the font…');
+  setMsg('ftMsg', '<span class="spin"></span>&nbsp; Verificando a fonte…');
   post(url, name.file || null, function (j) {
     if (btn) busy(btn, false);
-    if (!j.ok) { setMsg('ftMsg', esc(j.error || 'That did not work.')); toast(j.error || 'That did not work.', 7000, 'err'); return; }
-    setMsg('ftMsg', 'Added to your fonts. Choose it in the list, then press Use this font.', true);
+    if (!j.ok) { setMsg('ftMsg', esc(j.error || 'Isso não funcionou.')); toast(j.error || 'Isso não funcionou.', 7000, 'err'); return; }
+    setMsg('ftMsg', 'Adicionada às suas fontes. Escolha-a na lista e toque em Usar esta fonte.', true);
     ftSel = 'custom:' + name.name;
     ftLoad();
   });
@@ -3544,21 +3544,21 @@ function ftAdd(url, name, btn) {
 function ftPickFile() {
   var f = el('ftFile').files[0];
   if (!f) return;
-  if (f.size > 6 * 1048576) { setMsg('ftMsg', 'That file is bigger than 6 MB.'); el('ftFile').value = ''; return; }
+  if (f.size > 6 * 1048576) { setMsg('ftMsg', 'Esse arquivo é maior que 6 MB.'); el('ftFile').value = ''; return; }
   ftAdd('/api/fonts/add?name=' + encodeURIComponent(f.name), { file: f, name: f.name }, null);
   el('ftFile').value = '';
 }
 var ftUsbFonts = [];
 function ftUsbLoad(btn) {
   busy(btn, true);
-  el('ftUsbHint').innerHTML = '<span class="spin"></span>&nbsp; Looking for fonts on USB drives…';
+  el('ftUsbHint').innerHTML = '<span class="spin"></span>&nbsp; Procurando fontes nos USBs…';
   req('GET', '/api/fonts/usb', function (j) {
     busy(btn, false);
     if (!j.ok) { el('ftUsbHint').textContent = ''; toast(j.error, 5000); return; }
     var fonts = j.fonts, h = '', i;
     ftUsbFonts = fonts;
-    el('ftUsbHint').textContent = fonts.length ? fonts.length + ' font' + (fonts.length === 1 ? '' : 's') + ' found. Pick one to add it to your fonts:'
-      : 'No fonts found. Copy .ttf or .otf files (up to 6 MB each) to a USB drive (any folder), plug it in and try again.';
+    el('ftUsbHint').textContent = fonts.length ? fonts.length + (fonts.length === 1 ? ' fonte encontrada' : ' fontes encontradas') + '. Escolha uma para adicioná-la às suas fontes:'
+      : 'Nenhuma fonte encontrada. Copie arquivos .ttf ou .otf (até 6 MB cada) para um USB (em qualquer pasta), conecte-o e tente de novo.';
     for (i = 0; i < fonts.length; i++)
       h += '<button class="ghost small" style="display:block;margin:4px 0;text-align:left" onclick="ftUsbPick(' + i + ',this)">' + esc(fonts[i].name) +
         ' <span class="hint" style="display:inline">' + Math.round(fonts[i].size / 1024) + ' KB' + (fonts[i].folder ? ' &middot; ' + esc(shortFolder(fonts[i].folder)) : '') + '</span></button>';
@@ -3574,7 +3574,7 @@ function ftRemove(name, btn) {
   busy(btn, true);
   post('/api/fonts/remove?name=' + encodeURIComponent(name), null, function (j) {
     busy(btn, false);
-    if (!j.ok) { toast(j.error || 'That did not work.', 6000, 'err'); return; }
+    if (!j.ok) { toast(j.error || 'Isso não funcionou.', 6000, 'err'); return; }
     if (ftSel === 'custom:' + name) ftSel = '';
     ftLoad();
   });
@@ -3589,46 +3589,46 @@ function muDraw() {
   var m = muInfo, h = '';
   if (!m) return;
   el('muBody').style.display = m.available ? '' : 'none';
-  if (!m.available) h = 'This console has no home screen music file, so there is nothing to change here.';
+  if (!m.available) h = 'Este console não tem arquivo de música da tela inicial, então não há nada para alterar aqui.';
   else if (m.custom) {
-    h = '<b>Your music is on the home screen:</b> ' + esc(m.name) + '<br>Length ' + muLen(m.seconds) +
-      (m.cut ? ' (cut at ' + Math.round(m.cut_at / 60) + ' minutes, then it loops)' : '') +
-      ' &middot; ' + (m.ref_console ? 'loudness matched to the console\'s music' : 'the console\'s music could not be measured, a standard loudness was used') + ' &middot; volume ' + muDb(m.volume_db);
-    if (m.changed) h += '<br><span style="color:var(--warn)">The music file was changed after Home Screen Manager wrote it (a firmware update, or another tool). "Use the original music" will leave that file as it is and only forget Home Screen Manager\'s saved copy.</span>';
-  } else h = 'The console\'s own music is in use.';
+    h = '<b>Sua música está na tela inicial:</b> ' + esc(m.name) + '<br>Duração ' + muLen(m.seconds) +
+      (m.cut ? ' (cortada em ' + Math.round(m.cut_at / 60) + ' minutos, depois se repete)' : '') +
+      ' &middot; ' + (m.ref_console ? 'volume ajustado ao da música do console' : 'não foi possível medir a música do console, então foi usado um volume padrão') + ' &middot; volume ' + muDb(m.volume_db);
+    if (m.changed) h += '<br><span style="color:var(--warn)">O arquivo de música foi alterado depois que o Home Screen Manager o gravou (uma atualização de firmware ou outra ferramenta). "Usar a música original" deixará esse arquivo como está e só descartará a cópia guardada pelo Home Screen Manager.</span>';
+  } else h = 'A música original do console está em uso.';
   el('muState').innerHTML = h;
   el('muReset').style.display = m.custom ? '' : 'none';
 }
 function muVolDraw() {
   var v = parseInt(el('muVol').value, 10);
-  el('muVolTxt').textContent = (v === 0 ? '0 dB' : muDb(v)) + (v === 0 ? ' (the same loudness as the console\'s music)' : v < 0 ? ' (quieter)' : ' (louder)');
+  el('muVolTxt').textContent = (v === 0 ? '0 dB' : muDb(v)) + (v === 0 ? ' (o mesmo volume da música do console)' : v < 0 ? ' (mais baixo)' : ' (mais alto)');
 }
 function muChoose(src) {
   muSrc = src;
   var h = '<div class="hint"><b>' + esc(src.name) + '</b>' + (src.size ? ' &middot; ' + mb(src.size) : '') + '</div>';
   var url = src.usb ? '/api/usb_audio?path=' + encodeURIComponent(src.usb) : URL.createObjectURL(src.file);
-  h += '<audio controls preload="none" src="' + url + '" style="width:100%;max-width:420px" onerror="muNoPreview()"></audio><div class="hint" id="muPrevHint">Preview (the converted music sounds a little different, and the volume setting is not applied here).</div>';
+  h += '<audio controls preload="none" src="' + url + '" style="width:100%;max-width:420px" onerror="muNoPreview()"></audio><div class="hint" id="muPrevHint">Prévia (a música convertida soa um pouco diferente, e o ajuste de volume não é aplicado aqui).</div>';
   el('muChosen').innerHTML = h;
   el('muGo').disabled = muRunning;
 }
-function muNoPreview() { var e = el('muPrevHint'); if (e) e.textContent = 'This browser can\'t play a preview of that song. You can still convert it.'; }
+function muNoPreview() { var e = el('muPrevHint'); if (e) e.textContent = 'Este navegador não consegue tocar uma prévia dessa música. Você ainda pode convertê-la.'; }
 function muPickFile() {
   var f = el('muFile').files[0];
   if (!f) return;
-  if (f.size > 100 * 1048576) { setMsg('muMsg', 'That file is bigger than 100 MB.'); el('muFile').value = ''; return; }
+  if (f.size > 100 * 1048576) { setMsg('muMsg', 'Esse arquivo é maior que 100 MB.'); el('muFile').value = ''; return; }
   setMsg('muMsg', '');
   muChoose({ file: f, name: f.name, size: f.size });
 }
 function muUsbLoad(btn) {
   busy(btn, true);
-  el('muUsbHint').innerHTML = '<span class="spin"></span>&nbsp; Looking for songs on USB drives…';
+  el('muUsbHint').innerHTML = '<span class="spin"></span>&nbsp; Procurando músicas nos USBs…';
   req('GET', '/api/usb_audio_list', function (j) {
     busy(btn, false);
     if (!j.ok) { el('muUsbHint').textContent = ''; toast(j.error, 5000); return; }
     var songs = j.songs, h = '', i;
     muSongs = songs;
-    el('muUsbHint').textContent = songs.length ? songs.length + ' song' + (songs.length === 1 ? '' : 's') + ' found. Pick one:'
-      : 'No songs found. Copy MP3 or WAV files (up to 100 MB each) to a USB drive (any folder), plug it in and try again.';
+    el('muUsbHint').textContent = songs.length ? songs.length + (songs.length === 1 ? ' música encontrada' : ' músicas encontradas') + '. Escolha uma:'
+      : 'Nenhuma música encontrada. Copie arquivos MP3 ou WAV (até 100 MB cada) para um USB (em qualquer pasta), conecte-o e tente de novo.';
     for (i = 0; i < songs.length; i++)
       h += '<button class="ghost small" style="display:block;margin:4px 0;text-align:left" onclick="muUsbPick(' + i + ')">' + esc(songs[i].name) +
         ' <span class="hint" style="display:inline">' + mb(songs[i].size) + (songs[i].folder ? ' &middot; ' + esc(shortFolder(songs[i].folder)) : '') + '</span></button>';
@@ -3646,7 +3646,7 @@ function muConvert(btn) {
   var v = el('muVol').value, q = '?volume=' + encodeURIComponent(v) + '&name=' + encodeURIComponent(muSrc.name);
   muBusy(true);
   muT0 = Date.now();
-  setMsg('muMsg', '<span class="spin"></span>&nbsp; ' + (muSrc.usb ? 'Reading the song…' : 'Sending the song to the console…'), true);
+  setMsg('muMsg', '<span class="spin"></span>&nbsp; ' + (muSrc.usb ? 'Lendo a música…' : 'Enviando a música ao console…'), true);
   var url = '/api/music/prepare' + q + (muSrc.usb ? '&usb=' + encodeURIComponent(muSrc.usb) : '');
   post(url, muSrc.usb ? null : muSrc.file, function (j) {
     if (!j.ok) { muBusy(false); setMsg('muMsg', esc(j.error)); return; }
@@ -3660,16 +3660,16 @@ function muBusy(on) {
   el('muReset').disabled = on;
 }
 function muCancelJob() {
-  post('/api/music/cancel', null, function () { setMsg('muMsg', '<span class="spin"></span>&nbsp; Cancelling…', true); });
+  post('/api/music/cancel', null, function () { setMsg('muMsg', '<span class="spin"></span>&nbsp; Cancelando…', true); });
 }
 function muPoll(job) {
   req('GET', '/api/bulk/job?job=' + job, function (r) {
-    if (!r.ok) { muBusy(false); setMsg('muMsg', esc(r.error || 'Lost track of the job.')); return; }
+    if (!r.ok) { muBusy(false); setMsg('muMsg', esc(r.error || 'Perdi o andamento da tarefa.')); return; }
     if (!r.done) {
       var pct = r.n ? Math.round(r.i * 100 / r.n) : 0;
       setMsg('muMsg', '<span class="spin"></span>&nbsp; ' + esc(r.phase) + ' ' + pct + '% &middot; ' + fmtElapsed(Math.floor((Date.now() - muT0) / 1000)) +
         '<div style="height:6px;background:var(--line,#333);border-radius:3px;margin:6px 0;max-width:340px"><div style="height:6px;border-radius:3px;background:#fabd3c;width:' + pct + '%"></div></div>' +
-        '<span class="hint">Please do not put the console to sleep or open any games while this runs.</span>', true);
+        '<span class="hint">Não coloque o console em repouso nem abra jogos enquanto isso roda.</span>', true);
       setTimeout(function () { muPoll(job); }, 700);
       return;
     }
@@ -3678,24 +3678,24 @@ function muPoll(job) {
     if (!x.ok) { setMsg('muMsg', esc(x.error), !!x.cancelled); return; }
     muInfo = x.music; muDraw();
     setMsg('muMsg', '');
-    toast('Your music is in place. ' + RT(), 8000);
+    toast('Sua música está no lugar. ' + RT(), 8000);
   });
 }
 function muUndo(btn) {
-  confirmTwice(btn, 'Press again to put the original back', function () {
+  confirmTwice(btn, 'Toque de novo para restaurar o original', function () {
     busy(btn, true);
     post('/api/music/reset', null, function (j) {
       busy(btn, false);
       if (!j.ok) { setMsg('muMsg', esc(j.error)); return; }
       muInfo = j.music; muDraw();
       setMsg('muMsg', j.note ? esc(j.note) : '', !j.note);
-      toast(j.note ? j.note : 'The original music is back. ' + RT(), 8000);
+      toast(j.note ? j.note : 'A música original voltou. ' + RT(), 8000);
     });
   });
 }
 
 </script>
-<div class="askbox" id="askBox"><div class="askcard"><div id="askMsg"></div><div class="actions"><button id="askYes"></button><button class="ghost" id="askNo">Cancel</button></div></div></div>
+<div class="askbox" id="askBox"><div class="askcard"><div id="askMsg"></div><div class="actions"><button id="askYes"></button><button class="ghost" id="askNo">Cancelar</button></div></div></div>
 <div id="toast"></div>
 </body>
 </html>
