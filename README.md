@@ -2,6 +2,8 @@
 
 🇩🇪 [Deutsch](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_DE.md) · 🇬🇧 **English** · 🇪🇸 [Español](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_ES.md) ·  🇫🇷 [Français](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_FR.md) · 🇮🇹 [Italiano](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_IT.md) · 🇧🇷 [Português](https://github.com/lazyboy6791/PS5HomeScreenManager/blob/main/README_PT.md)
 
+
+
 <img src="assets/icon0.png" width="128" alt="Home Screen Manager icon">
 
 # PS5 Home Screen Manager
